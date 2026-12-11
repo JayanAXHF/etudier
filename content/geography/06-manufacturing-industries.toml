@@ -1,0 +1,451 @@
+[chapter]
+subject = "geography"
+number = 6
+title = "Manufacturing Industries"
+source = "NCERT Contemporary India II, ch. 6 (jess106.pdf)"
+syllabus = "Fully in the board exam. Map: cotton textile centres, iron and steel plants, software technology parks."
+
+[[card]]
+id = "geo-06-001"
+kind = "flash"
+topic = "Manufacturing"
+origin = "novel"
+ref = "NCERT p.58"
+prompt = "What is manufacturing?"
+answer = "Production of goods in large quantities after processing raw materials into more valuable products, for example paper from wood, sugar from sugarcane, and aluminium from bauxite. It falls in the secondary sector."
+
+[[card]]
+id = "geo-06-002"
+kind = "long"
+topic = "Importance of manufacturing"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q31 · NCERT p.58–59"
+marks = 5
+prompt = "‘The manufacturing sector is considered the backbone of general and economic development.’ Examine this in the context of India."
+answer = """
+- Manufacturing industries help modernise agriculture, the backbone of our economy, and reduce people's heavy dependence on agricultural income by providing jobs in the secondary and tertiary sectors.
+- Industrial development is a precondition for eradicating unemployment and poverty. This was the philosophy behind public sector and joint sector industries.
+- Setting up industries in tribal and backward areas aims to reduce regional disparities.
+- Exports of manufactured goods expand trade and commerce and bring in foreign exchange.
+- Countries that turn raw materials into a wide variety of higher-value finished goods are prosperous, so India's prosperity lies in increasing and diversifying manufacturing quickly.
+"""
+points = [
+  "Modernises agriculture; reduces dependence on it",
+  "Removes unemployment and poverty",
+  "Reduces regional disparities",
+  "Exports earn foreign exchange",
+  "Value addition brings prosperity",
+]
+
+[[card]]
+id = "geo-06-003"
+kind = "short"
+topic = "Agriculture and industry"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q21 · SQP 2023-24 Q27 · NCERT p.59"
+marks = 3
+prompt = "‘Agriculture and industry are not exclusive of each other; they move hand in hand.’ Justify with examples."
+answer = """
+- Agro-industries depend on agriculture for raw materials: cotton for textiles, sugarcane for sugar, jute, tea and edible oils.
+- Industries sell products to farmers that raise productivity: irrigation pumps, fertilisers, insecticides, pesticides, plastic and PVC pipes, machines and tools.
+- Agro-industries have boosted agricultural productivity and made production efficient, while agriculture creates demand for industrial goods.
+"""
+points = [
+  "Agriculture supplies raw materials",
+  "Industry supplies pumps, fertilisers, machines",
+  "Raised agricultural productivity and efficiency",
+]
+
+[[card]]
+id = "geo-06-004"
+kind = "match"
+topic = "Classification of industries"
+origin = "novel"
+ref = "NCERT p.59"
+prompt = "Match the basis of classification with an example pair."
+pairs = [
+  ["Source of raw material", "Agro-based (cotton) vs mineral-based (cement)"],
+  ["Main role", "Basic or key (iron and steel) vs consumer (toothpaste)"],
+  ["Capital investment", "Small scale (up to Rs 1 crore) vs large scale"],
+  ["Ownership", "Public, private, joint, cooperative"],
+  ["Bulk and weight", "Heavy (iron and steel) vs light (electrical goods)"],
+]
+
+[[card]]
+id = "geo-06-005"
+kind = "match"
+topic = "Classification of industries"
+origin = "novel"
+ref = "NCERT p.59"
+prompt = "Match the ownership type with its example."
+pairs = [
+  ["Public sector", "BHEL, SAIL"],
+  ["Private sector", "TISCO, Bajaj Auto, Dabur"],
+  ["Joint sector", "Oil India Ltd."],
+  ["Cooperative sector", "Sugar in Maharashtra, coir in Kerala"],
+]
+
+[[card]]
+id = "geo-06-006"
+kind = "flash"
+topic = "Classification of industries"
+origin = "novel"
+ref = "NCERT p.59"
+prompt = "What are basic or key industries?"
+answer = "Industries that supply their products as raw materials to manufacture other goods, for example iron and steel, copper smelting, aluminium smelting."
+
+# ── Textiles ───────────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-06-007"
+kind = "short"
+topic = "Textile industry"
+origin = "novel"
+ref = "NCERT p.60"
+marks = 3
+prompt = "Why does the textile industry occupy a unique position in the Indian economy?"
+answer = """
+- It contributes significantly to industrial production.
+- It generates large-scale employment and earns foreign exchange.
+- It is the only industry in India that is self-reliant and complete in the value chain, from raw material to the highest value-added products.
+"""
+points = [
+  "Large share of industrial production",
+  "Employment and foreign exchange",
+  "Self-reliant, complete value chain",
+]
+
+[[card]]
+id = "geo-06-008"
+kind = "short"
+topic = "Cotton textiles"
+origin = "novel"
+ref = "NCERT p.60–61"
+marks = 3
+prompt = "Why was the cotton textile industry first concentrated in Maharashtra and Gujarat?"
+answer = """
+- Availability of raw cotton in the cotton-growing belt.
+- A ready market, transport, and accessible port facilities.
+- Labour and a moist climate (good for spinning). The first successful mill was established in Mumbai in 1854.
+"""
+points = [
+  "Raw cotton nearby",
+  "Market, transport, ports",
+  "Labour and moist climate",
+]
+
+[[card]]
+id = "geo-06-009"
+kind = "ar"
+topic = "Cotton textiles"
+origin = "novel"
+ref = "NCERT p.61"
+assertion = "India's weaving sector supplies low-quality fabric despite world-class spinning."
+reason = "Weaving is highly decentralised (handloom, powerloom, mills) and cannot use much of the high-quality yarn produced in the country."
+correct = "a"
+
+[[card]]
+id = "geo-06-010"
+kind = "match"
+topic = "Map: cotton textiles"
+origin = "novel"
+ref = "CBSE map list 2025-26"
+prompt = "Match the cotton textile centre on the map list with its state."
+pairs = [
+  ["Mumbai", "Maharashtra"],
+  ["Indore", "Madhya Pradesh"],
+  ["Surat", "Gujarat"],
+  ["Kanpur", "Uttar Pradesh"],
+  ["Coimbatore", "Tamil Nadu"],
+]
+
+[[card]]
+id = "geo-06-011"
+kind = "short"
+topic = "Jute textiles"
+origin = "novel"
+ref = "NCERT p.61–62"
+marks = 3
+prompt = "Why are most jute mills located along the Hugli river?"
+answer = """
+- Proximity to jute-producing areas and inexpensive water transport, supported by railways, roads and waterways.
+- Abundant water for processing raw jute.
+- Cheap labour from West Bengal, Bihar, Odisha and UP. Kolkata provides banking, insurance and port facilities for export.
+"""
+points = [
+  "Near jute-growing areas; cheap water transport",
+  "Abundant water for processing",
+  "Cheap labour; Kolkata's banking and port",
+]
+
+[[card]]
+id = "geo-06-012"
+kind = "flash"
+topic = "Jute textiles"
+origin = "novel"
+ref = "NCERT p.61"
+prompt = "When and where was India's first jute mill set up? What happened to jute after Partition?"
+answer = "Near Kolkata, at Rishra, in 1855. After Partition (1947) the mills stayed in India but three-fourths of the jute-producing area went to Bangladesh (then East Pakistan). India is the largest producer of raw jute and jute goods and the second largest exporter after Bangladesh."
+
+[[card]]
+id = "geo-06-013"
+kind = "short"
+topic = "Sugar industry"
+origin = "novel"
+ref = "NCERT p.62"
+marks = 3
+prompt = "Why are sugar mills shifting to the southern and western states?"
+answer = """
+- Sugarcane there has a higher sucrose content.
+- The cooler climate ensures a longer crushing season.
+- Cooperatives are more successful in these states, especially Maharashtra.
+"""
+points = [
+  "Higher sucrose content",
+  "Cooler climate, longer crushing season",
+  "Successful cooperatives",
+]
+
+[[card]]
+id = "geo-06-014"
+kind = "ar"
+topic = "Sugar industry"
+origin = "novel"
+ref = "NCERT p.62"
+assertion = "Sugar mills are located close to sugarcane-growing areas."
+reason = "Sugarcane is bulky and loses sucrose content during haulage."
+correct = "a"
+
+# ── Mineral-based ───────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-06-015"
+kind = "short"
+topic = "Iron and steel"
+origin = "novel"
+ref = "NCERT p.62"
+marks = 3
+prompt = "Why is iron and steel called a basic and heavy industry?"
+answer = """
+- It is basic because all other industries (heavy, medium and light) depend on it for machinery. Steel is needed for engineering goods, construction, defence, medical and scientific equipment, and consumer goods.
+- It is heavy because the raw materials (iron ore, coking coal and limestone in the ratio of about 4:2:1, plus some manganese) and finished goods are heavy and bulky, so transport costs are high.
+- Steel production and consumption is regarded as an index of a country's development.
+"""
+points = [
+  "All industries depend on it for machinery",
+  "Heavy, bulky raw materials and products",
+  "Ratio 4:2:1 iron ore, coal, limestone",
+  "Index of development",
+]
+
+[[card]]
+id = "geo-06-016"
+kind = "flash"
+topic = "Iron and steel"
+origin = "novel"
+ref = "NCERT p.64"
+prompt = "Why does the Chotanagpur plateau have the maximum concentration of iron and steel industries?"
+answer = "Low cost of iron ore, high-grade raw materials nearby, cheap labour, and vast growth potential in the home market."
+
+[[card]]
+id = "geo-06-017"
+kind = "match"
+topic = "Map: iron and steel"
+origin = "novel"
+ref = "CBSE map list 2025-26 · NCERT p.63 map"
+prompt = "Match the iron and steel plant on the map list with its state."
+pairs = [
+  ["Durgapur", "West Bengal"],
+  ["Bokaro", "Jharkhand"],
+  ["Bhilai", "Chhattisgarh"],
+  ["Vijayanagar", "Karnataka"],
+  ["Salem", "Tamil Nadu"],
+]
+
+[[card]]
+id = "geo-06-018"
+kind = "short"
+topic = "Aluminium smelting"
+origin = "novel"
+ref = "NCERT p.64"
+marks = 3
+prompt = "Why is aluminium important, and what decides where smelters are located?"
+answer = """
+- Aluminium smelting is India's second most important metallurgical industry. Aluminium is light, corrosion-resistant, a good heat conductor, malleable, and strong in alloys. It is used for aircraft, utensils and wires, and replaces steel, copper, zinc and lead.
+- The two prime location factors are a regular supply of electricity and an assured source of raw material (bauxite) at minimum cost.
+- Plants are in Odisha, West Bengal, Kerala, UP, Chhattisgarh, Maharashtra and Tamil Nadu.
+"""
+points = [
+  "Second most important metallurgical industry",
+  "Light, corrosion-resistant, conductive",
+  "Location: cheap electricity and bauxite",
+]
+
+[[card]]
+id = "geo-06-019"
+kind = "short"
+topic = "Chemical industry"
+origin = "novel"
+ref = "NCERT p.64–65"
+marks = 3
+prompt = "Distinguish between inorganic and organic chemical industries."
+answer = """
+- Inorganic chemicals include sulphuric acid (for fertilisers, synthetic fibres, plastics, paints), nitric acid, alkalies, soda ash (for glass, soaps, paper) and caustic soda. They are widely spread across the country.
+- Organic chemicals include petrochemicals for synthetic fibres, synthetic rubber, plastics, dyes, drugs and pharmaceuticals. They are located near oil refineries or petrochemical plants.
+- The chemical industry is its own largest consumer.
+"""
+points = [
+  "Inorganic: acids, alkalies; widespread",
+  "Organic: petrochemicals; near refineries",
+  "Its own largest consumer",
+]
+
+[[card]]
+id = "geo-06-020"
+kind = "ar"
+topic = "Fertiliser industry"
+origin = "novel"
+ref = "NCERT p.65"
+assertion = "India imports all the potash used in its fertiliser industry."
+reason = "India has no reserves of commercially usable potash or potassium compounds."
+correct = "a"
+
+[[card]]
+id = "geo-06-021"
+kind = "flash"
+topic = "Cement industry"
+origin = "novel"
+ref = "NCERT p.65"
+prompt = "What raw materials does the cement industry need? Why are plants in Gujarat strategically located?"
+answer = "Bulky, heavy raw materials (limestone, silica, gypsum), plus coal, electric power and rail transport. Gujarat plants have access to markets in the Gulf countries. The first cement plant was set up in Chennai in 1904."
+
+[[card]]
+id = "geo-06-022"
+kind = "short"
+topic = "IT and electronics"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q31 (OR) · NCERT p.65"
+marks = 5
+prompt = "Examine the multi-pronged aspects of the Information Technology and Electronics industry."
+answer = """
+- It covers a wide range of products: transistors, televisions, telephones, cellular telecom, telephone exchanges, radars, computers and telecom equipment.
+- Bengaluru is the electronic capital of India. Other centres include Mumbai, Delhi, Hyderabad, Pune, Chennai, Kolkata, Lucknow and Coimbatore.
+- Major concentrations of software technology parks are at Bengaluru, Noida, Mumbai, Chennai, Hyderabad and Pune.
+- Its major impact has been employment generation.
+- Continuing growth in hardware and software is key to its success, and it earns foreign exchange through services.
+"""
+points = [
+  "Wide range of products",
+  "Bengaluru the electronic capital",
+  "Software technology parks",
+  "Employment generation",
+  "Hardware and software growth",
+]
+
+[[card]]
+id = "geo-06-023"
+kind = "match"
+topic = "Map: software technology parks"
+origin = "sample-paper"
+ref = "CBSE map list 2025-26 · SQP 2022-23 Q37b · SQP 2024-25 Q37b"
+prompt = "Match the software technology park with its state."
+pairs = [
+  ["Noida", "Uttar Pradesh"],
+  ["Gandhinagar", "Gujarat"],
+  ["Pune", "Maharashtra"],
+  ["Hyderabad", "Telangana"],
+  ["Bengaluru", "Karnataka"],
+  ["Thiruvananthapuram", "Kerala"],
+]
+
+[[card]]
+id = "geo-06-024"
+kind = "flash"
+topic = "Automobile industry"
+origin = "novel"
+ref = "NCERT p.65"
+prompt = "How did liberalisation affect the automobile industry?"
+answer = "New and contemporary models stimulated demand, leading to healthy growth in cars, two-wheelers and three-wheelers. The industry is located around Delhi, Gurugram, Mumbai, Pune, Chennai, Kolkata, Lucknow, Indore, Hyderabad, Jamshedpur and Bengaluru."
+
+# ── Pollution ──────────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-06-025"
+kind = "long"
+topic = "Industrial pollution"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q18.2 · NCERT p.66–67"
+marks = 5
+prompt = "How do manufacturing industries cause different types of pollution? Explain with examples."
+answer = """
+- Air: high proportions of gases like sulphur dioxide and carbon monoxide, and particulates (dust, mist, smoke) from chemical and paper factories, brick kilns, refineries and smelters. Toxic leaks can be catastrophic, as in the Bhopal gas tragedy.
+- Water: organic and inorganic wastes from paper, pulp, chemical, textile and dyeing industries, refineries, tanneries and electroplating units, releasing dyes, acids and heavy metals like lead and mercury into rivers.
+- Thermal pollution: hot water from factories and thermal plants drained into rivers harms aquatic life. Nuclear waste causes cancers and birth defects.
+- Land: dumping of glass, chemicals, effluents, packaging and garbage makes soil useless; pollutants percolate into groundwater. Fly ash, phospho-gypsum and steel slag are major solid wastes.
+- Noise: machinery, generators, saws and drills cause hearing impairment, raised heart rate and blood pressure, and stress.
+"""
+points = [
+  "Air: SO2, CO, smoke; Bhopal",
+  "Water: effluents, heavy metals",
+  "Thermal and nuclear pollution",
+  "Land: dumping; groundwater contamination",
+  "Noise: health effects",
+]
+
+[[card]]
+id = "geo-06-026"
+kind = "long"
+topic = "Controlling pollution"
+origin = "novel"
+ref = "NCERT p.67–68"
+marks = 5
+prompt = "Suggest measures to control environmental degradation by industries."
+answer = """
+- Minimise water use by reusing and recycling it in successive stages, and harvest rainwater. Every litre of industrial waste water pollutes eight times as much fresh water.
+- Treat hot water and effluents before releasing them: primary (mechanical: screening, grinding, flocculation, sedimentation), secondary (biological), and tertiary (biological, chemical, physical, and recycling).
+- Legally regulate over-drawing of groundwater by industry.
+- Reduce air particulates with electrostatic precipitators, fabric filters, scrubbers and inertial separators on smokestacks. Use oil or gas instead of coal.
+- Fit silencers on machinery and generators, and redesign machines to be energy-efficient and quieter.
+"""
+points = [
+  "Reuse and recycle water; rainwater harvesting",
+  "Three-stage effluent treatment",
+  "Regulate groundwater use",
+  "Precipitators, scrubbers; cleaner fuels",
+  "Silencers and quieter machines",
+]
+
+[[card]]
+id = "geo-06-027"
+kind = "case"
+topic = "Industrial pollution"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q18 · NCERT p.66"
+title = "Pollution and development (World Bank)"
+passage = """
+Global pollution is rising due to rapid economic growth, population increases, and insufficient environmental management. The global economy relies on deeply intertwined supply chains, sustained by more than 100 billion tons of raw materials entering the system each year. Intensive material consumption depletes natural resources and causes negative environmental impacts at every stage of the product lifecycle. Global waste is expected to increase to 3.4 billion tons by 2050.
+
+Pollution of all types hinders development outcomes… Pollution undermines sustainable economic growth, exacerbates poverty and inequality in both urban and rural areas, and significantly contributes to climate change. Poor people, who cannot afford to protect themselves from the negative impacts of pollution, end up suffering the most.
+"""
+[[card.sub]]
+prompt = "Why is global waste expected to increase by 2050?"
+answer = "Rapid economic growth, rising population, intensive material consumption (over 100 billion tons of raw materials a year) and insufficient environmental management."
+marks = 1
+[[card.sub]]
+prompt = "How do manufacturing industries cause pollution? Give examples."
+answer = "Air pollution from smoke and gases (refineries, smelters, brick kilns); water pollution from effluents and heavy metals (tanneries, textile dyeing, paper); land pollution from dumped waste (fly ash, slag); noise from machinery."
+points = ["Air and water examples", "Land and noise examples"]
+marks = 2
+[[card.sub]]
+prompt = "Is it right to consider pollution a cause of worsening poverty and inequality? Justify."
+answer = "Yes. The poor cannot afford to protect themselves from pollution, so they suffer more illness, lose income and live in harmful conditions, which deepens poverty and inequality."
+marks = 1
+
+[[card]]
+id = "geo-06-028"
+kind = "flash"
+topic = "NTPC"
+origin = "novel"
+ref = "NCERT p.68 (box)"
+prompt = "How has NTPC shown concern for the environment?"
+answer = "Through optimum use of equipment with the latest technology, minimising waste by maximising ash use, providing green belts and ecological balance, reducing pollution with ash ponds and liquid waste management, and ecological monitoring and reviews."

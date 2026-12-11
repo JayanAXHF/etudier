@@ -1,0 +1,369 @@
+[chapter]
+subject = "polsc"
+number = 2
+title = "Federalism"
+source = "NCERT Democratic Politics II, ch. 2 (jess402; written from the NCERT chapter, PDF not available locally)"
+syllabus = "Fully in the board exam."
+
+[[card]]
+id = "pol-02-001"
+kind = "flash"
+topic = "What is federalism?"
+origin = "novel"
+ref = "NCERT DP ch.2 · What is federalism?"
+prompt = "What is federalism?"
+answer = "A system of government in which power is divided between a central authority and various constituent units of the country. Usually there are two levels: one for the entire country (common national interest) and one for provinces or states (day-to-day administering of their state)."
+
+[[card]]
+id = "pol-02-002"
+kind = "long"
+topic = "Features of federalism"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q24 · NCERT DP ch.2"
+marks = 5
+prompt = "Explain the key features of federalism."
+answer = """
+- There are two or more levels (tiers) of government, which govern the same citizens, but each level has its own jurisdiction in legislation, taxation and administration.
+- The jurisdictions of the levels are specified in the constitution, so each level's existence and authority are constitutionally guaranteed.
+- Fundamental provisions cannot be unilaterally changed by one level; changes need the consent of both levels.
+- Courts have the power to interpret the constitution and the powers of different levels. The highest court acts as umpire in disputes.
+- Sources of revenue for each level are clearly specified to ensure financial autonomy. Federalism has dual objectives: safeguard unity and accommodate regional diversity.
+"""
+points = [
+  "Two or more tiers over same citizens",
+  "Jurisdictions specified in constitution",
+  "No unilateral changes",
+  "Courts as umpire",
+  "Specified revenue sources; unity with diversity",
+]
+
+[[card]]
+id = "pol-02-003"
+kind = "short"
+topic = "Federal vs unitary"
+origin = "novel"
+ref = "NCERT DP ch.2"
+marks = 3
+prompt = "Distinguish between a federal and a unitary government."
+answer = """
+- In a unitary system there is either one level of government, or sub-units subordinate to the central government. The centre can pass orders to provincial or local governments.
+- In a federal system the central government cannot order the state government to do something. The state government has powers of its own for which it is not answerable to the centre.
+- Both governments are separately answerable to the people.
+"""
+points = [
+  "Unitary: sub-units subordinate",
+  "Federal: states have own powers",
+  "Both levels answerable to people",
+]
+
+[[card]]
+id = "pol-02-004"
+kind = "short"
+topic = "Routes to federation"
+origin = "novel"
+ref = "NCERT DP ch.2"
+marks = 3
+prompt = "Distinguish between ‘coming together’ and ‘holding together’ federations."
+answer = """
+- Coming together: independent states come together on their own to form a bigger unit, pooling sovereignty while retaining identity to increase security. All constituent states usually have equal power. Examples: USA, Switzerland, Australia.
+- Holding together: a large country decides to divide its power between the constituent states and the national government. The central government tends to be more powerful, and constituent units may have unequal powers, some with special powers. Examples: India, Spain, Belgium.
+"""
+points = [
+  "Coming together: independent states join; equal powers (USA)",
+  "Holding together: large country divides power; centre stronger (India)",
+]
+
+[[card]]
+id = "pol-02-005"
+kind = "mcq"
+topic = "Routes to federation"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q6 · NCERT DP ch.2"
+prompt = "Belgium has successfully dealt with its power-sharing problem. Which route to federation did it opt for?"
+options = ["Coming together", "Cooperative federation", "Holding together", "Competitive federation"]
+correct = "c"
+
+[[card]]
+id = "pol-02-006"
+kind = "flash"
+topic = "Belgium"
+origin = "novel"
+ref = "NCERT DP ch.2"
+prompt = "How did Belgium move from unitary to federal?"
+answer = "Through the 1993 constitutional amendment, regional governments were given constitutional powers that were no longer dependent on the central government. Sri Lanka remains, for all practical purposes, a unitary system."
+
+# ── Indian federalism ─────────────────────────────────────────────────────
+
+[[card]]
+id = "pol-02-007"
+kind = "long"
+topic = "Indian federalism"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q24 · NCERT DP ch.2"
+marks = 5
+prompt = "‘India is a federal country.’ Justify with reasons."
+answer = """
+- The Constitution declared India a Union of States. It did not use the word ‘federation’, but the Indian Union is based on the principles of federalism.
+- It provided a two-tier system, Union and states, later a third tier of panchayats and municipalities. Each tier has separate jurisdiction.
+- It clearly distributes legislative powers through three lists: Union, State and Concurrent. Residuary subjects go to the Union.
+- Power-sharing is basic to the Constitution and cannot be changed unilaterally: changes need two-thirds majorities in both Houses of Parliament and ratification by at least half of the state legislatures.
+- The judiciary oversees implementation and resolves disputes over division of powers. Each level has specified revenue sources.
+"""
+points = [
+  "Union of States on federal principles",
+  "Three tiers",
+  "Three lists; residuary to Union",
+  "Hard to amend: 2/3 + half the states",
+  "Judiciary as umpire",
+]
+
+[[card]]
+id = "pol-02-008"
+kind = "match"
+topic = "Lists"
+origin = "novel"
+ref = "NCERT DP ch.2"
+prompt = "Match the list with its subjects."
+pairs = [
+  ["Union List", "Defence, foreign affairs, banking, currency, communications"],
+  ["State List", "Police, trade, commerce, agriculture, irrigation"],
+  ["Concurrent List", "Education, forest, trade unions, marriage, adoption, succession"],
+  ["Residuary subjects", "Computer software"],
+]
+
+[[card]]
+id = "pol-02-009"
+kind = "mcq"
+topic = "Lists"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q9 · NCERT DP ch.2"
+prompt = "Which of these subjects comes under the legislation of both Centre and State in India?"
+options = ["Education", "Police", "Banking", "Agriculture"]
+correct = "a"
+explain = "Education is on the Concurrent List. Banking is Union; police and agriculture are State. (The SQP listed different distractors.)"
+
+[[card]]
+id = "pol-02-010"
+kind = "mcq"
+topic = "Lists"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q22 · NCERT DP ch.2"
+prompt = "The Government of India plans to issue new currency notes to curb black money. A state government opposes it. Can the state stop the Union from implementing it?"
+options = [
+  "Yes, because currency is a subject of the State List",
+  "No, because currency is a subject of the Union List",
+  "Yes, because approval of both governments is necessary",
+  "No, because the local government must also approve",
+]
+correct = "b"
+
+[[card]]
+id = "pol-02-011"
+kind = "ar"
+topic = "Lists"
+origin = "novel"
+ref = "NCERT DP ch.2"
+assertion = "When there is a conflict between Union and state laws on a Concurrent List subject, the Union law prevails."
+reason = "Both the Union and state governments can make laws on subjects in the Concurrent List."
+correct = "b"
+explain = "Both true. R explains why conflicts can arise, not why the Union law prevails (that is a constitutional provision)."
+
+[[card]]
+id = "pol-02-012"
+kind = "mcq"
+topic = "Indian federalism"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q12 · NCERT DP ch.2"
+prompt = "Which statements about federalism in the Indian Constitution are correct? (1) India is a Union of States (2) Power-sharing between Union and states is a basic feature (3) The arrangement is easy to change (4) Changes need a 1/3 majority in both Houses"
+options = ["1 and 2", "2 and 3", "1 and 3", "2 and 4"]
+correct = "a"
+
+[[card]]
+id = "pol-02-013"
+kind = "flash"
+topic = "Indian federalism"
+origin = "novel"
+ref = "NCERT DP ch.2"
+prompt = "Do all Indian states have identical powers? Give examples."
+answer = "No. Some states enjoy special status (for example, some north-eastern states such as Assam, Nagaland, Arunachal Pradesh and Mizoram have special provisions under Article 371, owing to their peculiar social and historical circumstances). Union Territories, like Chandigarh, Lakshadweep and Delhi, have little power of their own and are run by the Union government."
+
+[[card]]
+id = "pol-02-014"
+kind = "flash"
+topic = "Indian federalism"
+origin = "novel"
+ref = "NCERT DP ch.2"
+prompt = "What are Union Territories?"
+answer = "Areas too small to become independent states and that could not be merged with any existing state. They do not have the powers of a state; the Central Government has special powers in running them."
+
+# ── How federalism is practised ─────────────────────────────────────────────
+
+[[card]]
+id = "pol-02-015"
+kind = "long"
+topic = "How federalism is practised"
+origin = "novel"
+ref = "NCERT DP ch.2 · How is federalism practised?"
+marks = 5
+prompt = "How has federalism been practised in India? Explain the three major ways it has been strengthened."
+answer = """
+- Linguistic states: from 1947 boundaries of old states were changed to ensure people who spoke the same language lived in the same state (1956 onwards). Some states were created on culture, ethnicity or geography: Nagaland, Uttarakhand, Jharkhand. The fear that this would lead to disintegration proved wrong; it made the country more united and administration easier.
+- Language policy: no national language. Hindi is the official language, spoken by about 40%; there are 22 Scheduled Languages. English was to stop being official in 1965, but non-Hindi states, especially Tamil Nadu, protested and the Centre agreed to continue English. Hindi promotion continues, but it is not imposed.
+- Centre-state relations: for long the same party ruled at the Centre and in most states, and the Centre misused its power to dismiss state governments. After 1990, the rise of regional parties and the era of coalition governments led to a new culture of power-sharing and respect for state autonomy. A 1994 Supreme Court judgment made it difficult for the Centre to dismiss state governments arbitrarily.
+"""
+points = [
+  "Linguistic states: unity, easier administration",
+  "Language policy: no national language; Hindi not imposed",
+  "English continued after protests",
+  "Centre-state: coalitions after 1990",
+  "1994 SC judgment against arbitrary dismissal",
+]
+
+[[card]]
+id = "pol-02-016"
+kind = "ar"
+topic = "How federalism is practised"
+origin = "novel"
+ref = "NCERT DP ch.2 · Linguistic states"
+assertion = "The creation of linguistic states has made India more united."
+reason = "Drawing boundaries on the basis of language made administration easier."
+correct = "a"
+
+[[card]]
+id = "pol-02-017"
+kind = "mcq"
+topic = "Language policy"
+origin = "novel"
+ref = "NCERT DP ch.2 · Language policy"
+prompt = "What is the status of Hindi under the Indian Constitution?"
+options = [
+  "The national language of India",
+  "An official language, along with 21 other Scheduled Languages",
+  "The only language allowed for central government work",
+  "The language of the Supreme Court",
+]
+correct = "b"
+explain = "India has no national language. Hindi is the official language; the Constitution recognises 22 Scheduled Languages."
+
+[[card]]
+id = "pol-02-018"
+kind = "flash"
+topic = "Centre-state relations"
+origin = "novel"
+ref = "NCERT DP ch.2"
+prompt = "What is a coalition government?"
+answer = "A government formed by the coming together of at least two political parties, usually partners in a political alliance."
+
+# ── Decentralisation ─────────────────────────────────────────────────────
+
+[[card]]
+id = "pol-02-019"
+kind = "flash"
+topic = "Decentralisation"
+origin = "novel"
+ref = "NCERT DP ch.2 · Decentralisation"
+prompt = "What is decentralisation?"
+answer = "When power is taken away from the Central and State governments and given to local government."
+
+[[card]]
+id = "pol-02-020"
+kind = "short"
+topic = "Decentralisation"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q24 · NCERT DP ch.2"
+marks = 2
+prompt = "‘Local government is an effective way to uphold the democratic principle of decentralisation.’ Justify."
+answer = """
+- Many problems and issues are best settled at the local level: people have better knowledge of problems in their localities and of where to spend money and how.
+- It lets people participate directly in decision-making, which is the best way to realise local self-government, the essence of democracy.
+"""
+points = [
+  "Local problems settled locally with local knowledge",
+  "Direct participation; local self-government",
+]
+
+[[card]]
+id = "pol-02-021"
+kind = "long"
+topic = "Decentralisation"
+origin = "novel"
+ref = "NCERT DP ch.2 · 1992 amendment"
+marks = 5
+prompt = "Describe the steps taken through the 1992 constitutional amendment to make the third tier more powerful."
+answer = """
+- It is now constitutionally mandatory to hold regular elections to local government bodies.
+- Seats are reserved in elected bodies and executive heads for Scheduled Castes, Scheduled Tribes and Other Backward Classes.
+- At least one-third of all positions are reserved for women.
+- An independent State Election Commission is created in each state to conduct panchayat and municipal elections.
+- State governments are required to share some powers and revenue with local bodies; the nature of sharing varies from state to state.
+"""
+points = [
+  "Mandatory regular elections",
+  "Reservations for SC, ST, OBC",
+  "One-third seats for women",
+  "State Election Commission",
+  "Sharing of powers and revenue",
+]
+
+[[card]]
+id = "pol-02-022"
+kind = "match"
+topic = "Panchayati Raj"
+origin = "novel"
+ref = "NCERT DP ch.2 · Panchayati Raj"
+prompt = "Match the local body with its description."
+pairs = [
+  ["Gram Panchayat", "Village council; head is the sarpanch"],
+  ["Gram Sabha", "All voters of the village; approves budget and reviews panchayat"],
+  ["Panchayat Samiti", "Block or mandal level; members elected by panchayat members"],
+  ["Zilla Parishad", "District level; chairperson is its political head"],
+  ["Municipal Corporation", "Big cities; political head is the mayor"],
+]
+
+[[card]]
+id = "pol-02-023"
+kind = "short"
+topic = "Decentralisation"
+origin = "novel"
+ref = "NCERT DP ch.2"
+marks = 3
+prompt = "What are the difficulties faced by local government in India?"
+answer = """
+- Gram Sabhas are not held regularly, so people's direct participation is limited.
+- Most state governments have not transferred significant powers to local governments.
+- They also have not given adequate resources, so local bodies depend on state funds. Even so, the new system has created the largest experiment in democracy in the world, with about 36 lakh elected representatives, and boosted women's representation.
+"""
+points = [
+  "Gram Sabhas irregular",
+  "Powers not transferred",
+  "Inadequate resources",
+]
+
+[[card]]
+id = "pol-02-024"
+kind = "ar"
+topic = "Decentralisation"
+origin = "novel"
+ref = "NCERT DP ch.2"
+assertion = "Constitutional status for local government has helped deepen democracy in India."
+reason = "It has increased women's representation and voice in Indian democracy."
+correct = "a"
+
+[[card]]
+id = "pol-02-025"
+kind = "mcq"
+topic = "Decentralisation"
+origin = "novel"
+ref = "NCERT DP ch.2"
+prompt = "Who conducts panchayat and municipal elections in a state?"
+options = ["The Election Commission of India", "The State Election Commission", "The District Collector", "The Governor"]
+correct = "b"
+
+[[card]]
+id = "pol-02-026"
+kind = "flash"
+topic = "Indian federalism"
+origin = "novel"
+ref = "NCERT DP ch.2"
+prompt = "Why does the judiciary play an important role in Indian federalism?"
+answer = "It oversees the implementation of constitutional provisions and procedures. In case of disputes about the division of powers, the High Courts and Supreme Court decide."

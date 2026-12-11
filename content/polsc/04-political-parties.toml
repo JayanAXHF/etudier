@@ -1,0 +1,363 @@
+[chapter]
+subject = "polsc"
+number = 4
+title = "Political Parties"
+source = "NCERT Democratic Politics II, ch. 4 (jess404.pdf)"
+syllabus = "Fully in the board exam."
+
+[[card]]
+id = "pol-04-001"
+kind = "flash"
+topic = "What is a party?"
+origin = "ncert-exercise"
+ref = "NCERT p.46 · Exercise Q4"
+prompt = "What is a political party?"
+answer = "A group of people who come together to contest elections and hold power in the government. They agree on some policies and programmes for society with a view to promoting the collective good."
+
+[[card]]
+id = "pol-04-002"
+kind = "flash"
+topic = "What is a party?"
+origin = "novel"
+ref = "NCERT p.46"
+prompt = "What are the three components of a political party? What is partisanship?"
+answer = "The leaders, the active members, and the followers. Partisanship is a tendency to take a side and be unable to take a balanced view. A party is about a part of society, so it involves partisanship."
+
+[[card]]
+id = "pol-04-003"
+kind = "long"
+topic = "Functions"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q27A · SQP 2022-23 Q32 · NCERT p.47–48"
+marks = 5
+prompt = "‘Political parties play a significant role in the effective working of a democracy.’ Explain their functions."
+answer = """
+- Contest elections. Candidates are chosen by members and supporters (USA) or by top leaders (India).
+- Put forward policies and programmes, reducing a vast multitude of opinions into a few basic positions that voters choose from.
+- Make laws: legislators usually follow the party leadership's direction, whatever their personal opinions.
+- Form and run governments: parties recruit, train and make leaders ministers. Losing parties act as the opposition, criticising the government and mobilising opposition.
+- Shape public opinion by raising issues and launching movements, and give people access to government machinery and welfare schemes (a local party leader is easier to approach than an officer).
+"""
+points = [
+  "Contest elections",
+  "Offer policies and programmes",
+  "Make laws",
+  "Form governments; act as opposition",
+  "Shape public opinion; give access to welfare",
+]
+
+[[card]]
+id = "pol-04-004"
+kind = "long"
+topic = "Necessity"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q33 · NCERT p.48–49"
+marks = 5
+prompt = "Describe the necessity of political parties in democratic countries."
+answer = """
+- Without parties every candidate would be independent, and no one could promise major policy changes.
+- A government could be formed, but its utility would stay uncertain. Representatives would answer to their constituency, but no one would be responsible for how the country is run.
+- Even in non-party panchayat elections, villages split into factions that put up ‘panels’ of candidates, which is exactly what parties do.
+- The rise of parties is linked to the emergence of representative democracy: large, complex societies need an agency to gather views and present them to the government.
+- Parties bring representatives together to form a responsible government, and provide a mechanism to support or restrain it and to make, justify or oppose policies. They are a necessary condition for democracy.
+"""
+points = [
+  "Independents can't promise policy",
+  "No one responsible for the country",
+  "Panchayat panels act like parties",
+  "Linked to representative democracy",
+  "Form responsible government; support or restrain it",
+]
+
+[[card]]
+id = "pol-04-005"
+kind = "mcq"
+topic = "Necessity"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q17 · NCERT p.49"
+prompt = "The emergence of ______ is directly connected to the rise of political parties."
+options = ["Monitory democracies", "Direct democracies", "Representative democracies", "Constitutional democracies"]
+correct = "c"
+
+[[card]]
+id = "pol-04-006"
+kind = "mcq"
+topic = "Necessity"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q19"
+prompt = "Which statement is correct about forming a government? (i) Independents can form a government (ii) Government formation is exclusively for political parties (iii) It is limited to elected parties (iv) Government can only be formed by parties that are elected and hold a majority"
+options = ["i and ii", "i, ii and iii", "Only iii", "Only iv"]
+correct = "d"
+
+# ── Party systems ──────────────────────────────────────────────────────────
+
+[[card]]
+id = "pol-04-007"
+kind = "match"
+topic = "Party systems"
+origin = "novel"
+ref = "NCERT p.50–51"
+prompt = "Match the party system with its example."
+pairs = [
+  ["One-party system", "China (Communist Party)"],
+  ["Two-party system", "USA, United Kingdom"],
+  ["Multiparty system", "India"],
+]
+
+[[card]]
+id = "pol-04-008"
+kind = "short"
+topic = "Party systems"
+origin = "novel"
+ref = "NCERT p.51"
+marks = 3
+prompt = "Why can't a one-party system be considered a good option?"
+answer = """
+- Legally people may be free to form parties, but the electoral system does not permit free competition for power.
+- It is not a democratic option.
+- Any democratic system must allow at least two parties to compete and give competing parties a fair chance of coming to power.
+"""
+points = [
+  "No free competition",
+  "Not democratic",
+  "Democracy needs at least two competing parties",
+]
+
+[[card]]
+id = "pol-04-009"
+kind = "ar"
+topic = "Party systems"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q20 · NCERT p.51"
+assertion = "India is a country with a multi-party system."
+reason = "The multi-party system often appears very messy and leads to political instability."
+correct = "b"
+
+[[card]]
+id = "pol-04-010"
+kind = "short"
+topic = "Party systems"
+origin = "novel"
+ref = "NCERT p.51–52"
+marks = 3
+prompt = "Why has India adopted a multiparty system? Can a country choose its party system?"
+answer = """
+- A party system is not chosen. It evolves over a long time, depending on the nature of society, its social and regional divisions, its history of politics and its system of elections.
+- India's social and geographical diversity is not easily absorbed by two or even three parties, so a multiparty system evolved.
+- It can be messy, but it allows a variety of interests and opinions to enjoy political representation. No system is ideal for all countries.
+"""
+points = [
+  "Party systems evolve, not chosen",
+  "India's diversity needs many parties",
+  "Represents varied interests",
+]
+
+[[card]]
+id = "pol-04-011"
+kind = "flash"
+topic = "Party systems"
+origin = "novel"
+ref = "NCERT p.51"
+prompt = "What is an alliance or front? Name three from 2004."
+answer = "When several parties in a multiparty system join hands to contest elections and win power. In the 2004 elections: the National Democratic Alliance, the United Progressive Alliance and the Left Front."
+
+[[card]]
+id = "pol-04-012"
+kind = "flash"
+topic = "Participation"
+origin = "novel"
+ref = "NCERT p.52 (survey box)"
+prompt = "Are Indians indifferent to political parties? What do surveys show?"
+answer = "Only partly. Parties are among the least trusted institutions everywhere, including South Asia. Yet participation in party activities is high: the proportion who are party members is higher in India than in Canada, Japan, Spain and South Korea, and those feeling ‘close to a party’ has risen."
+
+# ── National and state parties ─────────────────────────────────────────────
+
+[[card]]
+id = "pol-04-013"
+kind = "short"
+topic = "Recognised parties"
+origin = "novel"
+ref = "NCERT p.53"
+marks = 3
+prompt = "What are recognised parties? State the criteria for state and national parties."
+answer = """
+- Large, established parties get a unique symbol, which only their official candidates can use, and other facilities from the Election Commission. They are ‘recognised political parties’.
+- State party: at least 6% of the votes in a state Legislative Assembly election and at least two seats.
+- National party: at least 6% of the votes in Lok Sabha or Assembly elections in four states, and at least four Lok Sabha seats.
+"""
+points = [
+  "Unique symbol and facilities from EC",
+  "State: 6% votes and 2 assembly seats",
+  "National: 6% in 4 states and 4 LS seats",
+]
+
+[[card]]
+id = "pol-04-014"
+kind = "match"
+topic = "National parties"
+origin = "novel"
+ref = "NCERT p.54–56"
+prompt = "Match the national party with its founding detail."
+pairs = [
+  ["Indian National Congress", "Founded 1885; centrist; led the UPA 2004–2019"],
+  ["Bharatiya Janata Party", "Founded 1980, reviving the Bharatiya Jana Sangh (1951)"],
+  ["Bahujan Samaj Party", "Formed 1984 under Kanshi Ram"],
+  ["CPI (M)", "Founded 1964; Marxism-Leninism; ruled West Bengal for 34 years"],
+  ["National People's Party", "Formed 2013; first NE party to be a national party"],
+  ["Aam Aadmi Party", "Formed 2012 after the anti-corruption movement"],
+]
+
+[[card]]
+id = "pol-04-015"
+kind = "mcq"
+topic = "National parties"
+origin = "novel"
+ref = "NCERT p.55"
+prompt = "Which party draws inspiration from Sahu Maharaj, Mahatma Phule, Periyar and Ambedkar and seeks power for the bahujan samaj?"
+options = ["Bahujan Samaj Party", "CPI (M)", "National People's Party", "Aam Aadmi Party"]
+correct = "a"
+
+[[card]]
+id = "pol-04-016"
+kind = "mcq"
+topic = "National parties"
+origin = "novel"
+ref = "NCERT p.54"
+prompt = "Integral humanism and Antyodaya are ideas of which thinker, an inspiration for the BJP?"
+options = ["Deendayal Upadhyaya", "Syama Prasad Mukherjee", "Kanshi Ram", "Ram Manohar Lohia"]
+correct = "a"
+
+[[card]]
+id = "pol-04-017"
+kind = "short"
+topic = "State parties"
+origin = "novel"
+ref = "NCERT p.56–57"
+marks = 3
+prompt = "How have state parties strengthened federalism and democracy in India?"
+answer = """
+- State parties need not be regional in ideology: some (Samajwadi Party, RJD) have national organisations; others (BJD, Sikkim Democratic Front, Mizo National Front) are conscious of state identity.
+- Their number and strength have grown, making Parliament more diverse. Until 2014 no national party could win a Lok Sabha majority alone.
+- National parties have had to form alliances with state parties. Since 1996 nearly every state party has been part of a national coalition government, strengthening federalism and democracy.
+"""
+points = [
+  "Varied outlook; some state-conscious",
+  "More diverse Parliament; no single majority till 2014",
+  "Coalitions since 1996 strengthen federalism",
+]
+
+# ── Challenges ─────────────────────────────────────────────────────────────
+
+[[card]]
+id = "pol-04-018"
+kind = "long"
+topic = "Challenges"
+origin = "ncert-exercise"
+ref = "NCERT p.57–59 · Exercise Q2"
+marks = 5
+prompt = "What are the various challenges faced by political parties?"
+answer = """
+- Lack of internal democracy: power is concentrated in one or a few top leaders. Parties do not keep membership registers or hold regular organisational meetings and internal elections. Members who disagree find it hard to stay, and loyalty to the leader matters more than to principles.
+- Dynastic succession: with no open procedures, ordinary workers rarely rise. Top posts stay in one family, which is unfair to members and puts people without experience or support in power.
+- Money and muscle power: parties nominate candidates who can raise money. Rich donors and companies influence policies, and sometimes parties back criminals who can win.
+- No meaningful choice: ideological differences among parties have declined (for example, Labour and Conservatives in Britain). In India too, economic policy differences have narrowed.
+- The same leaders keep shifting from one party to another, so voters can't even choose very different leaders.
+"""
+points = [
+  "Lack of internal democracy",
+  "Dynastic succession",
+  "Money and muscle power",
+  "No meaningful choice",
+  "Same leaders shift between parties",
+]
+
+[[card]]
+id = "pol-04-019"
+kind = "short"
+topic = "Challenges"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q27B · NCERT p.58"
+marks = 3
+prompt = "Analyse how leadership succession poses a challenge to political parties in India."
+answer = """
+- Most parties do not have open and transparent procedures, so there are very few ways for an ordinary worker to rise to the top.
+- Leaders are in a position of unfair advantage to favour people close to them, even family. In many parties top positions are always controlled by one family.
+- This is unfair to other members and bad for democracy, since people without adequate experience or popular support come to occupy positions of power.
+"""
+points = [
+  "No transparent procedures",
+  "Leaders favour family",
+  "Inexperienced people gain power",
+]
+
+[[card]]
+id = "pol-04-020"
+kind = "long"
+topic = "Reforms"
+origin = "ncert-exercise"
+ref = "NCERT p.60–61 · Exercise Q3"
+marks = 5
+prompt = "Describe the recent efforts and suggestions to reform political parties in India."
+answer = """
+- Anti-defection law: the Constitution was amended so that an MLA or MP who changes parties loses the seat. This has reduced defection but made dissent harder.
+- A Supreme Court order made it mandatory for every candidate to file an affidavit giving details of property and pending criminal cases. Much information is now public, but there is no system to verify it.
+- The Election Commission made it necessary for parties to hold organisational elections and file income tax returns, though sometimes this is a mere formality.
+- Suggestions: a law regulating parties' internal affairs (member registers, own constitution, independent dispute authority, open elections to top posts), and about one-third of tickets reserved for women.
+- State funding of elections in kind (petrol, paper, telephone) or cash. Also, citizens can pressure parties through petitions, publicity and agitation, or join parties to improve them.
+"""
+points = [
+  "Anti-defection law",
+  "Affidavits on assets and criminal cases",
+  "EC: organisational elections, IT returns",
+  "Law on internal affairs; one-third tickets to women",
+  "State funding; public pressure and participation",
+]
+
+[[card]]
+id = "pol-04-021"
+kind = "ar"
+topic = "Reforms"
+origin = "novel"
+ref = "NCERT p.60"
+assertion = "The anti-defection law has made dissent within parties more difficult."
+reason = "MPs and MLAs who change parties lose their seats, so they must accept whatever the party leaders decide."
+correct = "a"
+
+[[card]]
+id = "pol-04-022"
+kind = "flash"
+topic = "Reforms"
+origin = "novel"
+ref = "NCERT p.60"
+prompt = "What is defection?"
+answer = "Changing party allegiance from the party on which a person got elected (to a legislative body) to a different party."
+
+[[card]]
+id = "pol-04-023"
+kind = "ar"
+topic = "Reforms"
+origin = "novel"
+ref = "NCERT p.61"
+assertion = "We must be careful about legal solutions to the problems of political parties."
+reason = "Over-regulation can be counter-productive, forcing parties to find ways to cheat the law."
+correct = "a"
+
+[[card]]
+id = "pol-04-024"
+kind = "flash"
+topic = "Reforms"
+origin = "novel"
+ref = "NCERT p.61"
+prompt = "What is an affidavit?"
+answer = "A signed document submitted to an officer, in which a person makes a sworn statement regarding her personal information."
+
+[[card]]
+id = "pol-04-025"
+kind = "mcq"
+topic = "Recognised parties"
+origin = "novel"
+ref = "NCERT p.53"
+prompt = "A party wins 7% of the votes and 3 seats in one state's assembly election. What status can it get?"
+options = ["State party", "National party", "Unrecognised party", "Regional front"]
+correct = "a"
+explain = "State party: at least 6% of the votes and 2 seats in an assembly election. National status needs 6% in four states and 4 Lok Sabha seats."

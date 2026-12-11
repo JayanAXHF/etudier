@@ -1,0 +1,776 @@
+[chapter]
+subject = "history"
+number = 3
+title = "The Making of a Global World"
+source = "NCERT India and the Contemporary World II, ch. 3 (jess303.pdf)"
+syllabus = "Board exam: subtopics 1–1.3 only (pre-modern world to conquest, disease and trade). Subtopics 2–4.4 are assessed internally through the interdisciplinary project. Those cards are marked internal."
+
+# ═══ BOARD: 1 The pre-modern world ══════════════════════════════════════════
+
+[[card]]
+id = "hist-03-001"
+kind = "short"
+topic = "Pre-modern world"
+origin = "novel"
+ref = "NCERT p.53"
+marks = 3
+prompt = "Give three examples showing that human societies were interlinked long before modern globalisation."
+answer = """
+- As early as 3000 BCE, an active coastal trade linked the Indus valley civilisations with present-day West Asia.
+- For more than a millennium, cowries (seashells used as currency) from the Maldives found their way to China and East Africa.
+- The long-distance spread of disease-carrying germs can be traced to the 7th century, and by the 13th century it had become an unmistakable link.
+- Travellers, traders, priests and pilgrims carried goods, money, values, skills, ideas, inventions and even germs over vast distances.
+"""
+points = [
+  "Indus valley coastal trade with West Asia (3000 BCE)",
+  "Maldivian cowries reached China and East Africa",
+  "Spread of germs from 7th century",
+  "Travellers, traders, pilgrims carried goods and ideas",
+]
+
+[[card]]
+id = "hist-03-002"
+kind = "mcq"
+topic = "Pre-modern world"
+origin = "novel"
+ref = "NCERT p.53"
+prompt = "Cowries, used as a form of currency, travelled for more than a millennium from which place to China and East Africa?"
+options = ["Sri Lanka", "The Maldives", "Malacca", "Zanzibar"]
+correct = "b"
+
+[[card]]
+id = "hist-03-003"
+kind = "flash"
+topic = "Pre-modern world"
+origin = "novel"
+ref = "NCERT p.53 Fig. 1"
+prompt = "What do images of ships on memorial stones from India's western coast (from the 9th century) indicate?"
+answer = "The significance of oceanic trade."
+
+[[card]]
+id = "hist-03-004"
+kind = "long"
+topic = "Silk routes"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q5A · SQP 2024-25 Q22A · NCERT p.54"
+marks = 3
+prompt = "‘The silk routes were a good example of vibrant pre-modern trade and cultural links between distant parts of the world.’ Explain with examples."
+answer = """
+- There were several silk routes, over land and by sea, knitting together vast regions of Asia and linking Asia with Europe and northern Africa. They existed from before the Christian Era and thrived almost till the 15th century. The name points to the importance of westbound Chinese silk cargoes.
+- Trade: Chinese pottery, and textiles and spices from India and Southeast Asia, also travelled these routes. In return, gold and silver flowed from Europe to Asia.
+- Culture: trade and cultural exchange went hand in hand. Buddhism spread from eastern India in several directions through the silk routes. Early Christian missionaries, and Muslim preachers a few centuries later, also travelled them.
+"""
+points = [
+  "Land and sea routes linking Asia, Europe, North Africa",
+  "Existed before Christian Era, thrived till 15th century",
+  "Chinese silk and pottery; Indian textiles and spices",
+  "Gold and silver flowed from Europe to Asia",
+  "Spread of Buddhism, Christianity and Islam",
+]
+
+[[card]]
+id = "hist-03-005"
+kind = "mcq"
+topic = "Silk routes"
+origin = "novel"
+ref = "NCERT p.54"
+prompt = "On the silk routes, what flowed from Europe to Asia in return for Asian goods?"
+options = ["Silk and porcelain", "Precious metals: gold and silver", "Spices and textiles", "Horses and slaves"]
+correct = "b"
+
+[[card]]
+id = "hist-03-006"
+kind = "ar"
+topic = "Silk routes"
+origin = "novel"
+ref = "NCERT p.54"
+assertion = "The silk routes were channels of cultural as well as commercial exchange."
+reason = "Buddhism emerged from eastern India and spread in several directions through intersecting points on the silk routes."
+correct = "a"
+
+[[card]]
+id = "hist-03-007"
+kind = "short"
+topic = "Food travels"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q22B · NCERT p.54"
+marks = 2
+prompt = "‘Traders and travellers introduced new crops to the lands they travelled.’ Substantiate with illustrations."
+answer = """
+- Noodles are believed to have travelled west from China to become spaghetti. Or Arab traders may have taken pasta to fifth-century Sicily.
+- Potatoes, soya, groundnuts, maize, tomatoes, chillies and sweet potatoes were unknown to our ancestors until about five centuries ago. They reached Europe and Asia only after Columbus reached the Americas, and came from America's original inhabitants.
+"""
+points = [
+  "Noodles to spaghetti; Arab traders and pasta in Sicily",
+  "American crops (potato, maize, tomato, chilli) reached Europe and Asia after Columbus",
+]
+
+[[card]]
+id = "hist-03-008"
+kind = "short"
+topic = "Food travels"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q5B · SQP 2024-25 Q22B · NCERT p.55"
+marks = 2
+prompt = "‘Sometimes new crops could make the difference between life and death.’ Explain with two examples."
+answer = """
+- Europe's poor began to eat better and live longer with the introduction of the humble potato.
+- Ireland's poorest peasants became so dependent on potatoes that when disease destroyed the crop in the mid-1840s, hundreds of thousands died of starvation. In the Great Irish Potato Famine (1845–49) around a million died and double that number emigrated.
+"""
+points = [
+  "Potato improved diet and life span of Europe's poor",
+  "Irish Potato Famine of the mid-1840s: mass starvation",
+]
+
+[[card]]
+id = "hist-03-009"
+kind = "mcq"
+topic = "Food travels"
+origin = "novel"
+ref = "NCERT p.54"
+prompt = "Which of these foods was NOT known in Asia and Europe before Columbus reached the Americas?"
+options = ["Wheat", "Rice", "Chillies", "Barley"]
+correct = "c"
+explain = "Potatoes, soya, groundnuts, maize, tomatoes, chillies and sweet potatoes came from America's original inhabitants."
+
+[[card]]
+id = "hist-03-010"
+kind = "flash"
+topic = "Food travels"
+origin = "novel"
+ref = "NCERT p.55 Fig. 4"
+prompt = "Roughly how many people died, and how many emigrated, during the Great Irish Potato Famine (1845–1849)?"
+answer = "Around 1,000,000 died of starvation, and double that number emigrated in search of work."
+
+[[card]]
+id = "hist-03-011"
+kind = "long"
+topic = "Conquest, disease and trade"
+origin = "novel"
+ref = "NCERT p.55–56"
+marks = 5
+prompt = "How did the pre-modern world ‘shrink’ in the 16th century? Explain the role of conquest, disease and trade."
+answer = """
+- European sailors found a sea route to Asia and crossed the western ocean to America. The Indian Ocean already had bustling trade with the subcontinent at its centre; Europeans expanded or redirected some flows towards Europe.
+- Silver from mines in present-day Peru and Mexico enhanced Europe's wealth and financed its trade with Asia. Legends of El Dorado sent expeditions in search of gold.
+- Portuguese and Spanish conquest of America was under way by the mid-16th century. Their most powerful weapon was germs like smallpox, against which the long-isolated Americans had no immunity. Smallpox spread ahead of the Europeans and decimated whole communities.
+- Poverty, hunger, disease and religious persecution drove thousands from Europe to America, where slave plantations grew cotton and sugar for European markets.
+- With China retreating into isolation from the 15th century and the Americas rising in importance, the centre of world trade shifted westwards to Europe.
+"""
+points = [
+  "Sea route to Asia; crossing to America",
+  "American silver financed Europe's Asian trade",
+  "Smallpox germs as the conquerors' deadliest weapon",
+  "Emigration from Europe; slave plantations",
+  "Centre of world trade moved to Europe",
+]
+
+[[card]]
+id = "hist-03-012"
+kind = "short"
+topic = "Conquest, disease and trade"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q22A · NCERT p.55"
+marks = 2
+prompt = "‘The most powerful weapon of the Spanish conquerors was not a conventional military weapon at all.’ Justify with two reasons."
+answer = """
+- Their most powerful weapon was the germs, such as smallpox, that they carried on their persons. Because of their long isolation, America's original inhabitants had no immunity against these European diseases.
+- Smallpox spread deep into the continent, ahead even of the Europeans, and killed and decimated whole communities, paving the way for conquest. Guns could be captured and turned against invaders, but not diseases to which the conquerors were mostly immune.
+"""
+points = [
+  "Germs like smallpox; Americans had no immunity",
+  "Disease spread ahead of conquerors and decimated communities",
+]
+
+[[card]]
+id = "hist-03-013"
+kind = "ar"
+topic = "Conquest, disease and trade"
+origin = "novel"
+ref = "NCERT p.55–56"
+assertion = "Smallpox proved a deadlier weapon of conquest in America than guns."
+reason = "Guns could be bought or captured and turned against the invaders, but not diseases to which the conquerors were mostly immune."
+correct = "a"
+
+[[card]]
+id = "hist-03-014"
+kind = "mcq"
+topic = "Conquest, disease and trade"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q3 · NCERT p.56"
+prompt = "Thousands of people fled Europe for America until the 19th century due to:"
+options = [
+  "Widespread poverty and deadly diseases",
+  "Frequent famines and poor living conditions",
+  "Continuous wars and political instability",
+  "Harsh climate and repeated natural disasters",
+]
+correct = "a"
+explain = "Poverty and hunger were common, cities were crowded, deadly diseases widespread, and religious dissenters persecuted."
+
+[[card]]
+id = "hist-03-015"
+kind = "flash"
+topic = "Conquest, disease and trade"
+origin = "novel"
+ref = "NCERT p.55"
+prompt = "What was El Dorado?"
+answer = "The fabled city of gold in South America. Legends of it spread in 17th-century Europe, and many expeditions set off in search of it."
+
+[[card]]
+id = "hist-03-016"
+kind = "flash"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.56 (New words)"
+prompt = "Who is a dissenter?"
+answer = "One who refuses to accept established beliefs and practices."
+
+[[card]]
+id = "hist-03-017"
+kind = "short"
+topic = "Conquest, disease and trade"
+origin = "novel"
+ref = "NCERT p.56"
+marks = 3
+prompt = "Why did the centre of world trade shift westwards to Europe from the 16th century?"
+answer = """
+- Until well into the 18th century, China and India were among the world's richest countries and pre-eminent in Asian trade.
+- From the 15th century, China is said to have restricted overseas contacts and retreated into isolation.
+- The Americas, with vast lands, crops and minerals (especially silver), grew in importance. China's reduced role and the rise of the Americas moved the centre of world trade westwards, and Europe emerged as its centre.
+"""
+points = [
+  "China and India were richest until the 18th century",
+  "China retreated into isolation from the 15th century",
+  "Rising importance of the Americas",
+  "Europe became the centre of world trade",
+]
+
+[[card]]
+id = "hist-03-018"
+kind = "mcq"
+topic = "Conquest, disease and trade"
+origin = "novel"
+ref = "NCERT p.55 (Box 1)"
+prompt = "John Winthrop, first governor of Massachusetts Bay colony, saw smallpox among the natives in 1634 as:"
+options = [
+  "A tragedy the colonists should help cure",
+  "God's blessing that ‘cleared our title to what we possess’",
+  "A punishment on the colonists for their sins",
+  "A disease brought by African slaves",
+]
+correct = "b"
+explain = "The source (Alfred Crosby, Ecological Imperialism) shows how colonisers saw disease as clearing the land for them: a kind of ‘biological’ warfare."
+
+[[card]]
+id = "hist-03-019"
+kind = "ar"
+topic = "Pre-modern world"
+origin = "novel"
+ref = "NCERT p.55"
+assertion = "The Indian subcontinent was central to the flows of Indian Ocean trade before the Europeans arrived."
+reason = "The entry of Europeans helped expand or redirect some of these flows towards Europe."
+correct = "b"
+explain = "Both are true, but the European redirection of trade happened after, and does not explain, India's earlier centrality."
+
+[[card]]
+id = "hist-03-020"
+kind = "chrono"
+topic = "Pre-modern world"
+origin = "novel"
+ref = "NCERT p.53–56"
+prompt = "Order these developments from earliest to latest."
+items = [
+  "Coastal trade links Indus valley with West Asia",
+  "Germ-borne disease becomes an unmistakable long-distance link",
+  "Silk routes cease to thrive",
+  "Spanish and Portuguese conquest of America decisively under way",
+  "Irish Potato Famine",
+]
+explain = "c. 3000 BCE → 13th century → c. 15th century → mid-16th century → 1845–49."
+
+# ═══ INTERNAL: 2 The nineteenth century ═════════════════════════════════════
+
+[[card]]
+id = "hist-03-021"
+kind = "flash"
+topic = "Three flows"
+origin = "novel"
+ref = "NCERT p.57"
+assessment = "internal"
+prompt = "What are the three types of ‘flows’ that economists identify in international economic exchange?"
+answer = "Flow of trade (mainly goods, such as cloth or wheat), flow of labour (migration in search of work), and flow of capital (short- or long-term investment over long distances)."
+
+[[card]]
+id = "hist-03-022"
+kind = "long"
+topic = "Corn Laws"
+origin = "novel"
+ref = "NCERT p.57–58"
+assessment = "internal"
+marks = 5
+prompt = "Explain how the abolition of the Corn Laws helped a global agricultural economy take shape."
+answer = """
+- Population growth and urban expansion raised the demand for food grains in Britain. Under pressure from landed groups, the government restricted corn imports through the Corn Laws, keeping food prices high.
+- Industrialists and urban dwellers, unhappy with high prices, forced their abolition. Food could now be imported more cheaply than it could be grown at home.
+- British agriculture could not compete. Land lay uncultivated and thousands were thrown out of work, flocking to cities or migrating overseas.
+- Food prices fell and consumption rose. Lands in Eastern Europe, Russia, America and Australia were cleared to meet British demand.
+- This needed railways, ports, homes and settlements: capital flowed from London, and labour migrated to America and Australia. By 1890 a global agricultural economy had emerged.
+"""
+points = [
+  "Corn Laws restricted imports; prices high",
+  "Abolished under pressure from industrialists and urban dwellers",
+  "Cheap imports; British farmland abandoned; unemployment",
+  "Land cleared abroad to feed Britain",
+  "Railways and ports built; capital from London; mass migration",
+]
+
+[[card]]
+id = "hist-03-023"
+kind = "mcq"
+topic = "Migration"
+origin = "novel"
+ref = "NCERT p.58"
+assessment = "internal"
+prompt = "Roughly how many people emigrated from Europe to America and Australia in the 19th century?"
+options = ["5 million", "15 million", "50 million", "150 million"]
+correct = "c"
+explain = "Nearly 50 million from Europe. Worldwide, about 150 million left their homes."
+
+[[card]]
+id = "hist-03-024"
+kind = "flash"
+topic = "Canal Colonies"
+origin = "novel"
+ref = "NCERT p.59"
+assessment = "internal"
+prompt = "What were the Canal Colonies?"
+answer = "Areas in west Punjab irrigated by a network of canals built by the British Indian government, which turned semi-desert into fertile land growing wheat and cotton for export. They were settled by peasants from other parts of Punjab."
+
+[[card]]
+id = "hist-03-025"
+kind = "short"
+topic = "Technology"
+origin = "novel"
+ref = "NCERT p.59–60"
+assessment = "internal"
+marks = 3
+prompt = "How did refrigerated ships transform the meat trade and life in Europe?"
+answer = """
+- Until the 1870s, animals were shipped live from America to Europe. They took up a lot of space, and many died, fell ill or became unfit to eat, so meat was a luxury beyond the reach of the poor.
+- Refrigerated ships allowed animals to be slaughtered at the starting point (America, Australia, New Zealand) and shipped as frozen meat. This cut shipping costs and lowered meat prices.
+- The European poor could add meat, butter and eggs to their monotonous diet of bread and potatoes. Better living conditions promoted social peace at home and support for imperialism abroad.
+"""
+points = [
+  "Live shipping was costly and wasteful",
+  "Refrigeration: slaughter at source, ship frozen",
+  "Lower shipping costs and meat prices",
+  "Varied diet for the European poor",
+  "Social peace and support for imperialism",
+]
+
+[[card]]
+id = "hist-03-026"
+kind = "mcq"
+topic = "Technology"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q1 · NCERT p.59"
+assessment = "internal"
+prompt = "What helped in the colonisation of Asian and African countries?"
+options = [
+  "Intergovernmental policies for the expansion of trade",
+  "Governmental invitations to the mother countries for expansion",
+  "Technology, investments and improvement in transport",
+  "Capitalists of these regions wanted trade with colonial powers",
+]
+correct = "c"
+
+[[card]]
+id = "hist-03-027"
+kind = "flash"
+topic = "Colonialism"
+origin = "novel"
+ref = "NCERT p.61"
+assessment = "internal"
+prompt = "Why do some African borders run in straight lines?"
+answer = "In 1885 the big European powers met in Berlin to complete the carving up of Africa among themselves, drawing borders almost as if with a ruler."
+
+[[card]]
+id = "hist-03-028"
+kind = "long"
+topic = "Rinderpest"
+origin = "novel"
+ref = "NCERT p.62–63"
+assessment = "internal"
+marks = 5
+prompt = "How did rinderpest help European colonisers subdue Africa?"
+answer = """
+- Africa had abundant land and a small population. Land and livestock sustained livelihoods, so people rarely worked for wages. Europeans who came to set up plantations and mines faced a shortage of labour.
+- Employers imposed heavy taxes payable only through wage work, changed inheritance laws so that only one family member inherited land, and confined mineworkers in compounds.
+- Rinderpest arrived in the late 1880s through infected cattle imported from British Asia to feed Italian soldiers invading Eritrea. It swept west ‘like forest fire’, reaching the Atlantic coast in 1892 and the Cape five years later, killing 90 per cent of cattle.
+- The loss of cattle destroyed African livelihoods.
+- Planters, mine owners and colonial governments monopolised the scarce remaining cattle to strengthen their power and force Africans into the labour market.
+"""
+points = [
+  "Africans had land and cattle; little need for wage work",
+  "Taxes, inheritance laws, compounds to force labour",
+  "Rinderpest via cattle for Italian army in Eritrea",
+  "Killed 90% of cattle; livelihoods destroyed",
+  "Colonisers controlled scarce cattle; Africans forced into wage labour",
+]
+
+[[card]]
+id = "hist-03-029"
+kind = "flash"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.63 (New words)"
+assessment = "internal"
+prompt = "Define indentured labour."
+answer = "A bonded labourer under contract to work for an employer for a specific amount of time, to pay off his passage to a new country or home."
+
+[[card]]
+id = "hist-03-030"
+kind = "long"
+topic = "Indentured labour"
+origin = "novel"
+ref = "NCERT p.63–65"
+assessment = "internal"
+marks = 5
+prompt = "Why has 19th-century indenture been described as a ‘new system of slavery’? How did workers cope?"
+answer = """
+- Most indentured workers came from eastern UP, Bihar, central India and the dry districts of Tamil Nadu, where cottage industries declined, rents rose and lands were cleared for mines and plantations. Indebted, the poor were forced to migrate.
+- Agents paid by commission gave false information about destinations, travel, work and living conditions. Sometimes they forcibly abducted less willing migrants.
+- On plantations, living and working conditions were harsh and workers had few legal rights. Hence the description ‘new system of slavery’.
+- Workers coped by escaping into the wilds, though they were punished severely if caught, and by creating new cultural forms: the Hosay carnival in Trinidad (from Muharram), links to Rastafarianism, and ‘chutney music’.
+- Indenture was abolished in 1921 after nationalist opposition.
+"""
+points = [
+  "Poverty and debt pushed migration",
+  "Agents' false promises and abduction",
+  "Harsh conditions; few legal rights",
+  "Escape into the wilds",
+  "Cultural fusion: Hosay, chutney music",
+  "Abolished in 1921",
+]
+
+[[card]]
+id = "hist-03-031"
+kind = "match"
+topic = "Indentured labour"
+origin = "novel"
+ref = "NCERT p.64"
+assessment = "internal"
+prompt = "Match the cultural expression with its place or origin."
+pairs = [
+  ["Hosay", "Trinidad carnival from the Muharram procession"],
+  ["Chutney music", "Popular in Trinidad and Guyana"],
+  ["Rastafarianism", "Protest religion linked to Indian migrants in the Caribbean"],
+]
+
+[[card]]
+id = "hist-03-032"
+kind = "mcq"
+topic = "Indentured labour"
+origin = "novel"
+ref = "NCERT p.64"
+assessment = "internal"
+prompt = "The main destinations of Indian indentured migrants included:"
+options = [
+  "Trinidad, Guyana, Surinam, Mauritius and Fiji",
+  "Britain, France and the Netherlands",
+  "Argentina, Brazil and Chile",
+  "Japan, Korea and the Philippines",
+]
+correct = "a"
+
+[[card]]
+id = "hist-03-033"
+kind = "flash"
+topic = "Indian entrepreneurs"
+origin = "novel"
+ref = "NCERT p.65"
+assessment = "internal"
+prompt = "Who were the Shikaripuri Shroffs and Nattukottai Chettiars?"
+answer = "Groups of Indian bankers and traders who financed export agriculture in Central and Southeast Asia, with their own funds or with funds borrowed from European banks. They had a sophisticated system for transferring money over large distances."
+
+[[card]]
+id = "hist-03-034"
+kind = "short"
+topic = "Indian trade"
+origin = "novel"
+ref = "NCERT p.65–67"
+assessment = "internal"
+marks = 3
+prompt = "How did India's export trade change during the 19th century?"
+answer = """
+- British industrialists got tariffs imposed on cloth imports into Britain, so fine Indian cotton exports declined. Indian textiles also faced British competition in other markets.
+- The share of cotton textiles in India's exports fell from about 30% (c. 1800) to 15% (1815) and below 3% by the 1870s.
+- Raw material exports rose: raw cotton from 5% to 35% of exports (1812–1871), plus indigo. Opium to China became for a while India's single largest export.
+"""
+points = [
+  "British tariffs on Indian cloth",
+  "Cotton textiles fell from 30% to below 3% of exports",
+  "Raw cotton rose from 5% to 35%",
+  "Indigo and opium exports grew",
+]
+
+[[card]]
+id = "hist-03-035"
+kind = "short"
+topic = "Indian trade"
+origin = "novel"
+ref = "NCERT p.67"
+assessment = "internal"
+marks = 3
+prompt = "How did India help Britain balance its trade in the late 19th century?"
+answer = """
+- British exports to India were worth much more than British imports from India, so Britain had a trade surplus with India.
+- Britain used this surplus to balance its deficits with other countries (multilateral settlement).
+- The surplus also paid ‘home charges’: private remittances by British officials and traders, interest on India's external debt, and pensions of British officials in India.
+"""
+points = [
+  "Britain's trade surplus with India",
+  "Used to settle deficits with other countries (multilateral settlement)",
+  "Paid home charges: remittances, debt interest, pensions",
+]
+
+# ═══ INTERNAL: 3 Inter-war economy ══════════════════════════════════════════
+
+[[card]]
+id = "hist-03-036"
+kind = "short"
+topic = "First World War"
+origin = "novel"
+ref = "NCERT p.68"
+assessment = "internal"
+marks = 3
+prompt = "Why is the First World War called the first modern industrial war?"
+answer = """
+- It involved the world's leading industrial nations, which harnessed modern industry to inflict maximum destruction.
+- Machine guns, tanks, aircraft and chemical weapons, all products of large-scale industry, were used on a massive scale.
+- Millions of soldiers were moved to the front by large ships and trains. The scale of death (9 million dead, 20 million injured) was unthinkable before the industrial age.
+"""
+points = [
+  "Leading industrial nations fought each other",
+  "Machine guns, tanks, aircraft, chemical weapons",
+  "Mass transport of soldiers by ships and trains",
+  "9 million dead, 20 million injured",
+]
+
+[[card]]
+id = "hist-03-037"
+kind = "ar"
+topic = "First World War"
+origin = "novel"
+ref = "NCERT p.69"
+assessment = "internal"
+assertion = "The First World War transformed the US from an international debtor into an international creditor."
+reason = "Britain borrowed large sums of money from US banks and the US public to pay for the war."
+correct = "a"
+
+[[card]]
+id = "hist-03-038"
+kind = "short"
+topic = "Post-war recovery"
+origin = "novel"
+ref = "NCERT p.69"
+assessment = "internal"
+marks = 3
+prompt = "Why did Britain face a prolonged economic crisis after the First World War?"
+answer = """
+- While Britain was preoccupied with war, industries developed in India and Japan, and Britain could not regain its dominance in the Indian market or compete with Japan.
+- It was burdened with huge external debts from borrowing from the US.
+- When the war boom ended, production contracted. The government cut war spending, and in 1921 one in five British workers was out of work.
+"""
+points = [
+  "Lost markets to Indian and Japanese industry",
+  "Huge debts to the US",
+  "End of war boom; spending cuts",
+  "1 in 5 workers unemployed in 1921",
+]
+
+[[card]]
+id = "hist-03-039"
+kind = "short"
+topic = "Mass production"
+origin = "novel"
+ref = "NCERT p.70"
+assessment = "internal"
+marks = 3
+prompt = "Explain Henry Ford's assembly line and its impact on workers."
+answer = """
+- Ford adapted the assembly line of a Chicago slaughterhouse to his Detroit car plant. Each worker repeated a single task at a pace set by the conveyor belt. The T-Model came off the line every three minutes; it was the world's first mass-produced car.
+- Workers could not cope with the stress and quit in large numbers. Ford doubled the daily wage to $5 (January 1914) but banned trade unions.
+- He recovered the wage by repeatedly speeding up the line, calling the wage rise his ‘best cost-cutting decision’.
+"""
+points = [
+  "Adapted from Chicago slaughterhouse",
+  "One repetitive task at conveyor's pace",
+  "T-Model every three minutes",
+  "$5 wage, unions banned",
+  "Line speeded up to recover costs",
+]
+
+[[card]]
+id = "hist-03-040"
+kind = "long"
+topic = "Great Depression"
+origin = "novel"
+ref = "NCERT p.71–72"
+assessment = "internal"
+marks = 5
+prompt = "What were the causes of the Great Depression, and how did it affect the US?"
+answer = """
+Causes:
+- Agricultural overproduction: as prices fell, farmers produced more to maintain income, worsening the glut. Produce rotted for lack of buyers.
+- Many countries financed investment through US loans. US overseas lending fell from over $1 billion (first half of 1928) to a quarter of that a year later, causing acute crises in borrowing countries.
+- The US doubled import duties, a further blow to world trade.
+
+Effects on the US:
+- Banks cut lending and recalled loans. Farms could not sell harvests and businesses collapsed. Households lost homes and cars.
+- The banking system collapsed: over 4,000 banks closed by 1933, and about 110,000 companies collapsed between 1929 and 1932.
+"""
+points = [
+  "Agricultural overproduction and falling prices",
+  "Withdrawal of US overseas loans",
+  "US doubled import duties",
+  "Loans recalled; households and businesses ruined",
+  "4,000+ banks and 110,000 companies collapsed",
+]
+
+[[card]]
+id = "hist-03-041"
+kind = "long"
+topic = "India and the Depression"
+origin = "novel"
+ref = "NCERT p.72–73"
+assessment = "internal"
+marks = 5
+prompt = "How did the Great Depression affect India?"
+answer = """
+- India's exports and imports nearly halved between 1928 and 1934, and wheat prices fell by 50%.
+- Peasants suffered more than urban dwellers. Though agricultural prices fell sharply, the colonial government refused to reduce revenue demands.
+- Producers for the world market were worst hit. Bengal's raw jute prices crashed over 60% as gunny exports collapsed, and indebted jute growers sank deeper into debt.
+- Peasants used up savings, mortgaged land and sold jewellery. India became an exporter of gold, which helped Britain's recovery but not the peasant.
+- Rural India was seething with unrest when the Civil Disobedience Movement was launched. Urban India fared better: people with fixed incomes gained from falling prices, and industry grew with tariff protection.
+"""
+points = [
+  "Trade halved; wheat prices fell 50%",
+  "Revenue not reduced; peasants hit hardest",
+  "Jute prices crashed over 60%",
+  "Debt, mortgages, gold exports",
+  "Rural unrest; urban fixed-income groups better off",
+]
+
+# ═══ INTERNAL: 4 Post-war era ═══════════════════════════════════════════════
+
+[[card]]
+id = "hist-03-042"
+kind = "short"
+topic = "Bretton Woods"
+origin = "novel"
+ref = "NCERT p.74–75"
+assessment = "internal"
+marks = 3
+prompt = "What two lessons did economists and politicians draw from the inter-war economic experience?"
+answer = """
+- An industrial society based on mass production cannot be sustained without mass consumption. That needs high, stable incomes, which need steady full employment. Markets alone cannot guarantee this, so governments must intervene to minimise fluctuations in price, output and employment.
+- Full employment could be achieved only if governments had the power to control flows of goods, capital and labour.
+"""
+points = [
+  "Mass production needs mass consumption",
+  "Stable incomes need full employment",
+  "Government intervention required",
+  "Control over flows of goods, capital, labour",
+]
+
+[[card]]
+id = "hist-03-043"
+kind = "match"
+topic = "Bretton Woods"
+origin = "novel"
+ref = "NCERT p.75"
+assessment = "internal"
+prompt = "Match each term with its description."
+pairs = [
+  ["IMF", "Deals with external surpluses and deficits of members"],
+  ["World Bank (IBRD)", "Finances post-war reconstruction"],
+  ["Bretton Woods system", "Fixed exchange rates pegged to the dollar"],
+  ["Dollar under Bretton Woods", "Anchored to gold at $35 per ounce"],
+]
+
+[[card]]
+id = "hist-03-044"
+kind = "mcq"
+topic = "Bretton Woods"
+origin = "novel"
+ref = "NCERT p.75"
+assessment = "internal"
+prompt = "The framework of the post-war international economic system was agreed at Bretton Woods, New Hampshire, in:"
+options = ["July 1944", "June 1919", "October 1929", "August 1947"]
+correct = "a"
+
+[[card]]
+id = "hist-03-045"
+kind = "short"
+topic = "Decolonisation"
+origin = "novel"
+ref = "NCERT p.76"
+assessment = "internal"
+marks = 3
+prompt = "Why did developing countries organise as the G-77, and what did they demand?"
+answer = """
+- Newly independent nations were burdened by poverty and came under the guidance of IMF and World Bank, agencies dominated by former colonial powers.
+- Former colonial powers and large corporations still controlled vital resources such as minerals and land cheaply, and developing countries did not benefit from the West's fast growth in the 1950s–60s.
+- As the Group of 77 they demanded a New International Economic Order (NIEO): real control over their natural resources, more development assistance, fairer prices for raw materials, and better access for their manufactured goods.
+"""
+points = [
+  "Dominated by agencies of former colonial powers",
+  "Resources still controlled by outsiders",
+  "No share in Western growth",
+  "G-77 demanded NIEO: control over resources, fair prices, market access",
+]
+
+[[card]]
+id = "hist-03-046"
+kind = "chrono"
+topic = "Timeline"
+origin = "novel"
+ref = "NCERT p.57–76"
+assessment = "internal"
+prompt = "Arrange these 19th- and 20th-century events in order."
+items = [
+  "Berlin conference completes carving up of Africa",
+  "Rinderpest reaches Africa's Atlantic coast",
+  "Ford doubles the daily wage to $5",
+  "Indentured labour abolished",
+  "Great Depression begins",
+  "Bretton Woods conference",
+]
+explain = "1885 → 1892 → 1914 → 1921 → 1929 → 1944."
+
+[[card]]
+id = "hist-03-047"
+kind = "case"
+topic = "Indentured labour"
+origin = "novel"
+ref = "NCERT p.65 (Source A)"
+assessment = "internal"
+title = "Testimony of Ram Narain Tewary, indentured on Demerara"
+passage = """
+‘… in spite of my best efforts, I could not properly do the works that were allotted to me … In a few days I got my hands bruised all over and I could not go to work for a week for which I was prosecuted and sent to jail for 14 days … new emigrants find the tasks allotted to them extremely heavy and cannot complete them in a day … Deductions are also made from wages if the work is considered to have been done unsatisfactorily. Many people cannot therefore earn their full wages and are punished in various ways …’
+"""
+[[card.sub]]
+prompt = "What punishment did Tewary receive, and for what?"
+answer = "He was prosecuted and jailed for 14 days because he could not go to work for a week after his hands were bruised."
+marks = 1
+[[card.sub]]
+prompt = "How were wages used to control indentured workers?"
+answer = "Deductions were made from wages if work was judged unsatisfactory, so many could not earn their full wages."
+marks = 1
+[[card.sub]]
+prompt = "How does the testimony support calling indenture a ‘new system of slavery’?"
+answer = "Tasks were impossibly heavy, failure was criminally punished with jail, wages were cut at the employer's discretion, and workers had few legal rights. Bonded, coerced labour like this resembled slavery."
+points = ["Heavy tasks and criminal punishment", "Arbitrary wage cuts; no rights"]
+marks = 2

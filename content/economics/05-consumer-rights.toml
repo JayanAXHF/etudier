@@ -1,0 +1,171 @@
+[chapter]
+subject = "economics"
+number = 5
+title = "Consumer Rights"
+source = "NCERT Understanding Economic Development, ch. 5 (jess205; written from the NCERT chapter, PDF not available locally)"
+assessment = "internal"
+syllabus = "Project work only. Not assessed in the board exam (CBSE 2025-26)."
+
+[[card]]
+id = "eco-05-001"
+kind = "short"
+topic = "Exploitation in the marketplace"
+origin = "novel"
+ref = "NCERT Econ ch.5 · The consumer in the marketplace"
+marks = 3
+prompt = "How are consumers exploited in the marketplace?"
+answer = """
+- Underweight and under-measurement of goods, and higher prices than the maximum retail price.
+- Sub-standard or adulterated goods, such as adulterated oil, ghee and spices, and duplicate or expired medicines.
+- False or incomplete information about products, unsafe products, poor after-sales service, and rude behaviour.
+- Large companies with huge wealth and power manipulate the market through misleading advertisements and by dominating supply.
+"""
+points = [
+  "Underweight and overpricing",
+  "Adulteration; fake or expired goods",
+  "False information; unsafe goods",
+  "Power of big companies; misleading adverts",
+]
+
+[[card]]
+id = "eco-05-002"
+kind = "short"
+topic = "Consumer movement"
+origin = "novel"
+ref = "NCERT Econ ch.5 · Consumer movement"
+marks = 3
+prompt = "How did the consumer movement arise in India?"
+answer = """
+- It arose as a ‘social force’ out of consumers' dissatisfaction with unfair practices of sellers, with no legal system to protect them.
+- In the 1960s it was organised in response to food shortages, hoarding, black marketing, and adulteration of food and edible oil. Consumer groups wrote articles and held exhibitions.
+- Consumer groups grew in number. Their efforts led the government to enact COPRA (the Consumer Protection Act) in 1986, later replaced by the Consumer Protection Act 2019.
+"""
+points = [
+  "Social force against unfair practices",
+  "1960s: shortages, hoarding, adulteration",
+  "Consumer groups formed",
+  "COPRA 1986; new Act 2019",
+]
+
+[[card]]
+id = "eco-05-003"
+kind = "match"
+topic = "Consumer rights"
+origin = "novel"
+ref = "NCERT Econ ch.5"
+prompt = "Match the consumer right with its meaning."
+pairs = [
+  ["Right to safety", "Protection against goods and services hazardous to life and property"],
+  ["Right to be informed", "Details of ingredients, price, batch, date of manufacture and expiry"],
+  ["Right to choose", "Freedom to choose among goods without being forced to buy extra"],
+  ["Right to seek redressal", "Compensation against unfair practices and exploitation"],
+  ["Right to represent", "Being heard in consumer courts and consumer protection councils"],
+]
+
+[[card]]
+id = "eco-05-004"
+kind = "ar"
+topic = "Consumer rights"
+origin = "novel"
+ref = "NCERT Econ ch.5"
+assertion = "Manufacturers must display details such as ingredients, price, batch number and expiry date on packages."
+reason = "Consumers have the right to be informed about the goods and services they buy."
+correct = "a"
+
+[[card]]
+id = "eco-05-005"
+kind = "flash"
+topic = "Consumer rights"
+origin = "novel"
+ref = "NCERT Econ ch.5 · RTI"
+prompt = "How did the Right to Information Act 2005 extend consumers' right to information?"
+answer = "It lets citizens get information about the functioning of government departments, extending the scope of the right to be informed."
+
+[[card]]
+id = "eco-05-006"
+kind = "short"
+topic = "Consumer courts"
+origin = "novel"
+ref = "NCERT Econ ch.5 · Where to seek redressal"
+marks = 3
+prompt = "Describe the three-tier quasi-judicial machinery for redressal of consumer disputes."
+answer = """
+- Under the Consumer Protection Act, a three-tier system of consumer disputes redressal commissions was set up: District, State and National.
+- The District Commission handles cases involving smaller claims, the State Commission larger ones, and the National Commission the largest. Each also hears appeals from the level below.
+- A consumer can file a complaint without hiring a lawyer. Consumer courts aim to give quick and inexpensive justice.
+"""
+points = [
+  "District, State and National commissions",
+  "Divided by value of claims; appeals upward",
+  "Quick, inexpensive; no lawyer required",
+]
+
+[[card]]
+id = "eco-05-007"
+kind = "match"
+topic = "Standardisation"
+origin = "novel"
+ref = "NCERT Econ ch.5 · Logos"
+prompt = "Match the certification mark with its products."
+pairs = [
+  ["ISI", "Industrial and consumer goods (by BIS)"],
+  ["Agmark", "Agricultural products"],
+  ["Hallmark", "Jewellery (gold purity)"],
+]
+
+[[card]]
+id = "eco-05-008"
+kind = "flash"
+topic = "Consumer movement"
+origin = "novel"
+ref = "NCERT Econ ch.5"
+prompt = "When is National Consumers' Day in India, and why?"
+answer = "24 December, the day the Consumer Protection Act was enacted in 1986."
+
+[[card]]
+id = "eco-05-009"
+kind = "flash"
+topic = "Consumer movement"
+origin = "novel"
+ref = "NCERT Econ ch.5"
+prompt = "What is Consumers International?"
+answer = "An umbrella body of consumer organisations from over a hundred countries. In 1985 the United Nations adopted the UN Guidelines for Consumer Protection, a tool for nations to protect consumers and a basis for advocacy groups."
+
+[[card]]
+id = "eco-05-010"
+kind = "short"
+topic = "Consumer responsibilities"
+origin = "novel"
+ref = "NCERT Econ ch.5"
+marks = 3
+prompt = "What are the responsibilities of a consumer?"
+answer = """
+- Buy goods with quality marks (ISI, Agmark, Hallmark) and check labels for price, ingredients and expiry.
+- Ask for a cash memo or bill as proof of purchase, needed to file a complaint.
+- Be aware of their rights, and file complaints against unfair practices, through consumer groups if needed.
+"""
+points = [
+  "Check quality marks and labels",
+  "Take a bill or cash memo",
+  "Know rights and complain",
+]
+
+[[card]]
+id = "eco-05-011"
+kind = "mcq"
+topic = "Consumer rights"
+origin = "novel"
+ref = "NCERT Econ ch.5"
+prompt = "A shopkeeper refuses to sell a toothpaste unless the buyer also buys a toothbrush. Which right is violated?"
+options = ["Right to safety", "Right to choose", "Right to be informed", "Right to represent"]
+correct = "b"
+
+[[card]]
+id = "eco-05-012"
+kind = "ar"
+topic = "Consumer movement"
+origin = "novel"
+ref = "NCERT Econ ch.5"
+assertion = "The consumer movement in India still has a long way to go."
+reason = "Consumer redressal is often cumbersome, expensive and slow, and awareness among consumers is limited."
+correct = "a"

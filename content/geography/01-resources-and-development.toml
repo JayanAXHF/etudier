@@ -1,0 +1,716 @@
+[chapter]
+subject = "geography"
+number = 1
+title = "Resources and Development"
+source = "NCERT Contemporary India II, ch. 1 (jess101.pdf)"
+syllabus = "Fully in the board exam. Map: identify major soil types."
+
+# ── Resources ───────────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-01-001"
+kind = "flash"
+topic = "Resources"
+origin = "novel"
+ref = "NCERT p.1"
+prompt = "Define a resource."
+answer = "Everything available in our environment that can be used to satisfy our needs, provided it is technologically accessible, economically feasible and culturally acceptable."
+
+[[card]]
+id = "geo-01-002"
+kind = "short"
+topic = "Resources"
+origin = "novel"
+ref = "NCERT p.1"
+marks = 3
+prompt = "‘Resources are not free gifts of nature.’ Explain."
+answer = """
+- Resources are a function of human activities. Human beings transform materials available in the environment into resources and use them.
+- This transformation involves an interactive relationship between nature, technology and institutions. Humans interact with nature through technology and create institutions to speed up economic development.
+- Human beings themselves are essential components of resources.
+"""
+points = [
+  "Resources are a function of human activities",
+  "Nature, technology and institutions interact",
+  "Humans are themselves essential components",
+]
+
+[[card]]
+id = "geo-01-003"
+kind = "match"
+topic = "Classification"
+origin = "novel"
+ref = "NCERT p.1–2 Fig. 1.2"
+prompt = "Match each basis of classification with the resource types it produces."
+pairs = [
+  ["Origin", "Biotic and abiotic"],
+  ["Exhaustibility", "Renewable and non-renewable"],
+  ["Ownership", "Individual, community, national, international"],
+  ["Status of development", "Potential, developed, stock, reserves"],
+]
+
+[[card]]
+id = "geo-01-004"
+kind = "match"
+topic = "Classification"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q7 · NCERT Fig. 1.2"
+prompt = "Match the resource type with its example."
+pairs = [
+  ["Renewable resources", "Forests and wildlife"],
+  ["Non-renewable resources", "Minerals and fossil fuels"],
+  ["National resources", "Roads, canals and railways"],
+  ["International resources", "Oceanic resources beyond 200 nautical miles"],
+]
+
+[[card]]
+id = "geo-01-005"
+kind = "flash"
+topic = "Classification"
+origin = "novel"
+ref = "NCERT Fig. 1.2"
+prompt = "Distinguish biotic from abiotic resources, with examples."
+answer = "Biotic resources are obtained from the biosphere and have life: human beings, flora and fauna, fisheries, livestock. Abiotic resources are composed of non-living things: rocks and metals."
+
+[[card]]
+id = "geo-01-006"
+kind = "short"
+topic = "Classification"
+origin = "novel"
+ref = "NCERT Fig. 1.2"
+marks = 3
+prompt = "Distinguish between potential resources, stock and reserves."
+answer = """
+- Potential resources are found in a region but not yet used, for example wind and solar energy in Rajasthan and Gujarat.
+- Stock is materials that could satisfy human needs but that humans lack the technology to access, for example using hydrogen from water as energy.
+- Reserves are the subset of stock that can be put to use with existing technology but whose use has not started and is kept for the future, for example water in dams and forests.
+"""
+points = [
+  "Potential: present but unused (Rajasthan wind and solar)",
+  "Stock: no technology to access (hydrogen from water)",
+  "Reserves: usable subset kept for future (dam water, forests)",
+]
+
+[[card]]
+id = "geo-01-007"
+kind = "mcq"
+topic = "Classification"
+origin = "novel"
+ref = "NCERT Fig. 1.2"
+prompt = "The ocean beyond 200 nautical miles of the Exclusive Economic Zone is an example of which resource?"
+options = ["National", "Community", "International", "Potential"]
+correct = "c"
+explain = "No country can use these resources without the agreement of international institutions."
+
+[[card]]
+id = "geo-01-008"
+kind = "ar"
+topic = "Classification"
+origin = "novel"
+ref = "NCERT Fig. 1.2"
+assertion = "Rajasthan and Gujarat have enormous potential for wind and solar energy, but these have not been developed fully."
+reason = "Potential resources are found in a region but have not been utilised."
+correct = "a"
+
+# ── Development & sustainability ────────────────────────────────────────────
+
+[[card]]
+id = "geo-01-009"
+kind = "short"
+topic = "Development of resources"
+origin = "novel"
+ref = "NCERT p.2"
+marks = 3
+prompt = "What major problems arose from the indiscriminate use of resources?"
+answer = """
+- Resources were depleted to satisfy the greed of a few individuals.
+- Resources accumulated in a few hands, dividing society into haves and have-nots.
+- Indiscriminate exploitation caused global ecological crises: global warming, ozone layer depletion, environmental pollution and land degradation.
+"""
+points = [
+  "Depletion for the greed of a few",
+  "Accumulation in few hands: haves and have-nots",
+  "Global ecological crises",
+]
+
+[[card]]
+id = "geo-01-010"
+kind = "flash"
+topic = "Sustainable development"
+origin = "novel"
+ref = "NCERT p.2"
+prompt = "Define sustainable economic development."
+answer = "Development should take place without damaging the environment, and development in the present should not compromise the needs of future generations."
+
+[[card]]
+id = "geo-01-011"
+kind = "short"
+topic = "Sustainable development"
+origin = "novel"
+ref = "NCERT p.2"
+marks = 3
+prompt = "What was the Rio de Janeiro Earth Summit (1992), and what is Agenda 21?"
+answer = """
+- In June 1992 more than 100 heads of state met at Rio de Janeiro, Brazil, for the first International Earth Summit, to address environmental protection and socio-economic development globally.
+- They signed the Declaration on Global Climatic Change and Biological Diversity, endorsed the global Forest Principles, and adopted Agenda 21.
+- Agenda 21 aims at global sustainable development, combating environmental damage, poverty and disease through global cooperation. A major objective is that every local government draws up its own local Agenda 21.
+"""
+points = [
+  "June 1992, over 100 heads of state at Rio",
+  "Declaration on Climate Change and Biodiversity; Forest Principles",
+  "Agenda 21: sustainable development through cooperation",
+  "Local Agenda 21 for each local government",
+]
+
+[[card]]
+id = "geo-01-012"
+kind = "mcq"
+topic = "Sustainable development"
+origin = "novel"
+ref = "NCERT p.2"
+prompt = "One major objective of Agenda 21 is that:"
+options = [
+  "Every country should ban the use of fossil fuels",
+  "Every local government should draw its own local Agenda 21",
+  "Developed countries should fund all conservation",
+  "All forests should be nationalised",
+]
+correct = "b"
+
+# ── Resource planning ───────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-01-013"
+kind = "short"
+topic = "Resource planning"
+origin = "novel"
+ref = "NCERT p.2–3"
+marks = 3
+prompt = "Why is resource planning essential in India? Give examples."
+answer = """
+- India has enormous diversity in resource availability. Some regions are rich in some resources and poor in others.
+- Jharkhand, Chhattisgarh and Madhya Pradesh are rich in minerals and coal. Arunachal Pradesh has abundant water but lacks infrastructure. Rajasthan has solar and wind energy but lacks water. Ladakh has a rich cultural heritage but lacks water, infrastructure and some vital minerals.
+- This calls for balanced resource planning at the national, state, regional and local levels.
+"""
+points = [
+  "Uneven distribution of resources",
+  "Examples: Jharkhand minerals, Arunachal water, Rajasthan solar, Ladakh",
+  "Balanced planning at all levels",
+]
+
+[[card]]
+id = "geo-01-014"
+kind = "chrono"
+topic = "Resource planning"
+origin = "novel"
+ref = "NCERT p.3"
+prompt = "Arrange the steps of resource planning in India in order."
+items = [
+  "Identify and inventory resources: surveying, mapping, estimation",
+  "Evolve a planning structure with technology, skill and institutions",
+  "Match resource development plans with national development plans",
+]
+
+[[card]]
+id = "geo-01-015"
+kind = "mcq"
+topic = "Resource planning"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q10 · NCERT p.3"
+prompt = "What is essential for resource development to contribute to overall development?"
+options = [
+  "The availability of resources alone is enough",
+  "The presence of foreign invaders and their governance",
+  "Technological development and institutional changes",
+  "Only human resources can contribute to development",
+]
+correct = "c"
+
+[[card]]
+id = "geo-01-016"
+kind = "ar"
+topic = "Resource planning"
+origin = "novel"
+ref = "NCERT p.3"
+assertion = "Some resource-rich regions in India are economically backward."
+reason = "Mere availability of resources, without matching changes in technology and institutions, may hinder development."
+correct = "a"
+
+[[card]]
+id = "geo-01-017"
+kind = "flash"
+topic = "Resource planning"
+origin = "novel"
+ref = "NCERT p.3"
+prompt = "What does the history of colonisation show about resources and development?"
+answer = "Rich resources in colonies attracted foreign invaders. It was the colonisers' higher technological development that let them exploit those resources and dominate. So resources contribute to development only with appropriate technology and institutional change."
+
+# ── Conservation ────────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-01-018"
+kind = "match"
+topic = "Conservation"
+origin = "novel"
+ref = "NCERT p.3–4"
+prompt = "Match the landmark in resource conservation with its contribution."
+pairs = [
+  ["Club of Rome (1968)", "First systematic advocacy of conservation internationally"],
+  ["Schumacher, Small is Beautiful (1974)", "Restated Gandhian philosophy"],
+  ["Brundtland Commission Report (1987)", "Introduced ‘Sustainable Development’; Our Common Future"],
+  ["Rio Earth Summit (1992)", "Agenda 21"],
+]
+
+[[card]]
+id = "geo-01-019"
+kind = "flash"
+topic = "Conservation"
+origin = "novel"
+ref = "NCERT p.3–4"
+prompt = "What was Gandhiji's view on resource conservation?"
+answer = "‘There is enough for everybody's need and not for anybody's greed.’ He blamed greedy, selfish individuals and the exploitative nature of modern technology for resource depletion, and wanted to replace mass production with production by the masses."
+
+[[card]]
+id = "geo-01-020"
+kind = "long"
+topic = "Conservation"
+origin = "ncert-exercise"
+ref = "NCERT p.12 Q3(ii) · p.2–4"
+marks = 5
+prompt = "How have technical and economic development led to more consumption of resources?"
+answer = """
+- Technological development made it possible to exploit resources that were earlier inaccessible: deep mining, oil drilling, large dams.
+- Industrialisation and mass production demanded ever more raw materials, energy and minerals.
+- Economic growth raised incomes and created consumerist lifestyles with greater demand for goods, transport and energy.
+- Colonisers' superior technology allowed exploitation of colonies' resources for their own development.
+- This led to depletion, accumulation in few hands and ecological crises like global warming, so sustainable development and conservation are needed.
+"""
+points = [
+  "Technology makes more resources accessible",
+  "Industrialisation and mass production need raw materials",
+  "Higher incomes increase consumption",
+  "Colonial exploitation through technology",
+  "Result: depletion and ecological crisis",
+]
+
+# ── Land ────────────────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-01-021"
+kind = "match"
+topic = "Land resources"
+origin = "novel"
+ref = "NCERT p.4"
+prompt = "Match India's relief feature with its share of land area and its value."
+pairs = [
+  ["Plains (about 43%)", "Facilities for agriculture and industry"],
+  ["Mountains (about 30%)", "Perennial flow of rivers, tourism, ecology"],
+  ["Plateaus (about 27%)", "Minerals, fossil fuels and forests"],
+]
+
+[[card]]
+id = "geo-01-022"
+kind = "match"
+topic = "Land utilisation"
+origin = "novel"
+ref = "NCERT p.4"
+prompt = "Match the land category with its definition."
+pairs = [
+  ["Current fallow", "Left uncultivated for one or less than one agricultural year"],
+  ["Other than current fallow", "Left uncultivated for the past 1 to 5 agricultural years"],
+  ["Culturable waste land", "Left uncultivated for more than 5 agricultural years"],
+  ["Net sown area", "Physical extent of land on which crops are sown and harvested"],
+  ["Gross cropped area", "Net sown area plus area sown more than once in a year"],
+]
+
+[[card]]
+id = "geo-01-023"
+kind = "long"
+topic = "Land use pattern"
+origin = "ncert-exercise"
+ref = "NCERT p.12 Q3(i) · p.4–6"
+marks = 5
+prompt = "Explain the land use pattern in India. Why has the land under forest not increased much since 1960–61?"
+answer = """
+- Land use is decided by physical factors (topography, climate, soil) and human factors (population density, technology, culture).
+- India's geographical area is 3.28 million sq km, but land use data exist for only about 93%. Reporting from most north-eastern states except Assam is incomplete, and areas occupied by Pakistan and China are unsurveyed.
+- Net sown area varies by state: over 80% in Punjab and Haryana, under 10% in Arunachal Pradesh, Mizoram, Manipur and Andaman and Nicobar. Permanent pasture has decreased.
+- Forest area is far below the 33% recommended by the National Forest Policy (1952) for ecological balance.
+- Forests have not increased because of demand for land for agriculture, settlements, roads, industry and mining, along with deforestation, overgrazing and the needs of a growing population.
+"""
+points = [
+  "Physical and human factors decide land use",
+  "Data for only 93% of area",
+  "Net sown area: over 80% Punjab and Haryana; under 10% NE states",
+  "Forest below 33% target of 1952 policy",
+  "Pressure from agriculture, settlement, industry, mining",
+]
+
+[[card]]
+id = "geo-01-024"
+kind = "mcq"
+topic = "Land use pattern"
+origin = "novel"
+ref = "NCERT p.5"
+prompt = "According to the National Forest Policy (1952), what share of India's geographical area should be under forest?"
+options = ["23%", "33%", "43%", "50%"]
+correct = "b"
+
+# ── Land degradation ────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-01-025"
+kind = "match"
+topic = "Land degradation"
+origin = "novel"
+ref = "NCERT p.6"
+prompt = "Match the region with its main cause of land degradation."
+pairs = [
+  ["Jharkhand, Chhattisgarh, MP, Odisha", "Deforestation due to mining"],
+  ["Gujarat, Rajasthan, MP, Maharashtra", "Overgrazing"],
+  ["Punjab, Haryana, western UP", "Over-irrigation: waterlogging, salinity and alkalinity"],
+]
+
+[[card]]
+id = "geo-01-026"
+kind = "mcq"
+topic = "Land degradation"
+origin = "ncert-exercise"
+ref = "NCERT p.11 Q1(i)"
+prompt = "Which is the main cause of land degradation in Punjab?"
+options = ["Intensive cultivation", "Deforestation", "Over-irrigation", "Overgrazing"]
+correct = "c"
+
+[[card]]
+id = "geo-01-027"
+kind = "flash"
+topic = "Land degradation"
+origin = "novel"
+ref = "NCERT p.6"
+prompt = "How does mineral processing degrade land?"
+answer = "Grinding limestone for cement, and calcite and soapstone for ceramics, generates huge amounts of dust. When it settles on land it slows the infiltration of water into the soil."
+
+[[card]]
+id = "geo-01-028"
+kind = "short"
+topic = "Land degradation"
+origin = "novel"
+ref = "NCERT p.6"
+marks = 3
+prompt = "Suggest ways to solve the problem of land degradation."
+answer = """
+- Afforestation and proper management of grazing.
+- In arid areas: shelter belts, control of overgrazing, and stabilising sand dunes by growing thorny bushes.
+- In industrial and suburban areas: proper management of waste lands, control of mining, and proper treatment and disposal of industrial effluents and wastes.
+"""
+points = [
+  "Afforestation; grazing management",
+  "Arid areas: shelter belts, thorny bushes on dunes",
+  "Industrial areas: control mining, treat effluents",
+]
+
+# ── Soils ───────────────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-01-029"
+kind = "flash"
+topic = "Soil formation"
+origin = "novel"
+ref = "NCERT p.6–7"
+prompt = "What are the factors of soil formation?"
+answer = "Relief, parent (bed) rock, climate, vegetation and other forms of life, and time. Natural forces like temperature change, running water, wind, glaciers and decomposers contribute, as do chemical and organic changes."
+
+[[card]]
+id = "geo-01-030"
+kind = "short"
+topic = "Alluvial soil"
+origin = "ncert-exercise"
+ref = "NCERT p.11 Q2(ii) · p.7"
+marks = 3
+prompt = "What type of soil is found in the river deltas of the eastern coast? Give three main features."
+answer = """
+Alluvial soil (deltas of the Mahanadi, Godavari, Krishna and Kaveri).
+- It consists of varying proportions of sand, silt and clay.
+- It is very fertile, with adequate potash, phosphoric acid and lime, ideal for sugarcane, paddy, wheat, cereals and pulses.
+- Regions of alluvial soil are intensively cultivated and densely populated.
+"""
+points = [
+  "Alluvial soil",
+  "Sand, silt and clay",
+  "Rich in potash, phosphoric acid, lime",
+  "Intensively cultivated, densely populated",
+]
+
+[[card]]
+id = "geo-01-031"
+kind = "short"
+topic = "Alluvial soil"
+origin = "novel"
+ref = "NCERT p.7"
+marks = 3
+prompt = "Distinguish between Bangar and Khadar."
+answer = """
+- Bangar is old alluvium and Khadar is new alluvium.
+- Bangar has a higher concentration of kankar nodules.
+- Khadar has more fine particles and is more fertile than Bangar.
+"""
+points = [
+  "Bangar old, Khadar new",
+  "Bangar has more kankar nodules",
+  "Khadar finer and more fertile",
+]
+
+[[card]]
+id = "geo-01-032"
+kind = "short"
+topic = "Black soil"
+origin = "ncert-exercise"
+ref = "NCERT p.11 Q2(i) · p.7–9"
+marks = 3
+prompt = "Name three states having black soil and the crop mainly grown in it. Describe its features."
+answer = """
+- States: Maharashtra, Madhya Pradesh and Gujarat (Saurashtra), also Chhattisgarh. Crop: cotton (black cotton soil, regur).
+- Made of extremely fine clayey material from Deccan trap (basalt) lava flows. It is well known for holding moisture.
+- Rich in calcium carbonate, magnesium, potash and lime, but poor in phosphoric content. It develops deep cracks in hot weather, which aerates the soil, and is sticky when wet.
+"""
+points = [
+  "Maharashtra, MP, Gujarat/Chhattisgarh",
+  "Cotton (regur)",
+  "Clayey; holds moisture",
+  "Rich in lime, potash; poor in phosphorus",
+  "Cracks in summer aid aeration",
+]
+
+[[card]]
+id = "geo-01-033"
+kind = "mcq"
+topic = "Black soil"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q16 · NCERT p.7"
+prompt = "Which clue best identifies the ideal soil for growing cotton? (i) Well known for its capacity to hold moisture. (ii) Turns yellow when hydrated. (iii) Rich in kankar and bhangar nodules. (iv) Well-drained loamy soil."
+options = ["Clue i", "Clues i and iii", "Clues i and ii", "Clue iv"]
+correct = "a"
+explain = "Black soil holds moisture. Yellow when hydrated is red soil; kankar nodules indicate bangar alluvium."
+
+[[card]]
+id = "geo-01-034"
+kind = "mcq"
+topic = "Soil types"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q11 · NCERT p.7–9"
+prompt = "Fill the gaps: Alluvial: ideal for sugarcane, paddy, wheat. (?): ideal for growing cotton. (?): red varieties suitable for cashew nut."
+options = [
+  "Black soil; Red and Yellow soils",
+  "Laterite soil; Black soil",
+  "Red and Yellow soils; Black soil",
+  "Black soil; Laterite soil",
+]
+correct = "d"
+
+[[card]]
+id = "geo-01-035"
+kind = "flash"
+topic = "Red and yellow soil"
+origin = "novel"
+ref = "NCERT p.9"
+prompt = "Where do red and yellow soils develop, and why are they those colours?"
+answer = "On crystalline igneous rocks in low-rainfall areas of the eastern and southern Deccan plateau, and in parts of Odisha, Chhattisgarh, the southern middle Ganga plain and the Western Ghats piedmont. They are red from iron diffused in crystalline and metamorphic rocks, and yellow when hydrated."
+
+[[card]]
+id = "geo-01-036"
+kind = "short"
+topic = "Laterite soil"
+origin = "novel"
+ref = "NCERT p.9"
+marks = 3
+prompt = "Describe the features of laterite soil and how it can be made useful."
+answer = """
+- From Latin ‘later’ (brick). It develops in tropical and subtropical climates with alternating wet and dry seasons, through intense leaching by heavy rain.
+- Deep, acidic (pH below 6) and generally deficient in nutrients. It is humus-rich under forests but humus-poor under sparse vegetation, and prone to erosion.
+- With soil conservation in the hills of Karnataka, Kerala and Tamil Nadu it grows tea and coffee. Red laterite in Tamil Nadu, Andhra Pradesh and Kerala suits cashew nut.
+"""
+points = [
+  "Intense leaching under heavy rain",
+  "Acidic, nutrient-deficient",
+  "Prone to erosion",
+  "With conservation: tea, coffee, cashew",
+]
+
+[[card]]
+id = "geo-01-037"
+kind = "short"
+topic = "Arid soil"
+origin = "novel"
+ref = "NCERT p.9"
+marks = 3
+prompt = "Describe arid soils."
+answer = """
+- Red to brown in colour, sandy in texture and saline. In some areas salt content is so high that common salt is obtained by evaporating the water.
+- Dry climate and high temperatures cause fast evaporation, so they lack humus and moisture.
+- The lower horizons contain kankar because calcium increases downwards, and this restricts water infiltration. After irrigation they become cultivable, as in western Rajasthan.
+"""
+points = [
+  "Red to brown, sandy, saline",
+  "Lacks humus and moisture",
+  "Kankar in lower horizons restricts infiltration",
+  "Cultivable after irrigation (western Rajasthan)",
+]
+
+[[card]]
+id = "geo-01-038"
+kind = "ar"
+topic = "Forest soil"
+origin = "novel"
+ref = "NCERT p.9–10"
+assertion = "Forest soils in the snow-covered Himalayas are acidic with low humus content."
+reason = "These soils experience denudation."
+correct = "a"
+explain = "Forest soils on river terraces and alluvial fans in the lower valleys are fertile."
+
+[[card]]
+id = "geo-01-039"
+kind = "mcq"
+topic = "Soil types"
+origin = "ncert-exercise"
+ref = "NCERT p.11 Q1(iii)"
+prompt = "In which of these states is black soil predominantly found?"
+options = ["Uttar Pradesh", "Maharashtra", "Rajasthan", "Jharkhand"]
+correct = "b"
+
+[[card]]
+id = "geo-01-040"
+kind = "match"
+topic = "Soil types"
+origin = "novel"
+ref = "NCERT p.7–10"
+prompt = "Match the soil with its distinctive feature."
+pairs = [
+  ["Alluvial", "Deposited by the Indus, Ganga and Brahmaputra"],
+  ["Black", "Made of Deccan trap lava; self-ploughing cracks"],
+  ["Laterite", "Result of intense leaching; acidic"],
+  ["Arid", "Kankar layer restricts infiltration"],
+  ["Red", "Iron diffused in crystalline rocks"],
+]
+
+# ── Soil erosion ────────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-01-041"
+kind = "match"
+topic = "Soil erosion"
+origin = "novel"
+ref = "NCERT p.10"
+prompt = "Match the type of erosion with its description."
+pairs = [
+  ["Gully erosion", "Running water cuts deep channels in clayey soil"],
+  ["Sheet erosion", "Water flows as a sheet and washes away topsoil"],
+  ["Wind erosion", "Wind blows loose soil off flat or sloping land"],
+  ["Bad land / ravines", "Land made unfit for cultivation by gullies (Chambal)"],
+]
+
+[[card]]
+id = "geo-01-042"
+kind = "long"
+topic = "Soil conservation"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q30A · NCERT p.11 Q2(iii) · p.10"
+marks = 5
+prompt = "Analyse the measures adopted to prevent soil erosion."
+answer = """
+- Contour ploughing: ploughing along contour lines slows the flow of water down slopes. Ploughing up and down the slope makes channels for water.
+- Terrace cultivation: steps cut on slopes restrict erosion. It is well developed in the western and central Himalayas.
+- Strip cropping: large fields are divided into strips, with grass left to grow between crops to break the force of wind.
+- Shelter belts: rows of trees planted to create shelter. They have helped stabilise sand dunes and the desert in western India.
+- Afforestation, controlled grazing, and stabilising sand dunes with thorny bushes.
+"""
+points = [
+  "Contour ploughing",
+  "Terrace farming (Himalayas)",
+  "Strip cropping",
+  "Shelter belts in western India",
+  "Afforestation and controlled grazing",
+]
+
+[[card]]
+id = "geo-01-043"
+kind = "mcq"
+topic = "Soil conservation"
+origin = "ncert-exercise"
+ref = "NCERT p.11 Q1(ii)"
+prompt = "In which of these states is terrace cultivation practised?"
+options = ["Punjab", "Plains of Uttar Pradesh", "Haryana", "Uttarakhand"]
+correct = "d"
+
+[[card]]
+id = "geo-01-044"
+kind = "ar"
+topic = "Soil erosion"
+origin = "novel"
+ref = "NCERT p.10"
+assertion = "Ploughing up and down a slope accelerates soil erosion."
+reason = "It forms channels for the quick flow of water down the slope."
+correct = "a"
+
+[[card]]
+id = "geo-01-045"
+kind = "long"
+topic = "Soil types"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q30B · NCERT p.7–9"
+marks = 5
+prompt = "Mohan has bought a farm and wants to grow sugarcane, cotton and jowar. Help him identify the appropriate soil type and its properties."
+answer = """
+Black (regur) soil suits cotton, sugarcane and jowar.
+- Made of extremely fine clayey material, formed from Deccan trap (basalt) lava under suitable climatic conditions.
+- High capacity to hold moisture, useful for these crops in a semi-arid climate.
+- Rich in calcium carbonate, magnesium, potash and lime, but poor in phosphoric content, so phosphate fertilisers help.
+- Develops deep cracks in hot weather, which aerates the soil.
+- Sticky when wet, so it must be tilled right after the first shower or in the pre-monsoon period. Found in Maharashtra, Saurashtra, Malwa, MP and Chhattisgarh.
+"""
+points = [
+  "Black / regur soil",
+  "Clayey, from Deccan lava",
+  "Holds moisture",
+  "Rich in lime, potash; poor in phosphorus",
+  "Cracks aid aeration; till after first shower",
+]
+
+[[card]]
+id = "geo-01-046"
+kind = "flash"
+topic = "Soil"
+origin = "novel"
+ref = "NCERT p.6"
+prompt = "Why is soil called a living system, and how long does it take to form?"
+answer = "It is the medium of plant growth and supports many living organisms, including decomposers, with organic (humus) and inorganic content. It takes millions of years to form soil only a few centimetres deep."
+
+[[card]]
+id = "geo-01-047"
+kind = "mcq"
+topic = "Alluvial soil"
+origin = "novel"
+ref = "NCERT p.7"
+prompt = "Coarse alluvial soils near the break of slope in piedmont plains are common in:"
+options = [
+  "Duars, Chos and Terai",
+  "The Kaveri and Krishna deltas",
+  "The Malwa plateau",
+  "Western Rajasthan",
+]
+correct = "a"
+
+[[card]]
+id = "geo-01-048"
+kind = "mcq"
+topic = "Land resources"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q2 · NCERT p.4"
+prompt = "What is the significance of 43 per cent of India's land being plains?"
+options = [
+  "It provides facilities for agriculture and industry",
+  "It provides facilities for tourism",
+  "It ensures perennial flow of some rivers",
+  "It possesses rich reserves of minerals, fossil fuels and forests",
+]
+correct = "a"
+explain = "Mountains (30%) ensure perennial rivers and tourism. Plateaus (27%) hold minerals, fossil fuels and forests."

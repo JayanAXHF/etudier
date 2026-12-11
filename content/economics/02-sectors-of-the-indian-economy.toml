@@ -1,0 +1,470 @@
+[chapter]
+subject = "economics"
+number = 2
+title = "Sectors of the Indian Economy"
+source = "NCERT Understanding Economic Development, ch. 2 (jess202; written from the NCERT chapter, PDF not available locally)"
+
+[[card]]
+id = "eco-02-001"
+kind = "match"
+topic = "Three sectors"
+origin = "novel"
+ref = "NCERT Econ ch.2 · Sectors of economic activities"
+prompt = "Match each sector with its description."
+pairs = [
+  ["Primary sector", "Uses natural resources directly: agriculture, dairy, fishing, forestry, mining"],
+  ["Secondary sector", "Turns natural products into other forms through manufacturing"],
+  ["Tertiary sector", "Activities that help the other sectors develop: transport, banking, trade"],
+]
+
+[[card]]
+id = "eco-02-002"
+kind = "flash"
+topic = "Three sectors"
+origin = "novel"
+ref = "NCERT Econ ch.2"
+prompt = "What other names are the primary, secondary and tertiary sectors known by?"
+answer = "Primary: agriculture and related sector. Secondary: industrial sector. Tertiary: service sector (it produces services rather than goods)."
+
+[[card]]
+id = "eco-02-003"
+kind = "short"
+topic = "Three sectors"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q29 · NCERT Econ ch.2"
+marks = 3
+prompt = "‘The tertiary sector is different from other sectors.’ Justify."
+answer = """
+- The tertiary sector does not produce goods itself. It provides services that support the primary and secondary sectors.
+- Transport, storage, communication, banking and trade help goods produced in the other sectors reach consumers. Goods from factories need trucks or trains, storage in godowns, and shops to sell them.
+- It also includes essential services not directly linked to goods: teachers, doctors, lawyers, washermen, barbers, and IT-based services like call centres and software.
+"""
+points = [
+  "Produces services, not goods",
+  "Supports primary and secondary (transport, storage, banking, trade)",
+  "Also personal and professional services; IT",
+]
+
+[[card]]
+id = "eco-02-004"
+kind = "mcq"
+topic = "Three sectors"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q31 · NCERT Econ ch.2"
+prompt = "Which example best shows how the tertiary sector supports both the primary and secondary sectors?"
+options = [
+  "Farmers sell vegetables directly to consumers with no transport or storage",
+  "A factory makes shoes from leather and relies on transport and retail stores to distribute them",
+  "A bakery uses delivery services but involves no raw materials",
+  "A furniture company needs no transport or retail services",
+]
+correct = "b"
+
+[[card]]
+id = "eco-02-005"
+kind = "mcq"
+topic = "Three sectors"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q14 · NCERT Econ ch.2"
+prompt = "Transporters strike and lorries refuse to carry vegetables and milk from villages to cities. Food becomes scarce in cities and farmers cannot sell their produce. Which sectors are affected?"
+options = [
+  "Primary and secondary",
+  "Secondary and tertiary",
+  "Tertiary, primary and secondary",
+  "Tertiary and primary",
+]
+correct = "c"
+
+[[card]]
+id = "eco-02-006"
+kind = "mcq"
+topic = "Three sectors"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q16 · NCERT Econ ch.2"
+prompt = "Find the odd one out."
+options = [
+  "Tourist guide, barber, tailor and potter",
+  "Teacher, doctor, vegetable vendor and lawyer",
+  "Postman, cobbler, soldier and police constable",
+  "Indian Railways, Jet Airways, Doordarshan and Metro",
+]
+correct = "d"
+explain = "Options A–C are individual workers; D lists organisations."
+
+# ── GDP ────────────────────────────────────────────────────────────────────
+
+[[card]]
+id = "eco-02-007"
+kind = "flash"
+topic = "GDP"
+origin = "novel"
+ref = "NCERT Econ ch.2 · Comparing the three sectors"
+prompt = "What is Gross Domestic Product (GDP)?"
+answer = "The value of all final goods and services produced within a country during a particular year. In India, a central government ministry measures it with the help of information from state and union territory governments."
+
+[[card]]
+id = "eco-02-008"
+kind = "short"
+topic = "GDP"
+origin = "novel"
+ref = "NCERT Econ ch.2"
+marks = 3
+prompt = "Why are only final goods and services counted when calculating GDP?"
+answer = """
+- Intermediate goods are used up in producing final goods. For example, wheat sold to a flour mill and flour sold to a biscuit maker.
+- The value of final goods already includes the value of all intermediate goods used to make them.
+- Counting intermediate goods separately would count the same value many times, overestimating production.
+"""
+points = [
+  "Intermediate goods used up in final goods",
+  "Final value already includes them",
+  "Avoids double counting",
+]
+
+[[card]]
+id = "eco-02-009"
+kind = "short"
+topic = "Historical change"
+origin = "novel"
+ref = "NCERT Econ ch.2 · Historical change in sectors"
+marks = 3
+prompt = "Describe the historical change in the importance of the three sectors in developed countries."
+answer = """
+- At early stages of development, the primary sector was the most important: most people were farmers and most production was natural products.
+- As farming methods improved and surplus grew, crafts and trade expanded. Over a hundred years, with new manufacturing methods and factories, the secondary sector became the most important in production and employment.
+- In the past 100 years, the tertiary sector has become the most important in developed countries in both total production and employment.
+"""
+points = [
+  "Primary sector most important at first",
+  "Secondary became most important with industrialisation",
+  "Tertiary now most important in developed countries",
+]
+
+[[card]]
+id = "eco-02-010"
+kind = "long"
+topic = "Rise of tertiary sector"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q29 · NCERT Econ ch.2"
+marks = 5
+prompt = "By 2013–14 the tertiary sector had become India's largest producing sector, replacing the primary sector. Why has it become so important? Give reasons."
+answer = """
+- Basic services like hospitals, schools, post and telegraph, police stations, courts, municipal corporations, defence, transport, banks and insurance are needed in any country, and the government provides many of them.
+- Growth of agriculture and industry increases demand for transport, trade and storage.
+- As income levels rise, people demand more services: eating out, tourism, shopping, private hospitals and schools, professional training.
+- New services based on information and communication technology have become important and are growing rapidly.
+- However, not all of the tertiary sector grows equally. Alongside highly skilled, well-paid jobs, many people work as small shopkeepers, repair persons and transport workers who barely earn a living.
+"""
+points = [
+  "Basic services needed everywhere",
+  "Agriculture and industry growth needs transport, trade, storage",
+  "Rising incomes increase demand for services",
+  "Growth of IT services",
+  "Uneven: many low-paid service jobs",
+]
+
+[[card]]
+id = "eco-02-011"
+kind = "short"
+topic = "Employment shift"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q29 · NCERT Econ ch.2"
+marks = 3
+prompt = "Between 1977–78 and 2017–18, the primary sector's share of employment fell only from 71% to 44%, while its share of GDP fell much more and the tertiary share grew to 68%. Why didn't a similar shift out of the primary sector happen in employment?"
+answer = """
+- Not enough jobs were created in the secondary and tertiary sectors. Industrial output grew, but employment in industry and services rose by much less.
+- So more than half the workers remain in agriculture, which produces only about a sixth of GDP.
+- Many of them are underemployed (disguised unemployment): more people work on farms than are needed, so they are not fully productive.
+"""
+points = [
+  "Secondary and tertiary did not create enough jobs",
+  "Workers stuck in agriculture",
+  "Disguised unemployment in agriculture",
+]
+
+[[card]]
+id = "eco-02-012"
+kind = "mcq"
+topic = "Employment shift"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q14 · NCERT Econ ch.2"
+prompt = "Why does the primary sector's share of employment remain high? (I) Government policies favour the primary sector. (II) The economy is largely agrarian, with most people dependent on agriculture. (III) Too few service-sector jobs force people to stay in primary work. (IV) The primary sector provides raw materials to other sectors."
+options = ["Only I and II", "Only II and III", "Only III and IV", "All are true"]
+correct = "b"
+
+# ── Underemployment ─────────────────────────────────────────────────────────
+
+[[card]]
+id = "eco-02-013"
+kind = "short"
+topic = "Underemployment"
+origin = "novel"
+ref = "NCERT Econ ch.2 · Division of sectors"
+marks = 3
+prompt = "What is disguised unemployment (underemployment)? Explain with an example from rural and urban areas."
+answer = """
+- It is a situation where people appear to be working but all of them are made to work less than their potential. Everyone works, but no one is fully employed.
+- Rural: a small farmer's family of five works on a two-hectare plot that needs only two or three people. Removing the extra workers would not reduce production.
+- Urban: casual workers such as painters, plumbers, repair persons and street vendors may not find work every day, even though they appear employed.
+"""
+points = [
+  "More people work than needed",
+  "Removing some would not reduce output",
+  "Rural: family members on a small farm",
+  "Urban: casual workers, vendors",
+]
+
+[[card]]
+id = "eco-02-014"
+kind = "mcq"
+topic = "Underemployment"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q29 · NCERT Econ ch.2"
+prompt = "Underemployment is caused when:"
+options = [
+  "More workers are employed than actually required",
+  "Fewer workers are employed than required",
+  "Workers are paid more than their output",
+  "Jobs go only to highly educated workers",
+]
+correct = "a"
+
+[[card]]
+id = "eco-02-015"
+kind = "long"
+topic = "Creating employment"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q26A · SQP 2022-23 Q24 · NCERT Econ ch.2"
+marks = 3
+prompt = "Five people work on a small farm that needs only two. How can underemployment in rural areas be solved, and how can the government increase rural employment?"
+answer = """
+- Government loans to build wells or irrigation, and dams and canals, so farmers can grow a second crop. This employs many people on the same land.
+- Better roads, transport and storage (cold storage) in semi-rural areas, which also generate jobs in transport and trade.
+- Cheap credit from banks for farming and small businesses.
+- Promote industries and services in semi-rural areas: dal mills, honey collection, fruit and vegetable processing, cold storage, tourism, regional crafts and IT.
+- Expand education and health services (a study estimated nearly 20 lakh jobs can be created in education alone), and implement MGNREGA.
+"""
+points = [
+  "Irrigation and dams to allow second crops",
+  "Roads, transport and cold storage",
+  "Cheap bank credit",
+  "Agro-processing and small industries",
+  "Education, health jobs; MGNREGA",
+]
+
+[[card]]
+id = "eco-02-016"
+kind = "short"
+topic = "MGNREGA"
+origin = "novel"
+ref = "NCERT Econ ch.2 · MGNREGA 2005"
+marks = 3
+prompt = "What are the main features of MGNREGA 2005?"
+answer = """
+- The Mahatma Gandhi National Rural Employment Guarantee Act guarantees 100 days of employment in a year to everyone who is able to and needs to work in rural areas. It is implemented as a ‘right to work’.
+- If the government fails to provide employment, it pays unemployment allowance.
+- Work is chosen to increase production from land, such as water and soil conservation, and one-third of the proposed jobs are reserved for women.
+"""
+points = [
+  "Right to work: 100 days a year guaranteed",
+  "Unemployment allowance if no work",
+  "Work increasing land productivity",
+  "One-third of jobs for women",
+]
+
+[[card]]
+id = "eco-02-017"
+kind = "short"
+topic = "MGNREGA"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q26B · NCERT Econ ch.2"
+marks = 3
+prompt = "A village head wants to create jobs and raise incomes under MGNREGA. Suggest three activities he could start."
+answer = """
+- Water conservation: digging ponds, check dams, and renovating traditional water bodies and wells.
+- Soil conservation and land development, afforestation and tree plantation.
+- Building rural roads and other works that increase land productivity, such as minor irrigation canals.
+"""
+points = [
+  "Water conservation works",
+  "Soil conservation and afforestation",
+  "Rural roads and minor irrigation",
+]
+
+# ── Organised vs unorganised ───────────────────────────────────────────────
+
+[[card]]
+id = "eco-02-018"
+kind = "long"
+topic = "Organised and unorganised"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q38A · SQP 2024-25 Q26B · NCERT Econ ch.2"
+marks = 5
+prompt = "Distinguish between the organised and unorganised sectors."
+answer = """
+Organised sector:
+- Enterprises or places of work where terms of employment are regular, so people have assured work. They are registered with the government and follow its rules and regulations: the Factories Act, Minimum Wages Act, Payment of Gratuity Act and Shops and Establishments Act.
+- Workers have job security, fixed working hours, overtime pay, paid leave, holidays, provident fund, gratuity, medical benefits and pension.
+
+Unorganised sector:
+- Small and scattered units largely outside government control. There are rules, but they are not followed.
+- Jobs are low-paid and often irregular. There is no paid leave, holidays, or leave for sickness, and no job security; workers can be asked to leave without reason. Many are self-employed, doing small jobs like selling on the street or repair work.
+"""
+points = [
+  "Organised: registered; follows laws",
+  "Organised: job security, benefits, fixed hours",
+  "Unorganised: small, scattered, outside government control",
+  "Unorganised: low pay, irregular, no leave",
+  "Unorganised: no job security",
+]
+
+[[card]]
+id = "eco-02-019"
+kind = "mcq"
+topic = "Organised and unorganised"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q17 · NCERT Econ ch.2"
+prompt = "Primary, secondary and tertiary sectors are classified by the nature of economic activity. Organised and unorganised sectors are classified by:"
+options = [
+  "Nature of employment activities",
+  "Nature of social activities",
+  "Nature of production activities",
+  "Nature of political activities",
+]
+correct = "a"
+
+[[card]]
+id = "eco-02-020"
+kind = "short"
+topic = "Protecting unorganised workers"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q26A · NCERT Econ ch.2"
+marks = 3
+prompt = "A small-factory worker was not paid wages properly, worked extra hours in poor conditions, had no job security, and lost his job. Analyse the role of the government in protecting unorganised-sector workers."
+answer = """
+- Fix minimum wages and working hours, and enforce laws so that workers are not exploited.
+- Provide social security: health care, accident cover, pension and provident fund schemes for unorganised workers.
+- Support small-scale industries, which employ such workers, with cheap loans, raw materials and marketing.
+- In rural areas, help landless labourers, small farmers and sharecroppers with credit, seeds, irrigation, storage and marketing. Protect the vulnerable, such as Scheduled Castes, Scheduled Tribes and backward communities, and casual workers, from exploitation.
+"""
+points = [
+  "Minimum wages, working hours, enforcement",
+  "Social security schemes",
+  "Support small industries with loans and marketing",
+  "Help small farmers and vulnerable groups",
+]
+
+[[card]]
+id = "eco-02-021"
+kind = "ar"
+topic = "Organised and unorganised"
+origin = "novel"
+ref = "NCERT Econ ch.2"
+assertion = "Workers in the unorganised sector need protection."
+reason = "Jobs there are low-paid, irregular and insecure, and rules and regulations are not followed."
+correct = "a"
+
+# ── Public vs private ───────────────────────────────────────────────────────
+
+[[card]]
+id = "eco-02-022"
+kind = "short"
+topic = "Public and private sector"
+origin = "novel"
+ref = "NCERT Econ ch.2 · Ownership"
+marks = 3
+prompt = "Distinguish between the public and private sectors."
+answer = """
+- The basis is ownership of assets and responsibility for delivering services.
+- Public sector: the government owns most assets and provides services, for example Indian Railways and the post office. Its purpose is not just profit but public welfare.
+- Private sector: ownership of assets and delivery of services are with private individuals or companies, for example Tata Iron and Steel or Reliance Industries. Its activities are guided by the motive to earn profits.
+"""
+points = [
+  "Based on ownership of assets",
+  "Public: government-owned; welfare aim",
+  "Private: individuals or companies; profit motive",
+]
+
+[[card]]
+id = "eco-02-023"
+kind = "long"
+topic = "Public and private sector"
+origin = "novel"
+ref = "NCERT Econ ch.2 · Government's responsibilities"
+marks = 5
+prompt = "Why should the government spend on activities that the private sector does not take up?"
+answer = """
+- Some activities need huge spending beyond the capacity of the private sector, and collecting money from users would be hard: roads, bridges, railways, harbours, power generation, dams and irrigation.
+- Even where the private sector might provide them, they may charge high rates. The government supplies electricity at low cost to support industry, especially small-scale industry.
+- The government buys food grains from farmers at a ‘fair price’, stores them, and sells them at lower prices through ration shops, bearing part of the cost.
+- It must provide health and education for all, especially the poor. Running proper schools and hospitals is a government duty.
+- It must address issues like malnutrition and high infant mortality, which the private sector will not.
+"""
+points = [
+  "Huge investment: roads, railways, power, dams",
+  "Low-cost electricity for small industries",
+  "Food grains at fair prices through ration shops",
+  "Health and education for all",
+  "Tackle malnutrition and infant mortality",
+]
+
+[[card]]
+id = "eco-02-024"
+kind = "mcq"
+topic = "Public and private sector"
+origin = "novel"
+ref = "NCERT Econ ch.2"
+prompt = "Which of these is an example of the public sector?"
+options = ["Tata Iron and Steel", "Reliance Industries", "Indian Railways", "A private hospital"]
+correct = "c"
+
+[[card]]
+id = "eco-02-025"
+kind = "ar"
+topic = "Public and private sector"
+origin = "novel"
+ref = "NCERT Econ ch.2"
+assertion = "The government sells electricity at rates that small-scale industries can afford."
+reason = "If electricity were too costly, many small industries would have to shut down."
+correct = "a"
+
+[[card]]
+id = "eco-02-026"
+kind = "match"
+topic = "Three sectors"
+origin = "novel"
+ref = "NCERT Econ ch.2"
+prompt = "Match the activity with its sector."
+pairs = [
+  ["Fishing", "Primary"],
+  ["Making sugar from sugarcane", "Secondary"],
+  ["Courier service", "Tertiary"],
+]
+
+[[card]]
+id = "eco-02-027"
+kind = "short"
+topic = "Interdependence"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q29 (VI) · NCERT Econ ch.2"
+marks = 3
+prompt = "How do tertiary sector activities help develop the primary and secondary sectors?"
+answer = """
+- Transport moves farm produce and raw materials to factories and markets, and finished goods to consumers.
+- Storage (godowns, cold storage) preserves produce. Banking and credit provide funds to farmers and industries.
+- Trade, communication and insurance connect producers with buyers and reduce risk. Without these services, production in the other sectors could not be sold or expanded.
+"""
+points = [
+  "Transport",
+  "Storage and banking",
+  "Trade, communication, insurance",
+]
+
+[[card]]
+id = "eco-02-028"
+kind = "flash"
+topic = "Employment"
+origin = "novel"
+ref = "NCERT Econ ch.2"
+prompt = "Why is a worker's income in the unorganised sector so uncertain?"
+answer = "Work is irregular and seasonal, there is no fixed wage or paid leave, overtime is unpaid, and workers can be dismissed without reason. Many are casual labourers or self-employed with no social security."

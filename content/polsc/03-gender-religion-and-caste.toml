@@ -1,0 +1,445 @@
+[chapter]
+subject = "polsc"
+number = 3
+title = "Gender, Religion and Caste"
+source = "NCERT Democratic Politics II, ch. 3 (jess403.pdf)"
+syllabus = "Fully in the board exam."
+
+# ── Gender ──────────────────────────────────────────────────────────────────
+
+[[card]]
+id = "pol-03-001"
+kind = "flash"
+topic = "Gender division"
+origin = "novel"
+ref = "NCERT p.30"
+prompt = "Is gender division natural? What is the sexual division of labour?"
+answer = "No. Gender division is not based on biology but on social expectations and stereotypes. The sexual division of labour is a system in which all work inside the home is done by the women of the family, or organised by them through domestic helpers."
+
+[[card]]
+id = "pol-03-002"
+kind = "short"
+topic = "Gender division"
+origin = "novel"
+ref = "NCERT p.30"
+marks = 3
+prompt = "How does the sexual division of labour affect women's role in public life?"
+answer = """
+- Boys and girls are brought up to believe women's main responsibility is housework and child-rearing. Men think housework is for women, yet take up the same jobs when paid (most tailors and hotel cooks are men).
+- Most women also do paid work (fields, domestic help, offices), but their work is not valued or recognised.
+- As a result, though women are half of humanity, their role in public life, especially politics, is minimal in most societies.
+"""
+points = [
+  "Social conditioning; men do the same work when paid",
+  "Women's work undervalued",
+  "Minimal role in public life and politics",
+]
+
+[[card]]
+id = "pol-03-003"
+kind = "match"
+topic = "Gender division"
+origin = "novel"
+ref = "NCERT p.31–32"
+prompt = "Match the term with its meaning."
+pairs = [
+  ["Feminist", "A woman or man who believes in equal rights and opportunities for women and men"],
+  ["Patriarchy", "A system that values men more and gives them power over women"],
+  ["Feminist movements", "Radical women's movements seeking equality in personal and family life too"],
+  ["Family laws", "Laws on marriage, divorce, adoption and inheritance"],
+]
+
+[[card]]
+id = "pol-03-004"
+kind = "long"
+topic = "Women's disadvantage"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q25 · NCERT p.32–34"
+marks = 5
+prompt = "‘Women in India face discrimination, disadvantage and oppression in many ways.’ Explain."
+answer = """
+- Literacy: women's literacy is only 54% against 76% for men. Fewer girls go for higher studies; they drop out because parents prefer spending on sons.
+- Jobs: the proportion of women in highly paid, valued jobs is very small. A woman works about one hour more than a man daily, but much of her work is unpaid and unvalued.
+- Wages: despite the Equal Remuneration Act 1976, women are paid less than men for the same work in almost every field.
+- Sex ratio: preference for sons and sex-selective abortion have reduced the child sex ratio to 919, falling below 850 or even 800 in some states.
+- Safety: harassment, exploitation and violence against women; urban areas are particularly unsafe; domestic violence at home.
+"""
+points = [
+  "Literacy gap (54% vs 76%)",
+  "Few women in high-paid jobs; unpaid work",
+  "Unequal wages despite 1976 Act",
+  "Child sex ratio 919",
+  "Violence and harassment",
+]
+
+[[card]]
+id = "pol-03-005"
+kind = "mcq"
+topic = "Women's disadvantage"
+origin = "novel"
+ref = "NCERT p.33"
+prompt = "Which Act provides that equal wages should be paid for equal work?"
+options = ["Equal Remuneration Act, 1976", "Nari Shakti Vandan Adhiniyam, 2023", "Hindu Succession Act, 1956", "Right to Education Act, 2009"]
+correct = "a"
+
+[[card]]
+id = "pol-03-006"
+kind = "ar"
+topic = "Women's disadvantage"
+origin = "novel"
+ref = "NCERT p.32 (time use survey)"
+assertion = "The work done by men is more visible than that of women, though women work longer hours."
+reason = "Most of men's work generates income, while the bulk of women's work is household-related and unpaid."
+correct = "a"
+
+[[card]]
+id = "pol-03-007"
+kind = "short"
+topic = "Women's representation"
+origin = "novel"
+ref = "NCERT p.34–35"
+marks = 3
+prompt = "How has India tried to raise women's political representation?"
+answer = """
+- Women's representation has been very low: women in the Lok Sabha touched 14.36% only in 2019; in state assemblies it is under 5%. India is among the bottom group of nations.
+- Panchayati Raj made it legally binding: one-third of seats in panchayats and municipalities are reserved for women, giving over 10 lakh elected women representatives.
+- The Nari Shakti Vandan Adhiniyam (Women's Reservation Act) 2023 provides 33% reservation for women in the Lok Sabha, state assemblies and the Delhi Assembly.
+"""
+points = [
+  "Low representation (14.36% LS in 2019; <5% states)",
+  "One-third reservation in local bodies",
+  "Women's Reservation Act 2023",
+]
+
+[[card]]
+id = "pol-03-008"
+kind = "short"
+topic = "Women's representation"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q28 · NCERT p.30–35"
+marks = 3
+prompt = "‘Women's empowerment has greatly improved their status over the years.’ Give three examples."
+answer = """
+- Political expression of gender division and mobilisation improved women's role in public life: women now work as scientists, doctors, engineers, lawyers, managers and university teachers, jobs once considered unsuitable for them.
+- Agitations won voting rights and demanded better legal and political status, education and careers. In Scandinavian countries women's participation in public life is very high.
+- In India, one-third reservation in local bodies has given over 10 lakh elected women representatives, and the 2023 Act will reserve 33% of legislature seats.
+"""
+points = [
+  "Entry into professions",
+  "Voting rights and legal status",
+  "Reservation in local bodies and legislatures",
+]
+
+[[card]]
+id = "pol-03-009"
+kind = "ar"
+topic = "Women's representation"
+origin = "novel"
+ref = "NCERT p.35"
+assertion = "Gender division shows that some social divisions need to be expressed in politics."
+reason = "Disadvantaged groups benefit when social divisions become a political issue."
+correct = "a"
+
+[[card]]
+id = "pol-03-010"
+kind = "mcq"
+topic = "Women's representation"
+origin = "novel"
+ref = "NCERT p.31"
+prompt = "In which group of countries is women's participation in public life very high?"
+options = ["Sweden, Norway, Finland", "India, Pakistan, Bangladesh", "Saudi Arabia, Iran, Iraq", "China, Japan, Korea"]
+correct = "a"
+
+# ── Religion ────────────────────────────────────────────────────────────────
+
+[[card]]
+id = "pol-03-011"
+kind = "short"
+topic = "Religion and politics"
+origin = "novel"
+ref = "NCERT p.36"
+marks = 3
+prompt = "Give examples where religion and politics interact in ways that are not wrong or dangerous."
+answer = """
+- Gandhiji said religion can never be separated from politics. He meant the moral values that inform all religions: politics must be guided by ethics drawn from religion.
+- Human rights groups demand that the government prevent communal riots and protect religious minorities.
+- The women's movement argues that family laws of all religions discriminate against women and demands they be made more equitable. Such acts are fine as long as they treat every religion equally.
+"""
+points = [
+  "Gandhiji: ethics from religion",
+  "Protecting religious minorities",
+  "Reforming family laws; equal treatment",
+]
+
+[[card]]
+id = "pol-03-012"
+kind = "flash"
+topic = "Communalism"
+origin = "novel"
+ref = "NCERT p.36"
+prompt = "What is communal politics?"
+answer = "Using religion in politics in exclusive and partisan terms: presenting one religion's beliefs as superior, forming one group's demands in opposition to another, and using state power to establish one religious group's domination over the rest."
+
+[[card]]
+id = "pol-03-013"
+kind = "short"
+topic = "Communalism"
+origin = "novel"
+ref = "NCERT p.36–37"
+marks = 3
+prompt = "Why is the belief underlying communalism fundamentally flawed?"
+answer = """
+- Communalism holds that followers of a religion form one community with the same fundamental interests, different from and in conflict with those of other religions.
+- But people of one religion do not have the same interests and aspirations in every context. Everyone has several other roles, positions and identities.
+- There are many voices inside every community, all with a right to be heard. Bringing all followers of one religion together outside religion suppresses many voices.
+"""
+points = [
+  "Assumes one religion = one interest",
+  "People have multiple identities",
+  "Suppresses many voices within a community",
+]
+
+[[card]]
+id = "pol-03-014"
+kind = "long"
+topic = "Communalism"
+origin = "ncert-exercise"
+ref = "NCERT p.37 · Exercise"
+marks = 5
+prompt = "Describe the various forms communalism takes in politics."
+answer = """
+- Everyday beliefs: religious prejudices, stereotypes of communities and belief in the superiority of one's religion. This is so common we often fail to notice it.
+- Quest for political dominance: for the majority, this is majoritarian dominance; for a minority, a desire to form a separate political unit.
+- Political mobilisation on religious lines: use of sacred symbols, religious leaders, emotional appeal and plain fear. In elections, special appeals to voters of one religion.
+- Communal violence, riots and massacres, its ugliest form: India and Pakistan suffered some of the worst riots at Partition, and large-scale violence has also occurred since.
+- In its extreme form, it leads to the belief that people of different religions cannot live as equal citizens in one nation.
+"""
+points = [
+  "Everyday prejudices and stereotypes",
+  "Majoritarianism or separatism",
+  "Religious mobilisation",
+  "Riots and violence",
+  "Denial of equal citizenship",
+]
+
+[[card]]
+id = "pol-03-015"
+kind = "mcq"
+topic = "Communalism"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q20 · NCERT p.37"
+prompt = "Statement I: A communal mindset can lead to efforts to secure political dominance for one religious group. Statement II: Members of the majority community may respond by seeking a separate political entity."
+options = [
+  "Statement I is correct and II is incorrect",
+  "Statement I is incorrect and II is correct",
+  "Both are correct",
+  "Both are incorrect",
+]
+correct = "a"
+explain = "It is the minority community that may seek a separate political unit; for the majority it takes the form of majoritarian dominance."
+
+[[card]]
+id = "pol-03-016"
+kind = "long"
+topic = "Secularism"
+origin = "ncert-exercise"
+ref = "NCERT p.37–38"
+marks = 5
+prompt = "Which constitutional provisions make India a secular state?"
+answer = """
+- There is no official religion for the Indian state, unlike Buddhism in Sri Lanka, Islam in Pakistan or Christianity in England.
+- All individuals and communities are free to profess, practise and propagate any religion, or not follow any.
+- Discrimination on grounds of religion is prohibited.
+- The state may intervene in religious matters to ensure equality within religious communities; for example, it bans untouchability.
+- Secularism is one of the foundations of the country, not just a party's ideology. Communalism threatens the very idea of India; a secular Constitution is necessary but not sufficient, and prejudice must be countered in everyday life and politics.
+"""
+points = [
+  "No official religion",
+  "Freedom of religion",
+  "No discrimination on religious grounds",
+  "State may intervene for equality",
+  "Secularism a foundation of India",
+]
+
+[[card]]
+id = "pol-03-017"
+kind = "ar"
+topic = "Secularism"
+origin = "novel"
+ref = "NCERT p.38"
+assertion = "A secular Constitution is necessary but not sufficient to combat communalism."
+reason = "Communal prejudices and propaganda also need to be countered in everyday life, and religion-based mobilisation in politics."
+correct = "a"
+
+[[card]]
+id = "pol-03-018"
+kind = "flash"
+topic = "Religion and politics"
+origin = "novel"
+ref = "NCERT p.39 (box)"
+prompt = "Is the religious composition of India changing drastically? What did the Sachar Committee estimate?"
+answer = "No. Since Independence each community's proportion has changed little. Expert estimates for the Sachar Committee show the Muslim proportion is expected to rise only about 3–4% over 50 years, so the overall balance is unlikely to change much. (Census 2011: Hindu 79.8%, Muslim 14.2%, Christian 2.3%, Sikh 1.7%.)"
+
+# ── Caste ─────────────────────────────────────────────────────────────────
+
+[[card]]
+id = "pol-03-019"
+kind = "short"
+topic = "Caste inequalities"
+origin = "novel"
+ref = "NCERT p.38"
+marks = 3
+prompt = "What makes the caste system different from occupational divisions in other societies?"
+answer = """
+- In the caste system, hereditary occupational division was sanctioned by rituals.
+- Members of a caste formed a community that practised similar occupations, married within the caste and did not eat with other castes.
+- It was based on exclusion of and discrimination against ‘outcaste’ groups through untouchability. Reformers like Jotiba Phule, Gandhiji, B.R. Ambedkar and Periyar worked for a caste-free society.
+"""
+points = [
+  "Hereditary occupations sanctioned by ritual",
+  "Endogamy, no inter-dining",
+  "Exclusion and untouchability",
+]
+
+[[card]]
+id = "pol-03-020"
+kind = "short"
+topic = "Caste inequalities"
+origin = "ncert-exercise"
+ref = "NCERT p.38–40"
+marks = 3
+prompt = "Why is caste hierarchy breaking down, and in what ways does caste persist?"
+answer = """
+- Breaking down: economic development, urbanisation, literacy and education, occupational mobility, and the weakening of landlords in villages. The Constitution prohibited caste discrimination.
+- Persisting: most people marry within their caste or tribe; untouchability has not ended completely.
+- Centuries of advantage and disadvantage still show: upper castes are disproportionately present in the urban middle class, and caste remains closely linked to economic status.
+"""
+points = [
+  "Urbanisation, education, mobility",
+  "Endogamy and untouchability persist",
+  "Caste linked to economic status",
+]
+
+[[card]]
+id = "pol-03-021"
+kind = "match"
+topic = "Caste inequalities"
+origin = "novel"
+ref = "NCERT p.39–40"
+prompt = "Match the caste-related term with its meaning."
+pairs = [
+  ["Urbanisation", "Shift of population from rural to urban areas"],
+  ["Occupational mobility", "Shift from one occupation to another, usually across generations"],
+  ["Caste hierarchy", "Ladder-like ranking of castes from ‘highest’ to ‘lowest’"],
+  ["Scheduled Castes", "Groups previously treated as ‘outcaste’; commonly known as Dalits"],
+]
+
+[[card]]
+id = "pol-03-022"
+kind = "long"
+topic = "Caste in politics"
+origin = "novel"
+ref = "NCERT p.40–42"
+marks = 5
+prompt = "‘Elections in India are not all about caste.’ Justify."
+answer = """
+- No parliamentary constituency has a clear majority of one caste, so every party must win the confidence of more than one caste and community.
+- No party wins all the votes of a caste. A ‘vote bank’ only means a large proportion of that caste votes for one party.
+- Many parties may field candidates from the same caste, so some voters have several candidates from their caste and many have none.
+- Ruling parties and sitting MPs and MLAs frequently lose, which could not happen if castes were frozen in their preferences.
+- Voters' attachment to parties is often stronger than to caste. Rich and poor, or men and women, of the same caste vote differently, and assessment of government performance and leaders' popularity is often decisive.
+"""
+points = [
+  "No single-caste majority constituency",
+  "No party gets a whole caste's votes",
+  "Same-caste candidates from many parties",
+  "Incumbents frequently lose",
+  "Party loyalty, economic interest, performance matter",
+]
+
+[[card]]
+id = "pol-03-023"
+kind = "short"
+topic = "Caste in politics"
+origin = "novel"
+ref = "NCERT p.40–41"
+marks = 3
+prompt = "In what forms does caste appear in politics?"
+answer = """
+- Parties choose candidates keeping in mind the caste composition of the electorate, and ensure different castes are represented in government.
+- Parties and candidates appeal to caste sentiment; some parties are seen as representatives of certain castes.
+- Universal adult franchise and one-person-one-vote compelled leaders to mobilise support and brought new consciousness among castes earlier treated as inferior.
+"""
+points = [
+  "Candidate selection by caste composition",
+  "Appeals to caste sentiment",
+  "Adult franchise mobilised lower castes",
+]
+
+[[card]]
+id = "pol-03-024"
+kind = "short"
+topic = "Politics in caste"
+origin = "novel"
+ref = "NCERT p.42–43"
+marks = 3
+prompt = "‘It is not politics that gets caste-ridden, it is caste that gets politicised.’ Explain."
+answer = """
+- Each caste group tries to become bigger by incorporating neighbouring castes or sub-castes earlier excluded from it.
+- Caste groups must form coalitions with other castes or communities, entering into dialogue and negotiation.
+- New kinds of caste groups, like ‘backward’ and ‘forward’ castes, have emerged in the political arena.
+"""
+points = [
+  "Castes enlarge by incorporating sub-castes",
+  "Coalitions and negotiation",
+  "New groups: backward, forward",
+]
+
+[[card]]
+id = "pol-03-025"
+kind = "ar"
+topic = "Politics in caste"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q23 · NCERT p.43"
+assertion = "Exclusive attention to caste can produce negative results in democracy."
+reason = "It can divert attention from other important issues, leading to tensions, conflicts and even violence."
+correct = "a"
+
+[[card]]
+id = "pol-03-026"
+kind = "short"
+topic = "Politics in caste"
+origin = "novel"
+ref = "NCERT p.43"
+marks = 3
+prompt = "How has the expression of caste in politics helped disadvantaged communities?"
+answer = """
+- Caste politics has given Dalits and OBCs space to demand their share of power and gain better access to decision-making.
+- Political and non-political organisations have demanded and agitated for an end to discrimination, for more dignity, and for access to land, resources and opportunities.
+- But exclusive attention to caste can divert attention from issues like poverty, development and corruption, and lead to tension and violence.
+"""
+points = [
+  "Dalits and OBCs gain share of power",
+  "Agitation against discrimination",
+  "Caveat: diverts from other issues",
+]
+
+[[card]]
+id = "pol-03-027"
+kind = "mcq"
+topic = "Caste inequalities"
+origin = "novel"
+ref = "NCERT p.39 (box)"
+prompt = "According to the 2011 Census, what were the shares of Scheduled Castes and Scheduled Tribes in India's population?"
+options = ["16.6% and 8.6%", "8.6% and 16.6%", "41% and 16.6%", "25% and 10%"]
+correct = "a"
+explain = "SC 16.6%, ST 8.6%. OBCs (not counted by the Census) were estimated at about 41% by NSS 2004–05."
+
+[[card]]
+id = "pol-03-028"
+kind = "flash"
+topic = "Caste inequalities"
+origin = "novel"
+ref = "NCERT p.41 (box)"
+prompt = "How is caste still linked to economic status today (NSS evidence)?"
+answer = "Average economic status still follows the old hierarchy: upper castes best off, Dalits and Adivasis worst off, backward classes in between. The proportion below the poverty line is much higher among the lowest castes, and upper castes are heavily over-represented among the rich."

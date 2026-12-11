@@ -1,0 +1,438 @@
+[chapter]
+subject = "geography"
+number = 2
+title = "Forest and Wildlife Resources"
+source = "NCERT Contemporary India II, ch. 2 (jess102.pdf)"
+
+[[card]]
+id = "geo-02-001"
+kind = "short"
+topic = "Biodiversity"
+origin = "ncert-exercise"
+ref = "NCERT p.18 Q3(i) · p.13"
+marks = 3
+prompt = "What is biodiversity? Why is it important for human lives?"
+answer = """
+- Biodiversity is the immense variety of wildlife and cultivated species, diverse in form and function but closely integrated through multiple networks of interdependence.
+- Humans, along with all living organisms, form a complex ecological web and depend on it for survival.
+- Plants, animals and micro-organisms recreate the quality of the air we breathe, the water we drink and the soil that produces our food. Forests are the primary producers on which all other living beings depend.
+"""
+points = [
+  "Variety of species, integrated through interdependence",
+  "Humans are part of the ecological web",
+  "Maintains air, water, soil quality",
+  "Forests are primary producers",
+]
+
+[[card]]
+id = "geo-02-002"
+kind = "short"
+topic = "Conservation"
+origin = "novel"
+ref = "NCERT p.13"
+marks = 3
+prompt = "Why do we need to conserve forests and wildlife?"
+answer = """
+- Conservation preserves ecological diversity and our life-support systems: water, air and soil.
+- It preserves the genetic diversity of plants and animals for better growth of species and breeding.
+- Agriculture still depends on traditional crop varieties, and fisheries depend on aquatic biodiversity.
+"""
+points = [
+  "Preserves ecological diversity and life-support systems",
+  "Preserves genetic diversity for breeding",
+  "Agriculture and fisheries depend on it",
+]
+
+[[card]]
+id = "geo-02-003"
+kind = "short"
+topic = "Human impact"
+origin = "ncert-exercise"
+ref = "NCERT p.18 Q3(ii)"
+marks = 3
+prompt = "How have human activities affected the depletion of flora and fauna?"
+answer = """
+- Insensitivity to the environment has put flora and fauna under great stress.
+- Expanding agriculture, mining, industry, settlements and large development projects have cleared forests.
+- Poaching for trade, shrinking habitats, depletion of prey species and growing human population have pushed species like the tiger towards extinction. Over-exploitation for fuelwood, fodder and timber, and pollution, also degrade habitats.
+"""
+points = [
+  "Clearing for agriculture, mining, industry, projects",
+  "Poaching and illegal trade",
+  "Habitat loss and prey depletion",
+  "Over-exploitation and pollution",
+]
+
+[[card]]
+id = "geo-02-004"
+kind = "long"
+topic = "Wildlife Protection Act"
+origin = "novel"
+ref = "NCERT p.13–14"
+marks = 5
+prompt = "Describe the Indian Wildlife (Protection) Act of 1972 and the government measures that followed."
+answer = """
+- In the 1960s–70s conservationists demanded a national wildlife protection programme. The Act was implemented in 1972 with provisions for protecting habitats, and an all-India list of protected species was published.
+- Its thrust was protecting the remaining populations of endangered species by banning hunting, giving legal protection to their habitats, and restricting trade in wildlife.
+- Central and state governments established national parks and wildlife sanctuaries.
+- The centre announced projects for gravely threatened animals: tiger, one-horned rhinoceros, Kashmir stag (hangul), three types of crocodile, and the Asiatic lion. Later the Indian elephant, blackbuck, great Indian bustard and snow leopard got legal protection.
+- Focus has since shifted to biodiversity as a whole. Insects were added to the list in 1980 and 1986, and plants for the first time in 1991, starting with six species.
+"""
+points = [
+  "Act of 1972; list of protected species",
+  "Ban on hunting, habitat protection, trade restrictions",
+  "National parks and sanctuaries",
+  "Projects for tiger, rhino, hangul, crocodiles, lion",
+  "Shift to biodiversity: insects (1980/86), plants (1991)",
+]
+
+[[card]]
+id = "geo-02-005"
+kind = "mcq"
+topic = "Wildlife Protection Act"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q4 · NCERT p.14"
+prompt = "Which measures can mitigate threats to the tiger population and biodiversity? (i) Banning hunting, legal protection of habitats, restricting wildlife trade (ii) Prohibiting public visits to forests (iii) Establishing sanctuaries and national parks (iv) Converting forests into Reserved and Protected forests"
+options = [
+  "i and ii",
+  "ii, iii and iv",
+  "ii only",
+  "i, iii and iv",
+]
+correct = "d"
+
+[[card]]
+id = "geo-02-006"
+kind = "flash"
+topic = "Wildlife Protection Act"
+origin = "novel"
+ref = "NCERT p.14"
+prompt = "When were plants first added to India's list of protected species?"
+answer = "In 1991, starting with six species. Insects (butterflies, moths, beetles and one dragonfly) had been added under the Wildlife Act notifications of 1980 and 1986."
+
+# ── Project Tiger ───────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-02-007"
+kind = "long"
+topic = "Project Tiger"
+origin = "novel"
+ref = "NCERT p.15"
+marks = 5
+prompt = "Why was Project Tiger launched, and what was its wider significance?"
+answer = """
+- In 1973 authorities found the tiger population had fallen to 1,827 from an estimated 55,000 at the start of the 20th century.
+- Threats: poaching for trade, shrinking habitat, depletion of prey species and growing human population. Trade in tiger skins and use of bones in traditional Asian medicine pushed tigers to the verge of extinction.
+- India and Nepal host about two-thirds of the world's surviving tigers, so they became prime targets for poaching.
+- Project Tiger, one of the world's best-publicised wildlife campaigns, began in 1973.
+- Tiger conservation was seen not only as saving one endangered species but also as preserving biotypes of sizeable magnitude. Reserves include Corbett, Sunderbans, Bandhavgarh, Sariska, Manas and Periyar.
+"""
+points = [
+  "Population fell from 55,000 to 1,827",
+  "Threats: poaching, habitat loss, prey depletion",
+  "India and Nepal host two-thirds of tigers",
+  "Launched in 1973",
+  "Preserves whole biotypes; tiger reserves",
+]
+
+[[card]]
+id = "geo-02-008"
+kind = "match"
+topic = "Project Tiger"
+origin = "novel"
+ref = "NCERT p.15"
+prompt = "Match the tiger reserve with its state."
+pairs = [
+  ["Corbett National Park", "Uttarakhand"],
+  ["Sunderbans National Park", "West Bengal"],
+  ["Bandhavgarh National Park", "Madhya Pradesh"],
+  ["Sariska Wildlife Sanctuary", "Rajasthan"],
+  ["Manas Tiger Reserve", "Assam"],
+  ["Periyar Tiger Reserve", "Kerala"],
+]
+
+[[card]]
+id = "geo-02-009"
+kind = "mcq"
+topic = "Project Tiger"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q12 · NCERT p.15"
+prompt = "Data show 628 tigers died in India over five years from natural causes and poaching, while 349 people were killed in tiger attacks. What is the most significant indirect consequence of poaching on tigers?"
+options = [
+  "Reduction in prey species, dwindling the tiger's food supply",
+  "Increase in human-wildlife conflict in protected areas",
+  "Rise in the tiger population",
+  "Decrease in tourism revenue in national parks",
+]
+correct = "a"
+
+[[card]]
+id = "geo-02-010"
+kind = "ar"
+topic = "Project Tiger"
+origin = "novel"
+ref = "NCERT p.15"
+assertion = "India and Nepal became prime targets for tiger poaching and illegal trade."
+reason = "The two countries provide habitat to about two-thirds of the world's surviving tiger population."
+correct = "a"
+
+# ── Types of forests ────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-02-011"
+kind = "match"
+topic = "Types of forests"
+origin = "ncert-exercise"
+ref = "NCERT p.18 Q2 · p.15"
+prompt = "Match the forest category with its description."
+pairs = [
+  ["Reserved forests", "Regarded as most valuable for conservation of forest and wildlife"],
+  ["Protected forests", "Forest land protected from any further depletion"],
+  ["Unclassed forests", "Other forests and wastelands of government, private individuals and communities"],
+]
+
+[[card]]
+id = "geo-02-012"
+kind = "short"
+topic = "Types of forests"
+origin = "novel"
+ref = "NCERT p.15–16"
+marks = 3
+prompt = "Explain the three categories of forests in India and their distribution."
+answer = """
+- Reserved forests are more than half of total forest land and the most valuable for conservation. Jammu and Kashmir, Andhra Pradesh, Uttarakhand, Kerala, Tamil Nadu, West Bengal and Maharashtra have large shares.
+- Protected forests are almost one-third of forest area, protected from further depletion. They make up the bulk of forests in Bihar, Haryana, Punjab, Himachal Pradesh, Odisha and Rajasthan.
+- Unclassed forests are other forests and wastelands owned by government, individuals and communities. They are very high in the north-eastern states and parts of Gujarat, managed by local communities.
+"""
+points = [
+  "Reserved: over half; most valuable",
+  "Protected: about one-third",
+  "Unclassed: govt, private, community",
+  "Distribution by state",
+]
+
+[[card]]
+id = "geo-02-013"
+kind = "mcq"
+topic = "Types of forests"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q6 · NCERT p.15"
+prompt = "Which description of forests is NOT correct?"
+options = [
+  "Reserved forest: more than half of forests",
+  "Protected forest: about one-third of forests",
+  "Unclassed forest: forests under government and private individuals",
+  "Permanent forest: reserved and unclassed forests for producing timber",
+]
+correct = "d"
+explain = "Permanent forest estates are reserved and protected forests."
+
+[[card]]
+id = "geo-02-014"
+kind = "match"
+topic = "Types of forests"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q4 · NCERT p.15–16"
+prompt = "Match the forest type with the state or region where it dominates."
+pairs = [
+  ["Reserved forests", "Andhra Pradesh"],
+  ["Protected forests", "Haryana"],
+  ["Unclassed forests", "North-eastern states"],
+]
+
+[[card]]
+id = "geo-02-015"
+kind = "mcq"
+topic = "Types of forests"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q13 · NCERT p.15"
+prompt = "Based on the classification of forests, which statement most likely applies to Jammu and Kashmir, Andhra Pradesh and Kerala?"
+options = [
+  "Most of their forests are managed as reserved or protected forests for conservation",
+  "They rely on unclassed forests and local community management",
+  "They focus mainly on industrial development of forests",
+  "They have no classified forests; management is private",
+]
+correct = "a"
+
+[[card]]
+id = "geo-02-016"
+kind = "flash"
+topic = "Types of forests"
+origin = "novel"
+ref = "NCERT p.15"
+prompt = "What are permanent forest estates? Which state has the largest area under them?"
+answer = "Reserved and protected forests, maintained for producing timber and other forest produce, and for protective reasons. Madhya Pradesh has the largest area under permanent forests: 75% of its forest area."
+
+# ── Community conservation ─────────────────────────────────────────────────
+
+[[card]]
+id = "geo-02-017"
+kind = "long"
+topic = "Community conservation"
+origin = "ncert-exercise"
+ref = "NCERT p.18 Q4(i) · p.16–17"
+marks = 5
+prompt = "Describe how communities have conserved and protected forests and wildlife in India."
+answer = """
+- In Sariska Tiger Reserve, Rajasthan, villagers fought against mining by citing the Wildlife Protection Act.
+- Five villages in Alwar district declared 1,200 hectares of forest as the Bhairodev Dakav ‘Sonchuri’, with their own rules banning hunting and protecting wildlife from encroachment.
+- The Chipko movement in the Himalayas resisted deforestation and showed community afforestation with indigenous species can succeed.
+- Farmers' and citizens' groups like Beej Bachao Andolan (Tehri) and Navdanya showed diversified crop production without synthetic chemicals is viable.
+- Sacred groves are preserved through nature worship. Tribes revere trees like mahua, kadamba, tamarind and mango, and the Bishnois protect blackbuck, nilgai and peacocks.
+"""
+points = [
+  "Sariska villagers fought mining",
+  "Bhairodev Dakav Sonchuri (Alwar)",
+  "Chipko movement",
+  "Beej Bachao Andolan and Navdanya",
+  "Sacred groves and Bishnoi traditions",
+]
+
+[[card]]
+id = "geo-02-018"
+kind = "short"
+topic = "Joint Forest Management"
+origin = "novel"
+ref = "NCERT p.17"
+marks = 3
+prompt = "What is Joint Forest Management (JFM)?"
+answer = """
+- A programme involving local communities in managing and restoring degraded forests. It has been in formal existence since 1988, when Odisha passed the first JFM resolution.
+- It depends on local village institutions that undertake protection, mostly on degraded forest land managed by the forest department.
+- In return, members get intermediary benefits like non-timber forest produce and a share in timber harvested through ‘successful protection’.
+"""
+points = [
+  "Community management of degraded forests",
+  "Since 1988; Odisha first",
+  "Village institutions protect forest land",
+  "Benefits: non-timber produce, share of timber",
+]
+
+[[card]]
+id = "geo-02-019"
+kind = "mcq"
+topic = "Joint Forest Management"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q5 · NCERT p.17"
+prompt = "Which are correct about JFM? (1) It involves local communities in managing and restoring degraded forests. (2) It has formally existed since 1980. (3) Jharkhand passed the first JFM resolution. (4) Village members get intermediary benefits like non-timber forest produce."
+options = ["1 and 2 only", "2 and 3 only", "1 and 4 only", "3 and 4 only"]
+correct = "c"
+explain = "JFM has existed since 1988, and Odisha passed the first resolution."
+
+[[card]]
+id = "geo-02-020"
+kind = "mcq"
+topic = "Community conservation"
+origin = "ncert-exercise"
+ref = "NCERT p.18 Q1(i)"
+prompt = "Which conservation strategy does NOT directly involve community participation?"
+options = [
+  "Joint forest management",
+  "Beej Bachao Andolan",
+  "Chipko Movement",
+  "Demarcation of wildlife sanctuaries",
+]
+correct = "d"
+
+[[card]]
+id = "geo-02-021"
+kind = "flash"
+topic = "Sacred groves"
+origin = "novel"
+ref = "NCERT p.17 (box)"
+prompt = "What are sacred groves?"
+answer = "Virgin forests preserved in pristine form through tribal nature worship, the ‘forests of gods and goddesses’. Local people leave them untouched and any interference with them is banned."
+
+[[card]]
+id = "geo-02-022"
+kind = "match"
+topic = "Sacred groves"
+origin = "novel"
+ref = "NCERT p.17 (box)"
+prompt = "Match the community with what it reveres or protects."
+pairs = [
+  ["Mundas and Santhals (Chota Nagpur)", "Mahua and kadamba trees"],
+  ["Tribals of Odisha and Bihar", "Tamarind and mango trees at weddings"],
+  ["Bishnois (Rajasthan)", "Blackbuck, nilgai and peacocks"],
+]
+
+[[card]]
+id = "geo-02-023"
+kind = "ar"
+topic = "Community conservation"
+origin = "novel"
+ref = "NCERT p.16–17"
+assertion = "The Chipko movement is considered a landmark in forest conservation."
+reason = "It resisted deforestation in several areas and showed that community afforestation with indigenous species can be enormously successful."
+correct = "a"
+
+[[card]]
+id = "geo-02-024"
+kind = "long"
+topic = "Good practices"
+origin = "ncert-exercise"
+ref = "NCERT p.18 Q4(ii) · p.13–17"
+marks = 5
+prompt = "Write a note on good practices towards conserving forest and wildlife."
+answer = """
+- Legal protection: the Wildlife Protection Act 1972, bans on hunting and wildlife trade, national parks, sanctuaries, and species projects like Project Tiger.
+- A biodiversity focus, with insects and plants added to protected lists.
+- Community participation: Joint Forest Management since 1988, sharing benefits with villagers.
+- Grassroots movements: Chipko, the Bhairodev Dakav Sonchuri, Beej Bachao Andolan and Navdanya's chemical-free diversified farming.
+- Traditional practices like sacred groves and Bishnoi protection of wildlife. Development should be people-centric, environment-friendly and economically rewarding, with local communities at the centre of decisions.
+"""
+points = [
+  "Legal protection and protected areas",
+  "Biodiversity-wide protection",
+  "Joint Forest Management",
+  "Grassroots movements (Chipko, Navdanya)",
+  "Traditional practices; people-centric development",
+]
+
+[[card]]
+id = "geo-02-025"
+kind = "flash"
+topic = "Community conservation"
+origin = "novel"
+ref = "NCERT p.17"
+prompt = "What is the main lesson from environmental destruction and reconstruction in India?"
+answer = "Local communities everywhere must be involved in natural resource management, and accept only economic or developmental activities that are people-centric, environment-friendly and economically rewarding."
+
+[[card]]
+id = "geo-02-026"
+kind = "mcq"
+topic = "Wildlife Protection Act"
+origin = "novel"
+ref = "NCERT p.14"
+prompt = "Which of these is the Kashmir stag?"
+options = ["Godawan", "Hangul", "Chinkara", "Gharial"]
+correct = "b"
+explain = "Godawan is the great Indian bustard, chinkara is a gazelle, and the gharial is a crocodile."
+
+[[card]]
+id = "geo-02-027"
+kind = "ar"
+topic = "Types of forests"
+origin = "novel"
+ref = "NCERT p.15"
+assertion = "Forest and wildlife resources in India are difficult to manage, control and regulate."
+reason = "Much of India's forest and wildlife is owned or managed by the government through the Forest Department."
+correct = "b"
+explain = "Both are true, but government ownership does not explain the difficulty; the vastness and diversity of the resources do."
+
+[[card]]
+id = "geo-02-028"
+kind = "chrono"
+topic = "Timeline"
+origin = "novel"
+ref = "NCERT p.14–17"
+prompt = "Arrange these conservation milestones in order."
+items = [
+  "Indian Wildlife (Protection) Act implemented",
+  "Project Tiger launched",
+  "Insects added to protected species list",
+  "Odisha passes first JFM resolution",
+  "Plants added to protected list for the first time",
+]
+explain = "1972 → 1973 → 1980 → 1988 → 1991."

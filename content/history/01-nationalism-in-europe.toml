@@ -1,0 +1,1248 @@
+[chapter]
+subject = "history"
+number = 1
+title = "The Rise of Nationalism in Europe"
+source = "NCERT India and the Contemporary World II, ch. 1 (jess301.pdf)"
+
+# ── Sorrieu & the idea of the nation ─────────────────────────────────────────
+
+[[card]]
+id = "hist-01-001"
+kind = "match"
+topic = "Sorrieu's utopian vision"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q1 · NCERT p.3"
+prompt = "Match the elements of Frédéric Sorrieu's 1848 print with what they are or represent."
+pairs = [
+  ["Frédéric Sorrieu", "French artist"],
+  ["Statue of Liberty in the print", "Torch of Enlightenment"],
+  ["Foreground in front of the statue", "Shattered remains of absolutist institutions"],
+  ["Sorrieu's utopian vision", "Democratic and Social Republics"],
+]
+
+[[card]]
+id = "hist-01-002"
+kind = "short"
+topic = "Sorrieu's utopian vision"
+origin = "novel"
+ref = "NCERT p.3–4"
+marks = 3
+prompt = "In what ways does Frédéric Sorrieu's print of 1848 depict a utopian vision of the world?"
+answer = """
+- The peoples of Europe and America, of all ages and classes, march together and pay homage to the statue of Liberty.
+- The world is grouped into distinct nations, identified by their flags and national costumes, living as ‘democratic and social Republics’.
+- Absolutist institutions lie shattered on the ground. Christ, saints and angels look down from the heavens, symbolising fraternity among nations.
+- It is utopian because such a world did not exist in 1848. Germany, for example, was not yet a united nation.
+"""
+points = [
+  "Peoples of all nations marching together to Liberty",
+  "World organised into democratic and social republics",
+  "Symbols of absolutism shattered",
+  "Christ, saints and angels show fraternity among nations",
+  "An ideal that did not yet exist",
+]
+
+[[card]]
+id = "hist-01-003"
+kind = "flash"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.3 (New words)"
+prompt = "Define ‘absolutist’."
+answer = "Literally, a government or system of rule with no restraints on the power exercised. In history, it refers to a form of monarchical government that was centralised, militarised and repressive."
+
+[[card]]
+id = "hist-01-004"
+kind = "flash"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.3 (New words)"
+prompt = "What is meant by ‘utopian’?"
+answer = "A vision of a society so ideal that it is unlikely ever to actually exist."
+
+[[card]]
+id = "hist-01-005"
+kind = "flash"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.4 (New words)"
+prompt = "What is a plebiscite?"
+answer = "A direct vote by which all the people of a region are asked to accept or reject a proposal."
+
+[[card]]
+id = "hist-01-006"
+kind = "short"
+topic = "Ernst Renan"
+origin = "novel"
+ref = "NCERT p.4 (Source A)"
+marks = 3
+prompt = "According to Ernst Renan, what makes a nation, and why are nations important?"
+answer = """
+- Renan rejected the idea that a nation is formed by common language, race, religion or territory.
+- For him a nation is the culmination of a long past of endeavours, sacrifice and devotion. Its people share common glories in the past and a common will in the present, have performed great deeds together and wish to perform more.
+- A nation is a ‘large-scale solidarity’ whose existence is a ‘daily plebiscite’.
+- Nations are important because their existence is a guarantee of liberty, which would be lost if the world had only one law and one master.
+"""
+points = [
+  "Not language, race, religion or territory",
+  "Shared heroic past, sacrifice and devotion",
+  "Common will to live together: a daily plebiscite",
+  "Nations guarantee liberty",
+]
+
+[[card]]
+id = "hist-01-007"
+kind = "mcq"
+topic = "Ernst Renan"
+origin = "novel"
+ref = "NCERT p.4 (Source A)"
+prompt = "Ernst Renan described the existence of a nation as ‘a daily plebiscite’. What did he mean?"
+options = [
+  "A nation must hold elections every day to remain democratic",
+  "A nation exists only as long as its people continually will to live together",
+  "A nation is defined by the language its people vote to adopt",
+  "A nation's borders are fixed by a popular vote once and for all",
+]
+correct = "b"
+explain = "Renan saw the nation as a ‘large-scale solidarity’ resting on a shared past and a common will in the present, renewed constantly by consent."
+
+[[card]]
+id = "hist-01-008"
+kind = "flash"
+topic = "Nation-state"
+origin = "novel"
+ref = "NCERT p.4"
+prompt = "How was a nation-state different from a modern state in 19th-century Europe?"
+answer = "In a modern state, a centralised power exercised sovereign control over a defined territory. In a nation-state, the majority of citizens, and not only the rulers, came to develop a sense of common identity and shared history or descent. That commonness was forged through struggles by leaders and common people."
+
+# ── French Revolution & Napoleon ─────────────────────────────────────────────
+
+[[card]]
+id = "hist-01-009"
+kind = "long"
+topic = "French Revolution and the nation"
+origin = "ncert-exercise"
+ref = "NCERT p.28 Q2 (Write in brief) · p.5"
+marks = 5
+prompt = "What steps did the French revolutionaries take to create a sense of collective identity among the French people?"
+answer = """
+- The ideas of la patrie (the fatherland) and le citoyen (the citizen) emphasised a united community enjoying equal rights under a constitution.
+- A new French flag, the tricolour, replaced the former royal standard.
+- The Estates General was elected by active citizens and renamed the National Assembly.
+- New hymns were composed, oaths taken and martyrs commemorated, all in the name of the nation.
+- A centralised administrative system made uniform laws for all citizens. Internal customs duties and dues were abolished, and a uniform system of weights and measures was adopted.
+- Regional dialects were discouraged, and French as spoken and written in Paris became the common language of the nation.
+"""
+points = [
+  "La patrie and le citoyen: equal rights under a constitution",
+  "Tricolour replaced the royal standard",
+  "Estates General renamed the National Assembly",
+  "New hymns, oaths, martyrs commemorated",
+  "Centralised administration and uniform laws",
+  "Customs duties abolished; uniform weights and measures",
+  "Parisian French as the common language",
+]
+
+[[card]]
+id = "hist-01-010"
+kind = "mcq"
+topic = "French Revolution and the nation"
+origin = "novel"
+ref = "NCERT p.5"
+prompt = "The French Revolution of 1789 transferred sovereignty from the monarchy to:"
+options = [
+  "The Catholic Church",
+  "The Estates General as it existed before 1789",
+  "A body of French citizens",
+  "The aristocracy and landed nobility",
+]
+correct = "c"
+explain = "The revolution proclaimed that the people would henceforth constitute the nation and shape its destiny."
+
+[[card]]
+id = "hist-01-011"
+kind = "flash"
+topic = "French Revolution and the nation"
+origin = "novel"
+ref = "NCERT p.5"
+prompt = "Who set up Jacobin clubs across Europe after the French Revolution, and what did their activities do?"
+answer = "Students and other members of the educated middle classes set them up. Their activities and campaigns prepared the way for the French armies that moved into Holland, Belgium, Switzerland and much of Italy in the 1790s, carrying the idea of nationalism abroad."
+
+[[card]]
+id = "hist-01-012"
+kind = "long"
+topic = "Napoleonic reforms"
+origin = "ncert-exercise"
+ref = "NCERT p.28 Q5 · CBSE SQP 2023-24 Q31A · p.6–7"
+marks = 5
+prompt = "What changes did Napoleon introduce to make the administrative system more rational and efficient in the territories ruled by him?"
+answer = """
+- The Civil Code of 1804 (the Napoleonic Code) did away with all privileges based on birth, established equality before the law and secured the right to property. It was exported to regions under French control.
+- In the Dutch Republic, Switzerland, Italy and Germany he simplified administrative divisions.
+- He abolished the feudal system and freed peasants from serfdom and manorial dues.
+- In towns, guild restrictions were removed.
+- Transport and communication systems were improved.
+- Businessmen and small producers found that uniform laws, standardised weights and measures, and a common national currency made it easier to move and exchange goods and capital.
+"""
+points = [
+  "Civil Code of 1804: no privileges by birth",
+  "Equality before law and right to property",
+  "Simplified administrative divisions",
+  "Feudalism abolished; peasants freed from serfdom",
+  "Guild restrictions removed in towns",
+  "Better transport and communication",
+  "Uniform laws, weights, measures and currency helped trade",
+]
+
+[[card]]
+id = "hist-01-013"
+kind = "ar"
+topic = "Napoleonic reforms"
+origin = "novel"
+ref = "NCERT p.6–7"
+assertion = "The initial enthusiasm for French rule in places like Holland, Switzerland, Mainz and Warsaw soon turned to hostility."
+reason = "Napoleon's administrative changes abolished feudal dues and guild restrictions."
+correct = "b"
+explain = "Both are true, but hostility arose because the reforms did not come with political freedom: increased taxation, censorship and forced conscription outweighed the benefits. The abolition of feudal dues does not explain the hostility."
+
+[[card]]
+id = "hist-01-014"
+kind = "short"
+topic = "Napoleonic reforms"
+origin = "novel"
+ref = "NCERT p.6–7"
+marks = 3
+prompt = "Why did people in territories conquered by Napoleon turn against French rule despite his administrative reforms?"
+answer = """
+- At first the French armies were welcomed as harbingers of liberty.
+- But it soon became clear that the new administrative arrangements did not go hand in hand with political freedom.
+- Increased taxation, censorship and forced conscription into the French armies outweighed the advantages of the reforms.
+"""
+points = [
+  "Reforms did not bring political freedom",
+  "Increased taxation",
+  "Censorship",
+  "Forced conscription into French armies",
+]
+
+[[card]]
+id = "hist-01-015"
+kind = "mcq"
+topic = "Napoleonic reforms"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q10 · NCERT p.7 Fig. 5"
+prompt = "In the caricature ‘The courier of Rhineland loses all that he has on his way home from Leipzig’, Napoleon is shown as a postman. What do the letters falling from his bag represent?"
+options = [
+  "Number of wars he fought",
+  "Letters he posted to the monarchs",
+  "Territories lost by him",
+  "Areas conquered by him",
+]
+correct = "c"
+explain = "After losing the battle of Leipzig in 1813, Napoleon is shown returning to France. Each letter dropping out bears the name of a territory he lost."
+
+[[card]]
+id = "hist-01-016"
+kind = "flash"
+topic = "Napoleonic reforms"
+origin = "novel"
+ref = "NCERT p.6"
+prompt = "Napoleon ‘destroyed democracy’ but ‘incorporated revolutionary principles’. Explain this apparent contradiction."
+answer = "By returning to monarchy he destroyed democracy in France. In the administrative field, though, he incorporated revolutionary principles such as equality before the law, abolition of feudal privilege and uniform laws, to make the system more rational and efficient."
+
+# ── Aristocracy, middle class, liberalism ────────────────────────────────────
+
+[[card]]
+id = "hist-01-017"
+kind = "short"
+topic = "Habsburg Empire"
+origin = "novel"
+ref = "NCERT p.8"
+marks = 3
+prompt = "Why did the Habsburg Empire of Austria-Hungary not promote a sense of political unity among its people?"
+answer = """
+- It was a patchwork of many regions and peoples: the Alpine regions (Tyrol, Austria, Sudetenland), Bohemia with a German-speaking aristocracy, and Italian-speaking Lombardy and Venetia.
+- In Hungary half the population spoke Magyar and the other half various dialects. In Galicia the aristocracy spoke Polish.
+- It also included subject peasant peoples: Bohemians, Slovaks, Slovenes, Croats and Roumans.
+- These groups spoke different languages and belonged to different ethnic groups. The only tie binding them was a common allegiance to the emperor.
+"""
+points = [
+  "Patchwork of many regions and peoples",
+  "Many different languages",
+  "Different ethnic groups",
+  "Only common allegiance to the emperor",
+]
+
+[[card]]
+id = "hist-01-018"
+kind = "mcq"
+topic = "Aristocracy and middle class"
+origin = "novel"
+ref = "NCERT p.8"
+prompt = "Which of these was true of the landed aristocracy of 19th-century continental Europe?"
+options = [
+  "It formed the majority of the population",
+  "It spoke French for diplomacy and in high society, and was linked by marriage ties",
+  "It supported the abolition of aristocratic privileges",
+  "It was concentrated only in Western Europe",
+]
+correct = "b"
+explain = "The aristocracy was numerically small but powerful, united by a common way of life across regions. The peasantry formed the majority."
+
+[[card]]
+id = "hist-01-019"
+kind = "flash"
+topic = "Aristocracy and middle class"
+origin = "novel"
+ref = "NCERT p.9"
+prompt = "Among which social group did ideas of national unity, following the abolition of aristocratic privileges, gain popularity?"
+answer = "The educated, liberal middle classes: industrialists, businessmen and professionals. They emerged with industrialisation and the growth of towns in Western and parts of Central Europe."
+
+[[card]]
+id = "hist-01-020"
+kind = "long"
+topic = "Liberal nationalism"
+origin = "ncert-exercise"
+ref = "NCERT p.28 Discuss Q1 · p.9–10"
+marks = 5
+prompt = "What did liberalism stand for in early 19th-century Europe? Explain its political, social and economic ideas."
+answer = """
+- Liberalism comes from the Latin liber, meaning free. For the new middle classes it stood for freedom for the individual and equality of all before the law.
+- Politically it emphasised government by consent, the end of autocracy and clerical privileges, a constitution, and representative government through parliament.
+- It stressed the inviolability of private property.
+- Equality before the law did not mean universal suffrage. In revolutionary France, only property-owning men could vote. The Napoleonic Code went back to limited suffrage and reduced women to the status of minors.
+- Economically, it stood for freedom of markets and the abolition of state-imposed restrictions on the movement of goods and capital. Example: the Zollverein of 1834.
+"""
+points = [
+  "Individual freedom and equality before law",
+  "Government by consent; constitution and parliament",
+  "End of autocracy and clerical privilege",
+  "Inviolability of private property",
+  "Suffrage limited to propertied men; women excluded",
+  "Free markets; removal of restrictions on goods and capital",
+]
+
+[[card]]
+id = "hist-01-021"
+kind = "flash"
+topic = "Liberal nationalism"
+origin = "novel"
+ref = "NCERT p.9"
+prompt = "What is the Latin root of ‘liberalism’, and what does it mean?"
+answer = "Liber, meaning free."
+
+[[card]]
+id = "hist-01-022"
+kind = "ar"
+topic = "Liberal nationalism"
+origin = "novel"
+ref = "NCERT p.9"
+assertion = "In 19th-century liberal thought, equality before the law did not necessarily mean universal suffrage."
+reason = "In revolutionary France the right to vote and to be elected was granted exclusively to property-owning men."
+correct = "a"
+explain = "The French example of property-based suffrage is exactly how liberal ‘equality before law’ coexisted with excluding non-propertied men and all women from voting."
+
+[[card]]
+id = "hist-01-023"
+kind = "case"
+topic = "Zollverein"
+origin = "novel"
+ref = "NCERT p.10 (Source B)"
+title = "Friedrich List on the Zollverein (1834)"
+passage = """
+‘The aim of the zollverein is to bind the Germans economically into a nation. It will strengthen the nation materially as much by protecting its interests externally as by stimulating its internal productivity. It ought to awaken and raise national sentiment through a fusion of individual and provincial interests. The German people have realised that a free economic system is the only means to engender national feeling.’
+— Friedrich List, Professor of Economics, University of Tübingen, 1834
+"""
+[[card.sub]]
+prompt = "What was the Zollverein, and at whose initiative was it formed?"
+answer = "A customs union formed in 1834 at the initiative of Prussia and joined by most German states."
+marks = 1
+[[card.sub]]
+prompt = "State two economic changes the Zollverein brought about."
+answer = "It abolished tariff barriers and reduced the number of currencies from over thirty to two."
+points = ["Abolished tariff barriers", "Currencies reduced from over 30 to 2"]
+marks = 1
+[[card.sub]]
+prompt = "What political end did List hope to achieve through economic measures?"
+answer = "He hoped that binding the Germans economically would awaken national sentiment and fuse individual and provincial interests. In other words, economic unity would lead to political national unity (economic nationalism)."
+points = ["Awaken national sentiment", "Economic unity leading to national unification"]
+marks = 2
+
+[[card]]
+id = "hist-01-024"
+kind = "mcq"
+topic = "Zollverein"
+origin = "novel"
+ref = "NCERT p.10"
+prompt = "A merchant travelling from Hamburg to Nuremberg in 1833 had to pass through 11 customs barriers. Which problem did this illustrate for the new commercial classes?"
+options = [
+  "Lack of skilled labour in German towns",
+  "Obstacles to economic exchange caused by political fragmentation",
+  "Excessive power of the Catholic Church over trade",
+  "Competition from cheap British goods",
+]
+correct = "b"
+explain = "Each of the 39 states had its own currency, weights and measures, and customs. The commercial classes demanded a unified economic territory."
+
+[[card]]
+id = "hist-01-025"
+kind = "flash"
+topic = "Zollverein"
+origin = "novel"
+ref = "NCERT p.10"
+prompt = "What was the ‘elle’, and why does it show the problems of German disunity?"
+answer = "A measure of cloth that stood for a different length in each region: 54.7 cm in Frankfurt, 55.1 cm in Mainz, 65.6 cm in Nuremberg, 53.5 cm in Freiburg. Different weights and measures meant time-consuming calculations that hindered trade."
+
+# ── Conservatism & Vienna ────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-01-026"
+kind = "flash"
+topic = "Conservatism"
+origin = "ncert-exercise"
+ref = "NCERT p.10 (New words)"
+prompt = "Define conservatism."
+answer = "A political philosophy that stressed the importance of tradition, established institutions and customs, and preferred gradual development to quick change."
+
+[[card]]
+id = "hist-01-027"
+kind = "short"
+topic = "Conservatism"
+origin = "novel"
+ref = "NCERT p.10"
+marks = 3
+prompt = "‘Most conservatives after 1815 did not propose a return to pre-revolutionary society.’ Explain."
+answer = """
+- Conservatives believed traditional institutions should be preserved: monarchy, the Church, social hierarchies, property and the family.
+- From Napoleon's changes, though, they realised that modernisation could strengthen traditional institutions such as the monarchy and make state power more effective.
+- A modern army, an efficient bureaucracy, a dynamic economy, and the abolition of feudalism and serfdom could all strengthen the autocratic monarchies of Europe.
+"""
+points = [
+  "Preserve monarchy, Church, hierarchy, property, family",
+  "Modernisation could strengthen monarchy",
+  "Modern army and efficient bureaucracy",
+  "Abolition of feudalism and serfdom strengthened autocracy",
+]
+
+[[card]]
+id = "hist-01-028"
+kind = "long"
+topic = "Treaty of Vienna"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q7B · SQP 2024-25 Q31B · SQP 2023-24 Q31B · NCERT p.10–11"
+marks = 5
+prompt = "‘The Treaty of Vienna was drawn up in 1815 with the object of undoing most of the changes that had come about in Europe during the Napoleonic wars.’ Highlight its significant provisions."
+answer = """
+- The Bourbon dynasty, deposed during the French Revolution, was restored to power, and France lost the territories it had annexed under Napoleon.
+- A series of states was set up on France's boundaries to prevent future French expansion: the kingdom of the Netherlands (including Belgium) in the north, and Genoa added to Piedmont in the south.
+- Prussia was given important new territories on its western frontiers. Austria was given control of northern Italy.
+- The German Confederation of 39 states set up by Napoleon was left untouched.
+- In the east, Russia was given part of Poland and Prussia a portion of Saxony.
+- The main intention was to restore the monarchies Napoleon had overthrown and create a new conservative order in Europe.
+"""
+points = [
+  "Bourbon dynasty restored; France lost annexed territories",
+  "Buffer states: Netherlands (with Belgium); Genoa to Piedmont",
+  "Prussia got western territories; Austria got northern Italy",
+  "German Confederation of 39 states left untouched",
+  "Russia got part of Poland; Prussia part of Saxony",
+  "Aim: restore monarchies and a conservative order",
+]
+
+[[card]]
+id = "hist-01-029"
+kind = "mcq"
+topic = "Treaty of Vienna"
+origin = "novel"
+ref = "NCERT p.10"
+prompt = "Who hosted the Congress of Vienna in 1815?"
+options = [
+  "Otto von Bismarck",
+  "Duke Metternich, the Austrian Chancellor",
+  "Count Cavour",
+  "Tsar Alexander I",
+]
+correct = "b"
+
+[[card]]
+id = "hist-01-030"
+kind = "mcq"
+topic = "Treaty of Vienna"
+origin = "novel"
+ref = "NCERT p.10"
+prompt = "Which group of powers, having collectively defeated Napoleon, met at Vienna in 1815?"
+options = [
+  "Britain, Russia, Prussia and Austria",
+  "Britain, France, Spain and Austria",
+  "Russia, Prussia, Italy and the Ottoman Empire",
+  "Austria, Prussia, Netherlands and Sardinia",
+]
+correct = "a"
+
+[[card]]
+id = "hist-01-031"
+kind = "ar"
+topic = "Treaty of Vienna"
+origin = "novel"
+ref = "NCERT p.10–11"
+assertion = "The kingdom of the Netherlands, including Belgium, was set up by the Treaty of Vienna."
+reason = "The Treaty sought to create states on the boundaries of France to prevent future French expansion."
+correct = "a"
+
+[[card]]
+id = "hist-01-032"
+kind = "short"
+topic = "Conservatism"
+origin = "novel"
+ref = "NCERT p.11 (Fig. 6)"
+marks = 3
+prompt = "How did conservative regimes after 1815 deal with dissent, and how did liberals respond?"
+answer = """
+- The regimes were autocratic and did not tolerate criticism or dissent.
+- They imposed censorship laws on newspapers, books, plays and songs that reflected the liberty and freedom associated with the French Revolution.
+- The caricature ‘The Club of Thinkers’ (c. 1820) mocks this: members are given muzzles, and the plaque asks ‘How long will thinking be allowed to us?’
+- Liberal-nationalists took up freedom of the press as a major issue. Many went underground into secret societies.
+"""
+points = [
+  "Autocratic; no tolerance of dissent",
+  "Censorship of newspapers, books, plays, songs",
+  "Club of Thinkers caricature mocks the silencing",
+  "Liberals demanded freedom of press; secret societies",
+]
+
+# ── Revolutionaries ──────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-01-033"
+kind = "short"
+topic = "Giuseppe Mazzini"
+origin = "ncert-exercise"
+ref = "NCERT p.28 Q1(a) · p.12"
+marks = 3
+prompt = "Write a note on Giuseppe Mazzini."
+answer = """
+- An Italian revolutionary born in Genoa in 1805. He became a member of the secret society of the Carbonari.
+- At 26 he was exiled in 1831 for attempting a revolution in Liguria. He then founded Young Italy in Marseilles and Young Europe in Berne.
+- He believed God had intended nations to be the natural units of mankind, so Italy had to be forged into a single unified republic.
+- His opposition to monarchy and his vision of democratic republics frightened conservatives. Metternich called him ‘the most dangerous enemy of our social order’.
+"""
+points = [
+  "Born Genoa 1805; member of Carbonari",
+  "Exiled 1831 after a revolt in Liguria",
+  "Founded Young Italy (Marseilles) and Young Europe (Berne)",
+  "Nations as natural units; a unified Italian republic",
+  "Metternich: ‘most dangerous enemy of our social order’",
+]
+
+[[card]]
+id = "hist-01-034"
+kind = "match"
+topic = "Revolutionaries"
+origin = "novel"
+ref = "NCERT p.12"
+prompt = "Match the secret society with where it was founded."
+pairs = [
+  ["Young Italy", "Marseilles"],
+  ["Young Europe", "Berne"],
+  ["Carbonari (Mazzini a member)", "Italian secret society"],
+]
+
+[[card]]
+id = "hist-01-035"
+kind = "flash"
+topic = "Revolutionaries"
+origin = "novel"
+ref = "NCERT p.12"
+prompt = "What did being a ‘revolutionary’ mean in Europe after 1815?"
+answer = "A commitment to oppose the monarchical forms established after the Vienna Congress and to fight for liberty and freedom. Most revolutionaries also saw creating nation-states as a necessary part of this struggle."
+
+# ── Age of revolutions ───────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-01-036"
+kind = "mcq"
+topic = "July Revolution 1830"
+origin = "novel"
+ref = "NCERT p.13"
+prompt = "The July Revolution of 1830 in France led directly to which of the following?"
+options = [
+  "The unification of Italy",
+  "Belgium breaking away from the United Kingdom of the Netherlands",
+  "The Greek war of independence",
+  "The formation of the Zollverein",
+]
+correct = "b"
+explain = "Metternich: ‘When France sneezes, the rest of Europe catches cold.’ The July Revolution sparked an uprising in Brussels."
+
+[[card]]
+id = "hist-01-037"
+kind = "flash"
+topic = "July Revolution 1830"
+origin = "novel"
+ref = "NCERT p.13"
+prompt = "Who was placed at the head of the constitutional monarchy installed in France after July 1830?"
+answer = "Louis Philippe. The liberal revolutionaries overthrew the restored Bourbon kings."
+
+[[card]]
+id = "hist-01-038"
+kind = "short"
+topic = "Greek war of independence"
+origin = "ncert-exercise"
+ref = "NCERT p.28 Q1(c) · p.13"
+marks = 3
+prompt = "Write a note on the Greek war of independence."
+answer = """
+- Greece had been part of the Ottoman Empire since the 15th century. The struggle for independence began in 1821.
+- Nationalists got support from Greeks in exile and from West Europeans who sympathised with ancient Greek culture. Poets and artists lauded Greece as the cradle of European civilisation and mobilised opinion against a Muslim empire.
+- The English poet Lord Byron organised funds and went to fight. He died of fever in 1824.
+- The Treaty of Constantinople of 1832 recognised Greece as an independent nation. The struggle mobilised nationalist feeling among the educated elite across Europe.
+"""
+points = [
+  "Ottoman rule since 15th century; struggle began 1821",
+  "Support from exiled Greeks and West Europeans",
+  "Greece seen as cradle of European civilisation",
+  "Lord Byron raised funds, died 1824",
+  "Treaty of Constantinople 1832 recognised independence",
+]
+
+[[card]]
+id = "hist-01-039"
+kind = "chrono"
+topic = "Timeline"
+origin = "novel"
+ref = "NCERT p.8 (Some important dates), p.13"
+prompt = "Arrange these events in chronological order."
+items = [
+  "Napoleon invades Italy; Napoleonic wars begin",
+  "Vienna Peace Settlement",
+  "Greek struggle for independence begins",
+  "July Revolution in France; Belgium breaks away",
+  "Treaty of Constantinople recognises Greece",
+  "Revolutions across Europe; Frankfurt Parliament",
+]
+explain = "1797 → 1815 → 1821 → 1830 → 1832 → 1848."
+
+# ── Romanticism, culture ─────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-01-040"
+kind = "long"
+topic = "Romanticism"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q31A · NCERT p.13–15"
+marks = 5
+prompt = "‘Romanticism, a cultural movement, sought to develop a particular form of nationalist sentiment.’ Justify the statement with suitable arguments."
+answer = """
+- Romantic artists and poets criticised the glorification of reason and science and focused on emotions, intuition and mystical feelings.
+- They tried to create a sense of shared collective heritage, a common cultural past, as the basis of a nation.
+- Herder claimed that true German culture lay among the common people (das volk). Folk songs, folk poetry and folk dances popularised the national spirit (volksgeist).
+- Vernacular language and collected folklore carried the nationalist message to large, mostly illiterate audiences.
+- In partitioned Poland, Karol Kurpinski turned folk dances like the polonaise and mazurka into nationalist symbols, and the clergy used Polish as a weapon against Russian dominance.
+- The Grimm brothers collected folktales and developed the German language to oppose French domination.
+"""
+points = [
+  "Emotion and intuition over reason and science",
+  "Shared collective heritage as basis of nation",
+  "Herder: das volk and volksgeist through folk culture",
+  "Vernacular and folklore reached illiterate masses",
+  "Poland: Kurpinski's music; Polish language as resistance",
+  "Grimm brothers' folktales against French domination",
+]
+
+[[card]]
+id = "hist-01-041"
+kind = "flash"
+topic = "Romanticism"
+origin = "novel"
+ref = "NCERT p.14"
+prompt = "What did Herder mean by ‘das volk’ and ‘volksgeist’?"
+answer = "Das volk means the common people, among whom Herder believed true German culture was to be found. Volksgeist is the spirit of the nation, popularised through folk songs, folk poetry and folk dances."
+
+[[card]]
+id = "hist-01-042"
+kind = "short"
+topic = "Language and nationalism"
+origin = "ncert-exercise"
+ref = "NCERT p.28 Discuss Q2 · p.15"
+marks = 3
+prompt = "How was language used as a weapon of national resistance in Poland?"
+answer = """
+- Poland had been partitioned at the end of the 18th century by Russia, Prussia and Austria. After Russian occupation, Polish was forced out of schools and Russian imposed everywhere.
+- After the armed rebellion against Russian rule in 1831 was crushed, many clergy used Polish for Church gatherings and all religious instruction.
+- Many priests and bishops were jailed or sent to Siberia for refusing to preach in Russian. Using Polish became a symbol of the struggle against Russian dominance.
+"""
+points = [
+  "Poland partitioned; Russian imposed in schools",
+  "1831 rebellion crushed",
+  "Clergy used Polish in Church and religious instruction",
+  "Priests jailed or sent to Siberia",
+  "Polish became symbol of resistance",
+]
+
+[[card]]
+id = "hist-01-043"
+kind = "mcq"
+topic = "Language and nationalism"
+origin = "novel"
+ref = "NCERT p.15"
+prompt = "Karol Kurpinski kept Polish national feeling alive mainly through:"
+options = [
+  "Newspapers printed in exile",
+  "Operas and music, turning folk dances into nationalist symbols",
+  "Armed guerrilla warfare against Prussia",
+  "Translating the Bible into Polish",
+]
+correct = "b"
+explain = "He celebrated the national struggle through operas and turned the polonaise and mazurka into nationalist symbols."
+
+[[card]]
+id = "hist-01-044"
+kind = "short"
+topic = "Grimm brothers"
+origin = "novel"
+ref = "NCERT p.15 (Box 1)"
+marks = 3
+prompt = "How did the Grimm brothers contribute to nation-building in Germany?"
+answer = """
+- Jacob and Wilhelm Grimm spent six years travelling village to village, writing down folktales handed down through generations. They published their first collection in 1812.
+- They saw French domination as a threat to German culture and believed the folktales expressed a pure and authentic German spirit.
+- They also published a 33-volume dictionary of the German language and were active in liberal politics, especially freedom of the press.
+- They saw collecting folktales and developing German as part of the effort to oppose French domination and create a German national identity.
+"""
+points = [
+  "Collected folktales from villages (published 1812)",
+  "Folktales as authentic German spirit",
+  "33-volume German dictionary",
+  "Opposed French domination; liberal politics",
+]
+
+[[card]]
+id = "hist-01-045"
+kind = "mcq"
+topic = "Romantic art"
+origin = "novel"
+ref = "NCERT p.14 Fig. 8"
+prompt = "Eugène Delacroix's painting ‘The Massacre at Chios’ (1824) was intended to:"
+options = [
+  "Celebrate the victory of the Ottoman army",
+  "Create sympathy for the Greeks by appealing to the emotions of spectators",
+  "Depict the storming of the Bastille",
+  "Glorify Napoleon's Italian campaign",
+]
+correct = "b"
+explain = "It dramatised the killing of 20,000 Greeks by Turks on Chios, focusing on the suffering of women and children in vivid colours: a typical Romantic appeal to emotion."
+
+# ── 1830s hardship, 1848 ─────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-01-046"
+kind = "short"
+topic = "Hunger and hardship"
+origin = "novel"
+ref = "NCERT p.15–16"
+marks = 3
+prompt = "Why were the 1830s years of great economic hardship in Europe?"
+answer = """
+- Population grew enormously, so there were more job seekers than jobs. Rural migrants crowded into urban slums.
+- Small producers in towns faced stiff competition from cheap machine-made imports from England, especially in textiles.
+- Where the aristocracy still held power, peasants struggled under feudal dues and obligations.
+- Rising food prices or a bad harvest led to widespread pauperism in town and country.
+"""
+points = [
+  "Population increase; more job seekers than jobs",
+  "Overcrowded urban slums",
+  "Competition from cheap English machine goods",
+  "Feudal dues burdened peasants",
+  "Food price rise and bad harvests caused pauperism",
+]
+
+[[card]]
+id = "hist-01-047"
+kind = "case"
+topic = "Silesian weavers"
+origin = "novel"
+ref = "NCERT p.16"
+title = "The Silesian weavers' revolt, 1845"
+passage = """
+‘In these villages (with 18,000 inhabitants) cotton weaving is the most widespread occupation … The misery of the workers is extreme. The desperate need for jobs has been taken advantage of by the contractors to reduce the prices of the goods they order … On 4 June at 2 p.m. a large crowd of weavers emerged from their homes and marched in pairs up to the mansion of their contractor demanding higher wages. They were treated with scorn and threats alternately … The contractor fled … He returned 24 hours later having requisitioned the army. In the exchange that followed, eleven weavers were shot.’
+— Wilhelm Wolff
+"""
+[[card.sub]]
+prompt = "What was the immediate cause of the weavers' revolt?"
+answer = "Contractors who supplied raw material and ordered finished textiles drastically reduced their payments, exploiting the weavers' desperate need for jobs."
+marks = 1
+[[card.sub]]
+prompt = "How did the contractor respond, and with what result?"
+answer = "He fled, then returned 24 hours later having requisitioned the army. In the exchange that followed, eleven weavers were shot."
+marks = 1
+[[card.sub]]
+prompt = "What does the journalist's account reveal about his viewpoint and about conditions in 1840s Europe?"
+answer = "Wolff sympathises with the weavers. He stresses their extreme misery and the contractors' exploitation, and treats the contractor with irony: even a neighbouring village refused to shelter him. It shows the widespread economic hardship and pauperism that fed the revolts of the 1840s."
+points = ["Sympathetic to weavers", "Exploitation by contractors", "Widespread hardship of the 1840s"]
+marks = 2
+
+[[card]]
+id = "hist-01-048"
+kind = "flash"
+topic = "1848 revolutions"
+origin = "novel"
+ref = "NCERT p.15–16"
+prompt = "What happened in Paris in 1848 as a result of food shortages and unemployment?"
+answer = "Barricades went up and Louis Philippe was forced to flee. A National Assembly proclaimed a Republic, granted suffrage to all adult males above 21, guaranteed the right to work, and set up national workshops to provide employment."
+
+[[card]]
+id = "hist-01-049"
+kind = "short"
+topic = "Frankfurt Parliament"
+origin = "ncert-exercise"
+ref = "NCERT p.28 Q1(d) · p.18"
+marks = 3
+prompt = "Write a note on the Frankfurt Parliament."
+answer = """
+- Middle-class professionals, businessmen and prosperous artisans in German political associations voted for an all-German National Assembly. On 18 May 1848, 831 elected representatives took their seats in the Church of St Paul, Frankfurt.
+- They drafted a constitution for a German nation headed by a monarchy subject to a parliament.
+- Friedrich Wilhelm IV of Prussia rejected the crown on these terms and joined other monarchs to oppose the assembly.
+- The parliament was dominated by the middle classes, who resisted the demands of workers and artisans and lost their support. Troops were called in and the assembly was forced to disband. Women were admitted only as observers in the visitors' gallery.
+"""
+points = [
+  "831 representatives, Church of St Paul, 18 May 1848",
+  "Constitution: monarchy subject to parliament",
+  "Friedrich Wilhelm IV rejected the crown",
+  "Middle class lost workers' and artisans' support",
+  "Troops disbanded the assembly; women only observers",
+]
+
+[[card]]
+id = "hist-01-050"
+kind = "mcq"
+topic = "Frankfurt Parliament"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q10 · NCERT p.18 Fig. 10"
+prompt = "A contemporary colour print shows an elected assembly meeting in the Church of St Paul in 1848, with women watching from the upper gallery. Identify the assembly."
+options = ["Frankfurt Parliament", "Reichstag", "Duma", "The House of Parliament"]
+correct = "a"
+
+[[card]]
+id = "hist-01-051"
+kind = "ar"
+topic = "Frankfurt Parliament"
+origin = "novel"
+ref = "NCERT p.18"
+assertion = "The Frankfurt Parliament of 1848 was ultimately forced to disband."
+reason = "The middle-class deputies resisted the demands of workers and artisans and so lost their support, while the aristocracy and military opposed the assembly."
+correct = "a"
+
+[[card]]
+id = "hist-01-052"
+kind = "short"
+topic = "Women and liberalism"
+origin = "ncert-exercise"
+ref = "NCERT p.28 Q1(e) · p.17–18 (Source C)"
+marks = 3
+prompt = "Describe the role of women in the nationalist struggles of 19th-century Europe, and the response of liberals to their demands."
+answer = """
+- Large numbers of women took part actively in the liberal movement. They formed political associations, founded newspapers, and took part in meetings and demonstrations. Louise Otto-Peters founded a women's journal and a feminist political association.
+- Despite this they were denied suffrage in the election of the Frankfurt Assembly and admitted only as observers in the visitors' gallery.
+- Liberals like Carl Welcker argued that nature made men and women for different functions, so equality would endanger family harmony. This revealed the limits of liberal ideology: ‘liberty’ was in practice meant for men only.
+"""
+points = [
+  "Formed associations, newspapers, joined demonstrations",
+  "Louise Otto-Peters: women's journal and feminist association",
+  "Denied suffrage; observers only at Frankfurt",
+  "Welcker: separate spheres for men and women",
+  "Limits of liberal ideology",
+]
+
+[[card]]
+id = "hist-01-053"
+kind = "flash"
+topic = "Women and liberalism"
+origin = "novel"
+ref = "NCERT p.17 (Source C)"
+prompt = "Louise Otto-Peters wrote ‘Liberty is indivisible!’ What was her argument?"
+answer = "Men who claimed to fight for the freedom of all people were in fact fighting for only half of humanity: men. True liberty must include women, so free men must not tolerate being surrounded by the unfree."
+
+[[card]]
+id = "hist-01-054"
+kind = "short"
+topic = "After 1848"
+origin = "novel"
+ref = "NCERT p.18"
+marks = 3
+prompt = "Though conservatives suppressed the liberal movements of 1848, they could not restore the old order. Explain."
+answer = """
+- Monarchs realised that the cycles of revolution and repression could only end by granting concessions to the liberal-nationalist revolutionaries.
+- After 1848 the autocratic monarchies of Central and Eastern Europe introduced the changes Western Europe had seen before 1815.
+- Serfdom and bonded labour were abolished in the Habsburg dominions and in Russia.
+- The Habsburg rulers granted more autonomy to the Hungarians in 1867.
+"""
+points = [
+  "Concessions needed to end revolution-repression cycle",
+  "Reforms like those in Western Europe before 1815",
+  "Serfdom and bonded labour abolished (Habsburg, Russia)",
+  "More autonomy to Hungarians in 1867",
+]
+
+# ── Germany and Italy ────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-01-055"
+kind = "long"
+topic = "Unification of Germany"
+origin = "ncert-exercise"
+ref = "NCERT p.28 Q4 · p.19–20"
+marks = 5
+prompt = "Briefly trace the process of German unification."
+answer = """
+- Middle-class Germans tried in 1848 to unite the German Confederation into a nation-state governed by an elected parliament (Frankfurt). This liberal initiative was repressed by the monarchy and military, supported by the large landowners of Prussia (Junkers).
+- Prussia then led the movement for unification. Its chief minister, Otto von Bismarck, was the architect, working through the Prussian army and bureaucracy.
+- Three wars over seven years, with Austria, Denmark and France, ended in Prussian victory and completed unification.
+- In January 1871 the Prussian king, William I, was proclaimed German Emperor in the Hall of Mirrors at Versailles.
+- The new state stressed modernising currency, banking, and legal and judicial systems. Prussian practices became a model for the rest of Germany.
+"""
+points = [
+  "1848 liberal attempt repressed by monarchy, military, Junkers",
+  "Prussia took leadership; Bismarck the architect",
+  "Three wars: Austria, Denmark, France",
+  "William I proclaimed Emperor at Versailles, January 1871",
+  "Modernised currency, banking, legal system; Prussian model",
+]
+
+[[card]]
+id = "hist-01-056"
+kind = "flash"
+topic = "Unification of Germany"
+origin = "novel"
+ref = "NCERT p.19"
+prompt = "Who were the Junkers?"
+answer = "The large landowners of Prussia. They supported the monarchy and military in repressing the liberal initiative of 1848."
+
+[[card]]
+id = "hist-01-057"
+kind = "mcq"
+topic = "Unification of Germany"
+origin = "novel"
+ref = "NCERT p.19"
+prompt = "Where was the German Empire proclaimed in January 1871?"
+options = [
+  "Church of St Paul, Frankfurt",
+  "Hall of Mirrors, Palace of Versailles",
+  "Reichstag, Berlin",
+  "Hofburg Palace, Vienna",
+]
+correct = "b"
+explain = "The ceremony was held in France, after Prussia's victory in the Franco-Prussian War."
+
+[[card]]
+id = "hist-01-058"
+kind = "ar"
+topic = "Unification of Germany"
+origin = "novel"
+ref = "NCERT p.19"
+assertion = "After 1848, nationalism in Europe moved away from its association with democracy and revolution."
+reason = "Nationalist sentiments were increasingly mobilised by conservatives to promote state power and political domination."
+correct = "a"
+explain = "German unification under Bismarck, through the army and bureaucracy rather than parliament, is the chief example."
+
+[[card]]
+id = "hist-01-059"
+kind = "short"
+topic = "Unification of Italy"
+origin = "ncert-exercise"
+ref = "NCERT p.28 Q1(b) · p.20–21"
+marks = 3
+prompt = "Write a note on Count Camillo de Cavour."
+answer = """
+- Chief Minister of Sardinia-Piedmont, who led the movement to unify the regions of Italy.
+- He was neither a revolutionary nor a democrat. Like many wealthy, educated members of the Italian elite, he spoke French better than Italian.
+- Through a tactful diplomatic alliance with France that he engineered, Sardinia-Piedmont defeated the Austrian forces in 1859.
+"""
+points = [
+  "Chief Minister of Sardinia-Piedmont",
+  "Neither revolutionary nor democrat",
+  "Spoke French better than Italian",
+  "Diplomatic alliance with France",
+  "Defeated Austria in 1859",
+]
+
+[[card]]
+id = "hist-01-060"
+kind = "long"
+topic = "Unification of Italy"
+origin = "novel"
+ref = "NCERT p.20–22"
+marks = 5
+prompt = "Describe the process by which Italy was unified."
+answer = """
+- In the mid-19th century Italy was divided into seven states. Only Sardinia-Piedmont was ruled by an Italian princely house. The north was under the Austrian Habsburgs, the centre under the Pope, and the south under the Bourbon kings of Spain.
+- Mazzini tried in the 1830s to build a unitary Italian republic through Young Italy, but the uprisings of 1831 and 1848 failed.
+- The task then fell to Sardinia-Piedmont under King Victor Emmanuel II, to unify Italy through war. Chief Minister Cavour's alliance with France helped defeat Austria in 1859.
+- In 1860 Giuseppe Garibaldi's armed volunteers (the Red Shirts) marched into South Italy and the Kingdom of the Two Sicilies, winning peasant support to drive out the Spanish rulers.
+- In 1861 Victor Emmanuel II was proclaimed king of united Italy. Rome (the Papal States) joined only in 1870, when France withdrew its troops during the war with Prussia.
+"""
+points = [
+  "Seven states; only Sardinia-Piedmont Italian-ruled",
+  "Mazzini's failed uprisings of 1831 and 1848",
+  "Victor Emmanuel II and Cavour; alliance with France; Austria defeated 1859",
+  "Garibaldi's Red Shirts took the south, 1860",
+  "Victor Emmanuel II king of Italy 1861; Rome joined 1870",
+]
+
+[[card]]
+id = "hist-01-061"
+kind = "mcq"
+topic = "Unification of Italy"
+origin = "novel"
+ref = "NCERT p.22 (Box 2)"
+prompt = "Garibaldi's volunteers in the 1860 Expedition of the Thousand were popularly known as:"
+options = ["Black Shirts", "Red Shirts", "Carbonari", "Jacobins"]
+correct = "b"
+
+[[card]]
+id = "hist-01-062"
+kind = "flash"
+topic = "Unification of Italy"
+origin = "novel"
+ref = "NCERT p.21"
+prompt = "What does the anecdote about ‘La Talia’ tell us about Italian unification?"
+answer = "The peasants of southern Italy who supported Garibaldi had never heard of ‘Italia’ and thought ‘La Talia’ was Victor Emmanuel's wife. The mass of the population, among whom illiteracy was very high, remained unaware of liberal-nationalist ideology. Unification was driven by elites."
+
+[[card]]
+id = "hist-01-063"
+kind = "match"
+topic = "Makers of nations"
+origin = "novel"
+ref = "NCERT p.12–22"
+prompt = "Match each figure with their role."
+pairs = [
+  ["Otto von Bismarck", "Chief minister of Prussia; architect of German unification"],
+  ["Count Cavour", "Chief minister of Sardinia-Piedmont"],
+  ["Giuseppe Garibaldi", "Led the Red Shirts into South Italy"],
+  ["Victor Emmanuel II", "Proclaimed king of united Italy, 1861"],
+  ["Duke Metternich", "Austrian Chancellor; hosted the Vienna Congress"],
+]
+
+# ── Britain ──────────────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-01-064"
+kind = "long"
+topic = "Britain"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q7A · NCERT p.28 Discuss Q4 · p.21–22"
+marks = 5
+prompt = "‘In Britain the formation of the nation-state was not the result of a sudden upheaval or revolution but of a long-drawn-out process.’ Analyse this statement."
+answer = """
+- There was no British nation before the 18th century. The primary identities of people in the British Isles were ethnic: English, Welsh, Scot or Irish.
+- As England grew in wealth and power, it extended its influence. The English parliament, which seized power from the monarchy in 1688, was the instrument that forged a nation-state with England at its centre.
+- The Act of Union (1707) formed the United Kingdom of Great Britain, letting England impose its influence on Scotland. Scotland's culture and institutions were suppressed, and Highlanders were forbidden to speak Gaelic or wear their national dress.
+- In Ireland the English helped Protestants dominate a largely Catholic country. After Wolfe Tone's failed revolt (1798), Ireland was forcibly incorporated into the UK in 1801.
+- A new ‘British nation’ was forged by spreading a dominant English culture: the Union Jack, the national anthem and the English language. The older nations survived only as subordinate partners.
+"""
+points = [
+  "Ethnic identities: English, Welsh, Scot, Irish",
+  "English parliament (1688) the instrument of nation-building",
+  "Act of Union 1707; Scottish culture suppressed",
+  "Ireland forcibly incorporated in 1801",
+  "English symbols promoted: Union Jack, anthem, language",
+]
+
+[[card]]
+id = "hist-01-065"
+kind = "mcq"
+topic = "Britain"
+origin = "novel"
+ref = "NCERT p.22"
+prompt = "Ireland was forcibly incorporated into the United Kingdom in 1801 after:"
+options = [
+  "The Act of Union with Scotland",
+  "A failed revolt led by Wolfe Tone and his United Irishmen",
+  "The Glorious Revolution of 1688",
+  "The Treaty of Vienna",
+]
+correct = "b"
+
+[[card]]
+id = "hist-01-066"
+kind = "chrono"
+topic = "Britain"
+origin = "novel"
+ref = "NCERT p.22"
+prompt = "Order these steps in the making of the British nation-state."
+items = [
+  "English parliament seizes power from the monarchy",
+  "Act of Union between England and Scotland",
+  "Failed revolt of the United Irishmen under Wolfe Tone",
+  "Ireland forcibly incorporated into the United Kingdom",
+]
+explain = "1688 → 1707 → 1798 → 1801."
+
+# ── Visualising the nation ───────────────────────────────────────────────────
+
+[[card]]
+id = "hist-01-067"
+kind = "short"
+topic = "Marianne and Germania"
+origin = "ncert-exercise"
+ref = "NCERT p.28 Q3 · p.23"
+marks = 3
+prompt = "Who were Marianne and Germania? What was the importance of the way they were portrayed?"
+answer = """
+- They were female allegories of the nation: Marianne for France, Germania for Germany. They did not represent any real woman but gave the abstract idea of the nation a concrete form.
+- Marianne, a popular Christian name, underlined the idea of a people's nation. Her characteristics came from Liberty and the Republic: the red cap, the tricolour, the cockade. Her statues stood in public squares and her image was marked on coins and stamps, to make people identify with the national symbol of unity.
+- Germania wears a crown of oak leaves, since the German oak stands for heroism.
+"""
+points = [
+  "Female allegories of the nation",
+  "Gave the abstract nation a concrete form",
+  "Marianne: people's nation; red cap, tricolour, cockade",
+  "Marianne on statues, coins and stamps",
+  "Germania: crown of oak leaves (heroism)",
+]
+
+[[card]]
+id = "hist-01-068"
+kind = "match"
+topic = "Symbols"
+origin = "novel"
+ref = "NCERT p.24 (Box 3)"
+prompt = "Match each attribute (Box 3) with its significance."
+pairs = [
+  ["Broken chains", "Being freed"],
+  ["Breastplate with eagle", "Symbol of the German empire: strength"],
+  ["Crown of oak leaves", "Heroism"],
+  ["Sword", "Readiness to fight"],
+  ["Olive branch around the sword", "Willingness to make peace"],
+  ["Rays of the rising sun", "Beginning of a new era"],
+]
+
+[[card]]
+id = "hist-01-069"
+kind = "mcq"
+topic = "Symbols"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q10 (VI) · NCERT p.24"
+prompt = "Which of the following does the symbol ‘crown of oak leaves’ stand for?"
+options = ["Freedom", "Readiness to fight", "Willingness to make peace", "Heroism"]
+correct = "d"
+
+[[card]]
+id = "hist-01-070"
+kind = "mcq"
+topic = "Symbols"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q10 (VI) · NCERT p.24"
+prompt = "Which of the following does the symbol ‘broken chains’ stand for?"
+options = ["Freedom", "Strength", "Willingness to make peace", "Heroism"]
+correct = "a"
+
+[[card]]
+id = "hist-01-071"
+kind = "flash"
+topic = "Symbols"
+origin = "novel"
+ref = "NCERT p.24 (Box 3)"
+prompt = "What did the black, red and gold tricolour signify in 1848?"
+answer = "It was the flag of the liberal-nationalists in 1848, banned by the Dukes of the German states."
+
+[[card]]
+id = "hist-01-072"
+kind = "flash"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.23 (New words)"
+prompt = "Define allegory."
+answer = "When an abstract idea (for instance greed, envy, freedom, liberty) is expressed through a person or a thing. An allegorical story has two meanings, one literal and one symbolic."
+
+# ── Nationalism and imperialism ──────────────────────────────────────────────
+
+[[card]]
+id = "hist-01-073"
+kind = "long"
+topic = "Balkans"
+origin = "ncert-exercise"
+ref = "NCERT p.28 Discuss Q5 · p.26"
+marks = 5
+prompt = "Why did nationalist tensions emerge in the Balkans?"
+answer = """
+- The Balkans had great geographical and ethnic variety: modern Romania, Bulgaria, Albania, Greece, Macedonia, Croatia, Bosnia-Herzegovina, Slovenia, Serbia and Montenegro. Its people were broadly known as Slavs.
+- Much of it was under the Ottoman Empire. The spread of romantic nationalism, together with the Ottoman Empire's disintegration, made the region explosive. Ottoman attempts at modernisation largely failed.
+- Subject nationalities broke away one by one. They used history to claim they had once been independent, so they saw their struggles as winning back long-lost independence.
+- The Balkan states were fiercely jealous of each other, each hoping to gain territory at the others' expense.
+- It also became the scene of big-power rivalry. Russia, Germany, England and Austro-Hungary each tried to counter the others' hold and extend their own control. This led to a series of wars and finally the First World War.
+"""
+points = [
+  "Geographical and ethnic variation; Slav peoples",
+  "Romantic nationalism plus Ottoman disintegration",
+  "Nationalities broke away, claiming lost independence",
+  "Balkan states jealous of each other over territory",
+  "Big-power rivalry (Russia, Germany, England, Austro-Hungary)",
+  "Series of wars leading to the First World War",
+]
+
+[[card]]
+id = "hist-01-074"
+kind = "ar"
+topic = "Nationalism and imperialism"
+origin = "novel"
+ref = "NCERT p.26"
+assertion = "By the last quarter of the 19th century, nationalism had become a narrow creed with limited ends."
+reason = "Major European powers manipulated the nationalist aspirations of subject peoples to further their own imperialist aims."
+correct = "a"
+explain = "Nationalism lost its idealistic liberal-democratic sentiment. Groups grew intolerant and ready for war, and imperial powers exploited this."
+
+[[card]]
+id = "hist-01-075"
+kind = "flash"
+topic = "Nationalism and imperialism"
+origin = "novel"
+ref = "NCERT p.27"
+prompt = "How did European nationalism influence anti-imperial movements in the colonies?"
+answer = "Colonised peoples opposed imperial domination with movements that were nationalist: they struggled to form independent nation-states, inspired by a collective national unity forged in confrontation with imperialism. European ideas were not replicated; each developed its own variety of nationalism. But the idea that societies should be organised into nation-states came to be accepted as natural and universal."
+
+[[card]]
+id = "hist-01-076"
+kind = "long"
+topic = "Culture and nationalism"
+origin = "ncert-exercise"
+ref = "NCERT p.28 Discuss Q2 · p.13–15, 23"
+marks = 5
+prompt = "Choose three examples to show the contribution of culture to the growth of nationalism in Europe."
+answer = """
+- Romanticism: artists and poets stressed emotion and a shared cultural past. Delacroix's ‘Massacre at Chios’ roused sympathy for the Greeks.
+- Folk culture: Herder located the national spirit (volksgeist) in folk songs, poetry and dances. The Grimm brothers' folktales and German dictionary were meant to oppose French domination.
+- Music and language in Poland: Karol Kurpinski's operas turned the polonaise and mazurka into nationalist symbols, and the clergy used Polish as a weapon against Russian rule.
+- Visual allegory: Marianne and Germania gave the nation a concrete form on stamps, coins and banners.
+"""
+points = [
+  "Romanticism and emotional art (Delacroix)",
+  "Folk culture: Herder and the Grimm brothers",
+  "Music and language in Poland",
+  "Allegories: Marianne and Germania",
+]
+
+[[card]]
+id = "hist-01-077"
+kind = "ar"
+topic = "Culture and nationalism"
+origin = "novel"
+ref = "NCERT p.15"
+assertion = "Collecting local folklore was important to nationalists in the 19th century."
+reason = "Folklore in the vernacular could carry the modern nationalist message to large audiences who were mostly illiterate."
+correct = "a"
+
+[[card]]
+id = "hist-01-078"
+kind = "mcq"
+topic = "Visualising the nation"
+origin = "novel"
+ref = "NCERT p.25 Fig. 19"
+prompt = "The inscription on the sword in Lorenz Clasen's ‘Germania guarding the Rhine’ (1860) reads:"
+options = [
+  "‘The people must seize their own freedom!’",
+  "‘The German sword protects the German Rhine.’",
+  "‘Liberty is indivisible!’",
+  "‘Take freedom and equality from us, the model of humanity.’",
+]
+correct = "b"
+explain = "Option (a) is the slogan on Rebmann's 1798 almanac. (c) is Louise Otto-Peters. (d) is the sarcastic plaque in the Zweibrücken print."

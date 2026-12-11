@@ -1,0 +1,850 @@
+[chapter]
+subject = "history"
+number = 5
+title = "Print Culture and the Modern World"
+source = "NCERT India and the Contemporary World II, ch. 5 (jess305.pdf)"
+
+# ── East Asia ───────────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-05-001"
+kind = "short"
+topic = "Print in China"
+origin = "novel"
+ref = "NCERT p.106"
+marks = 3
+prompt = "Describe the earliest print technology in China and who used it."
+answer = """
+- From AD 594, books in China were printed by rubbing paper (also invented there) against the inked surface of woodblocks. Since both sides of the thin sheet could not be printed, the ‘accordion book’ was folded and stitched at the side.
+- Skilled craftsmen could duplicate the beauty of calligraphy with remarkable accuracy.
+- For a long time the imperial state was the major producer of printed material. It printed textbooks in vast numbers for the civil service examinations that recruited its huge bureaucracy.
+"""
+points = [
+  "Hand printing with woodblocks from AD 594",
+  "Accordion book folded and stitched",
+  "Reproduced calligraphy accurately",
+  "Imperial state printed civil service exam textbooks",
+]
+
+[[card]]
+id = "hist-05-002"
+kind = "short"
+topic = "Print in China"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q25 · NCERT p.106"
+marks = 3
+prompt = "‘By the seventeenth century, as urban culture bloomed in China, the uses of print diversified.’ Explain with examples."
+answer = """
+- Print was no longer used only by scholar-officials. Merchants used it in everyday life to collect trade information.
+- Reading became a leisure activity. The new readership preferred fiction, poetry, autobiographies, anthologies of literary masterpieces and romantic plays.
+- Rich women began to read, and many published their poetry and plays. Wives of scholar-officials published their works and courtesans wrote about their lives.
+- Western printing techniques and mechanical presses were imported in the late 19th century, and Shanghai became the hub of the new print culture.
+"""
+points = [
+  "Merchants used print for trade information",
+  "Reading became leisure: fiction, poetry, plays",
+  "Women read and published; courtesans wrote",
+  "Shanghai became the hub of mechanical printing",
+]
+
+[[card]]
+id = "hist-05-003"
+kind = "mcq"
+topic = "Print in China"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q15 · NCERT p.106"
+prompt = "Statement I: Western printing techniques and mechanical presses were imported into China in the late 19th century as Western powers set up outposts there. Statement II: Beijing became the hub of the new print culture, catering to Western-style schools."
+options = [
+  "Statement I is correct and II is incorrect",
+  "Statement I is incorrect and II is correct",
+  "Both I and II are incorrect",
+  "Both I and II are correct",
+]
+correct = "a"
+explain = "The hub was Shanghai, not Beijing."
+
+[[card]]
+id = "hist-05-004"
+kind = "match"
+topic = "Print in East Asia"
+origin = "novel"
+ref = "NCERT p.106–108"
+prompt = "Match the East Asian print landmark with its description."
+pairs = [
+  ["Diamond Sutra (AD 868)", "Oldest Japanese book: six sheets of text with woodcuts"],
+  ["Tripitaka Koreana", "Buddhist scriptures on about 80,000 woodblocks"],
+  ["Jikji", "Among the oldest books printed with movable metal type"],
+  ["Ukiyo", "‘Pictures of the floating world’: ordinary urban life"],
+]
+
+[[card]]
+id = "hist-05-005"
+kind = "mcq"
+topic = "Print in Japan"
+origin = "novel"
+ref = "NCERT p.106"
+prompt = "Who introduced hand-printing technology into Japan around AD 768–770?"
+options = [
+  "Portuguese missionaries",
+  "Buddhist missionaries from China",
+  "Korean merchants",
+  "Dutch traders",
+]
+correct = "b"
+
+[[card]]
+id = "hist-05-006"
+kind = "flash"
+topic = "Print in Japan"
+origin = "novel"
+ref = "NCERT p.107 (Box 1)"
+prompt = "Who was Kitagawa Utamaro?"
+answer = "An artist born in Edo in 1753, known for ukiyo prints depicting ordinary urban experiences. These prints travelled to the US and Europe and influenced Manet, Monet and Van Gogh."
+
+[[card]]
+id = "hist-05-007"
+kind = "flash"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.106 (New words)"
+prompt = "What is calligraphy?"
+answer = "The art of beautiful and stylised writing."
+
+# ── Europe ──────────────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-05-008"
+kind = "short"
+topic = "Print comes to Europe"
+origin = "ncert-exercise"
+ref = "NCERT p.128 Q1(a) · p.108"
+marks = 3
+prompt = "Give reasons: woodblock print only came to Europe after 1295."
+answer = """
+- China had woodblock printing technology for centuries, but Europe had no access to it. Chinese paper reached Europe via the silk route only in the 11th century.
+- In 1295 Marco Polo returned to Italy after many years of exploring China and brought the knowledge of woodblock printing back with him.
+- Italians then began producing books with woodblocks, and the technology spread to other parts of Europe.
+"""
+points = [
+  "Woodblock print already existed in China",
+  "Marco Polo returned to Italy in 1295 with the knowledge",
+  "Italians began printing; spread across Europe",
+]
+
+[[card]]
+id = "hist-05-009"
+kind = "short"
+topic = "Print comes to Europe"
+origin = "novel"
+ref = "NCERT p.108"
+marks = 3
+prompt = "Why could handwritten manuscripts not meet Europe's growing demand for books?"
+answer = """
+- Copying was expensive, laborious and time-consuming, even though booksellers employed many scribes (often more than 50 per bookseller).
+- Manuscripts were fragile and awkward to handle.
+- They could not be carried around or read easily, so their circulation remained limited.
+"""
+points = [
+  "Copying expensive, laborious, slow",
+  "Fragile and awkward to handle",
+  "Not portable; limited circulation",
+]
+
+[[card]]
+id = "hist-05-010"
+kind = "long"
+topic = "Gutenberg"
+origin = "ncert-exercise"
+ref = "NCERT p.128 Q2(a) · p.109–110"
+marks = 5
+prompt = "Write a short note on the Gutenberg Press."
+answer = """
+- Johann Gutenberg, son of a merchant, grew up on a large agricultural estate and had seen wine and olive presses. He became a master goldsmith and learnt to make lead moulds for trinkets.
+- He adapted existing technology. The olive press was the model for the printing press, and moulds were used to cast metal types for the letters of the alphabet. He developed the first known press at Strasbourg in the 1430s and perfected it by 1448.
+- He made metal types for each of the 26 Roman letters that could be moved around to compose words. This movable type press remained the basic print technology for 300 years and could print 250 sheets on one side per hour.
+- The first book he printed was the Bible: about 180 copies in three years.
+- Printing presses spread across Europe between 1450 and 1550. About 20 million copies were printed in the late 15th century and 200 million in the 16th: the print revolution.
+"""
+points = [
+  "Background: olive presses, goldsmith, lead moulds",
+  "Olive press as model; moulds for metal type",
+  "Movable metal type for 26 letters; 250 sheets/hour",
+  "First book: Bible, about 180 copies in 3 years",
+  "Spread across Europe: the print revolution",
+]
+
+[[card]]
+id = "hist-05-011"
+kind = "mcq"
+topic = "Gutenberg"
+origin = "novel"
+ref = "NCERT p.110"
+prompt = "What provided the model for Gutenberg's printing press?"
+options = ["The wine barrel", "The olive press", "The spinning wheel", "The woodblock carver's bench"]
+correct = "b"
+
+[[card]]
+id = "hist-05-012"
+kind = "ar"
+topic = "Gutenberg"
+origin = "novel"
+ref = "NCERT p.109–110"
+assertion = "No two copies of Gutenberg's Bible were exactly the same."
+reason = "Borders were illuminated and colours filled in by hand on each copy after the text was printed in black."
+correct = "a"
+explain = "Elites valued this lack of uniformity, since each copy could be claimed as unique."
+
+[[card]]
+id = "hist-05-013"
+kind = "flash"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.109–110 (New words)"
+prompt = "Define platen, compositor and galley."
+answer = "Platen: in letterpress printing, the board pressed onto the back of the paper to get the impression from the type. Compositor: the person who composes the text for printing. Galley: the metal frame in which types are laid and the text composed."
+
+# ── Print revolution ────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-05-014"
+kind = "short"
+topic = "New reading public"
+origin = "novel"
+ref = "NCERT p.111–112"
+marks = 3
+prompt = "How did the print revolution create a new reading public, and how were the non-literate brought in?"
+answer = """
+- Printing reduced the cost of books and the time and labour per book. Multiple copies could be produced easily, so books reached an ever-growing readership.
+- Since literacy was low, publishers printed popular ballads and folk tales with plenty of illustrations. These were sung and recited at village gatherings and in town taverns.
+- Oral culture entered print and printed material was transmitted orally, so the hearing public and the reading public intermingled. Where there was once a hearing public, a reading public came into being.
+"""
+points = [
+  "Cheaper books, more copies",
+  "Ballads and folk tales with pictures for the non-literate",
+  "Read aloud in villages and taverns",
+  "Oral and reading cultures blurred",
+]
+
+[[card]]
+id = "hist-05-015"
+kind = "short"
+topic = "Martin Luther"
+origin = "ncert-exercise"
+ref = "NCERT p.128 Q1(b) · p.112"
+marks = 3
+prompt = "Why was Martin Luther in favour of print, and why did he praise it?"
+answer = """
+- In 1517 Luther wrote the Ninety Five Theses criticising practices and rituals of the Roman Catholic Church. A printed copy was posted on a church door in Wittenberg.
+- His writings were immediately reproduced in vast numbers and read widely. His translation of the New Testament sold 5,000 copies within a few weeks, with a second edition within three months.
+- This divided the Church and began the Protestant Reformation. Grateful, he called printing ‘the ultimate gift of God and the greatest one’.
+"""
+points = [
+  "Ninety Five Theses (1517) criticised the Church",
+  "Print spread his ideas widely and quickly",
+  "New Testament translation: 5,000 copies in weeks",
+  "Led to the Protestant Reformation",
+]
+
+[[card]]
+id = "hist-05-016"
+kind = "short"
+topic = "Print and dissent"
+origin = "ncert-exercise"
+ref = "NCERT p.128 Q1(c) · p.113"
+marks = 3
+prompt = "Why did the Roman Catholic Church begin keeping an Index of Prohibited Books from the mid-16th century?"
+answer = """
+- Print and popular religious literature led even little-educated working people to form individual interpretations of faith.
+- Menocchio, an Italian miller, reinterpreted the Bible and formed a view of God and Creation that enraged the Church. He was hauled up twice by the Inquisition and executed.
+- Troubled by such popular readings and questioning of faith, the Church imposed severe controls on publishers and booksellers, and kept an Index of Prohibited Books from 1558.
+"""
+points = [
+  "Print encouraged individual interpretation of faith",
+  "Menocchio's heretical views; executed",
+  "Controls on publishers; Index from 1558",
+]
+
+[[card]]
+id = "hist-05-017"
+kind = "chrono"
+topic = "Print in Europe"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q4 · NCERT p.109–116"
+prompt = "Arrange in chronological order."
+items = [
+  "Johann Gutenberg invents the printing press",
+  "Martin Luther's writings begin the Protestant Reformation",
+  "Menocchio reinterprets the message of the Bible",
+  "Print culture creates conditions for the French Revolution",
+]
+explain = "1430s–1448 → 1517 → 16th century (Index from 1558) → 1780s."
+
+[[card]]
+id = "hist-05-018"
+kind = "short"
+topic = "Erasmus"
+origin = "ncert-exercise"
+ref = "NCERT p.128 Q2(b) · p.113"
+marks = 3
+prompt = "Write a short note on Erasmus's idea of the printed book."
+answer = """
+- Erasmus was a Latin scholar and Catholic reformer who criticised the excesses of Catholicism but kept his distance from Luther.
+- In Adages (1508) he expressed deep anxiety about printing. ‘Swarms of new books’ flew everywhere, and while some contributed something worth knowing, their multitude created a glut that harmed scholarship.
+- He felt printers filled the world with stupid, ignorant, slanderous, scandalous, raving, irreligious and seditious books, so that even valuable publications lost their value.
+"""
+points = [
+  "Catholic reformer, distant from Luther",
+  "Adages (1508): anxiety about printing",
+  "Glut of books harmed scholarship",
+  "Feared irreligious, seditious books devalued good ones",
+]
+
+[[card]]
+id = "hist-05-019"
+kind = "match"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.111–114 (New words)"
+prompt = "Match each term with its meaning."
+pairs = [
+  ["Inquisition", "Former Roman Catholic court for identifying and punishing heretics"],
+  ["Seditious", "Action, speech or writing seen as opposing the government"],
+  ["Satiety", "Being fulfilled much beyond the point of satisfaction"],
+  ["Ballad", "A historical account or folk tale in verse, sung or recited"],
+  ["Denominations", "Sub-groups within a religion"],
+]
+
+# ── Reading mania ───────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-05-020"
+kind = "long"
+topic = "Reading mania"
+origin = "novel"
+ref = "NCERT p.114"
+marks = 5
+prompt = "Describe the ‘reading mania’ in 17th- and 18th-century Europe."
+answer = """
+- Literacy rose as churches of different denominations set up village schools for peasants and artisans. By the end of the 18th century, literacy in parts of Europe was 60–80%.
+- Booksellers employed pedlars to roam villages selling little books: almanacs, ritual calendars, ballads and folk tales.
+- Entertainment literature reached ordinary readers: penny chapbooks sold by chapmen in England, cheap ‘Bibliothèque Bleue’ books in France, romances and ‘histories’.
+- The periodical press developed from the early 18th century, combining current affairs with entertainment. Newspapers carried news of wars, trade and other places.
+- Ideas of scientists and philosophers like Newton, Paine, Voltaire and Rousseau became accessible to common people.
+"""
+points = [
+  "Church schools raised literacy to 60–80%",
+  "Pedlars sold almanacs, ballads, folk tales",
+  "Chapbooks (England), Bibliothèque Bleue (France)",
+  "Periodical press from early 18th century",
+  "Scientific and Enlightenment ideas popularised",
+]
+
+[[card]]
+id = "hist-05-021"
+kind = "mcq"
+topic = "Reading mania"
+origin = "novel"
+ref = "NCERT p.114"
+prompt = "In France, low-priced small books printed on poor-quality paper and bound in cheap blue covers were called:"
+options = ["Chapbooks", "Bibliothèque Bleue", "Almanacs", "Penny magazines"]
+correct = "b"
+
+[[card]]
+id = "hist-05-022"
+kind = "flash"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.114 (New words)"
+prompt = "What were chapbooks and almanacs?"
+answer = "Chapbooks: pocket-size books sold by travelling pedlars called chapmen, popular from the 16th-century print revolution. Almanacs: annual publications giving astronomical data, movements of the sun and moon, timings of tides and eclipses, and other information important in everyday life."
+
+[[card]]
+id = "hist-05-023"
+kind = "mcq"
+topic = "Enlightenment"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q4 · NCERT p.115"
+prompt = "Louis-Sébastien Mercier proclaimed, ‘Tremble, therefore, tyrants of the world! Tremble before the virtual writer!’ Who are the ‘tyrants’ here?"
+options = [
+  "Educated classes who wanted to change society",
+  "Absolutist institutions like monarchy and church",
+  "Authors of the new books",
+  "The printing press",
+]
+correct = "b"
+
+[[card]]
+id = "hist-05-024"
+kind = "short"
+topic = "Enlightenment"
+origin = "ncert-exercise"
+ref = "NCERT p.128 Discuss Q1 · p.115"
+marks = 3
+prompt = "Why did some people in 18th-century Europe think print culture would bring enlightenment and end despotism?"
+answer = """
+- By the mid-18th century there was a common conviction that books spread progress and enlightenment, and could liberate society from despotism and tyranny so that reason and intellect would rule.
+- Print made the writings of Enlightenment thinkers like Voltaire and Rousseau widely available, spreading ideas of reason and rationality.
+- Mercier declared ‘The printing press is the most powerful engine of progress and public opinion is the force that will sweep despotism away.’ His novels showed heroes transformed by reading.
+"""
+points = [
+  "Books seen as spreading progress and enlightenment",
+  "Could liberate society from despotism",
+  "Voltaire and Rousseau widely read",
+  "Mercier: press as engine of progress",
+]
+
+[[card]]
+id = "hist-05-025"
+kind = "long"
+topic = "French Revolution"
+origin = "novel"
+ref = "NCERT p.115–116"
+marks = 5
+prompt = "‘Print culture created the conditions within which the French Revolution occurred.’ Give arguments for and against."
+answer = """
+For:
+- Print popularised Enlightenment thinkers, whose writings critiqued tradition, superstition and despotism. They argued for the rule of reason, and attacked the sacred authority of the Church and the despotic power of the state.
+- Print created a new culture of dialogue and debate in which all values, norms and institutions were re-evaluated, and new ideas of social revolution emerged.
+- From the 1780s, literature, cartoons and caricatures mocked the royalty and their morality. Circulating underground, they spread hostility to the monarchy.
+
+Against:
+- People also read monarchical and Church propaganda. They were not directly influenced by everything they read; they accepted some ideas, rejected others and interpreted things their own way.
+- Print did not shape minds directly, but it opened up the possibility of thinking differently.
+"""
+points = [
+  "Popularised Enlightenment ideas of reason",
+  "Created a culture of dialogue and debate",
+  "Literature and cartoons mocked royalty",
+  "Readers also exposed to royal and Church propaganda",
+  "Print opened possibilities rather than directly shaping minds",
+]
+
+[[card]]
+id = "hist-05-026"
+kind = "flash"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.115 (New words)"
+prompt = "What is despotism?"
+answer = "A system of governance in which absolute power is exercised by an individual, unregulated by legal and constitutional checks."
+
+# ── 19th century Europe ─────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-05-027"
+kind = "short"
+topic = "Children, women, workers"
+origin = "novel"
+ref = "NCERT p.117–118"
+marks = 3
+prompt = "How did 19th-century print culture in Europe reach children, women and workers?"
+answer = """
+- Children: compulsory primary education made school textbooks critical. A children's press was set up in France in 1857, and the Grimm Brothers published edited peasant folk tales in 1812.
+- Women: penny magazines and manuals on behaviour and housekeeping targeted women. Novelists like Jane Austen, the Brontë sisters and George Eliot defined a new type of woman with will and the power to think.
+- Workers: lending libraries educated white-collar workers, artisans and the lower middle class. With shorter working days, workers wrote political tracts and autobiographies.
+"""
+points = [
+  "Children's press (France 1857); Grimm folk tales",
+  "Penny magazines; women novelists",
+  "Lending libraries for workers",
+  "Workers wrote tracts and autobiographies",
+]
+
+[[card]]
+id = "hist-05-028"
+kind = "ar"
+topic = "Children, women, workers"
+origin = "novel"
+ref = "NCERT p.118"
+assertion = "Print recorded old folk tales but also changed them."
+reason = "The Grimm Brothers left out anything considered unsuitable for children or vulgar to the elites from their published collection."
+correct = "a"
+
+[[card]]
+id = "hist-05-029"
+kind = "short"
+topic = "Further innovations"
+origin = "novel"
+ref = "NCERT p.118"
+marks = 3
+prompt = "What innovations in printing technology and marketing came in the 19th and early 20th centuries?"
+answer = """
+- Technology: by the mid-19th century Richard M. Hoe perfected the power-driven cylindrical press (8,000 sheets per hour), useful for newspapers. The offset press could print up to six colours at once, and electric presses came at the turn of the century.
+- Marketing: periodicals serialised novels; the Shilling Series sold cheap popular works in 1920s England; dust covers came in the 20th century.
+- During the Great Depression of the 1930s, publishers brought out cheap paperbacks to sustain sales.
+"""
+points = [
+  "Hoe's cylindrical press: 8,000 sheets/hour",
+  "Offset press: six colours",
+  "Serialised novels; Shilling Series",
+  "Dust covers; cheap paperbacks in the Depression",
+]
+
+[[card]]
+id = "hist-05-030"
+kind = "mcq"
+topic = "Further innovations"
+origin = "novel"
+ref = "NCERT p.118"
+prompt = "Richard M. Hoe's power-driven cylindrical press could print how many sheets per hour?"
+options = ["250", "1,000", "8,000", "20,000"]
+correct = "c"
+explain = "Gutenberg's press managed 250 sheets on one side per hour."
+
+# ── India ───────────────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-05-031"
+kind = "short"
+topic = "Manuscripts in India"
+origin = "novel"
+ref = "NCERT p.119–120"
+marks = 3
+prompt = "Describe India's manuscript tradition before print, and its limitations."
+answer = """
+- India had a rich tradition of handwritten manuscripts in Sanskrit, Arabic, Persian and vernacular languages, copied on palm leaves or handmade paper, sometimes beautifully illustrated, and pressed between wooden covers or sewn together.
+- Manuscripts were expensive and fragile, had to be handled carefully, and could not be read easily since scripts were written in different styles, so they were not widely used in everyday life.
+- In Bengal's village schools, students learnt to write from dictation, often becoming literate without reading any texts.
+"""
+points = [
+  "Many languages; palm leaf or handmade paper",
+  "Expensive and fragile",
+  "Different script styles; hard to read",
+  "Literate without reading texts (Bengal schools)",
+]
+
+[[card]]
+id = "hist-05-032"
+kind = "match"
+topic = "Print comes to India"
+origin = "novel"
+ref = "NCERT p.120"
+prompt = "Match the event with its date."
+pairs = [
+  ["Printing press reaches Goa with Portuguese missionaries", "Mid-16th century"],
+  ["First Tamil book printed at Cochin", "1579"],
+  ["About 50 books printed in Konkani and Kanara", "By 1674"],
+  ["First Malayalam book printed", "1713"],
+  ["Hickey's Bengal Gazette begins", "1780"],
+]
+
+[[card]]
+id = "hist-05-033"
+kind = "short"
+topic = "Print comes to India"
+origin = "novel"
+ref = "NCERT p.120"
+marks = 3
+prompt = "Who was James Augustus Hickey, and why did Warren Hastings persecute him?"
+answer = """
+- From 1780 Hickey edited the Bengal Gazette, a weekly calling itself ‘a commercial paper open to all, but influenced by none’. So private English enterprise, proud of its independence from colonial influence, began English printing in India.
+- He published many advertisements, including for the import and sale of slaves, and much gossip about the Company's senior officials.
+- Enraged, Governor-General Warren Hastings persecuted him and encouraged officially sanctioned newspapers to counter information that damaged the colonial government's image.
+"""
+points = [
+  "Bengal Gazette from 1780: independent English weekly",
+  "Published gossip about Company officials",
+  "Hastings persecuted him; promoted official papers",
+]
+
+[[card]]
+id = "hist-05-034"
+kind = "mcq"
+topic = "Print comes to India"
+origin = "novel"
+ref = "NCERT p.120"
+prompt = "The first Indian newspaper, the weekly Bengal Gazette, was brought out by:"
+options = [
+  "Rammohun Roy",
+  "Gangadhar Bhattacharya",
+  "James Augustus Hickey",
+  "Krishnaji Trimbuck Ranade",
+]
+correct = "b"
+explain = "Gangadhar Bhattacharya was close to Rammohun Roy. Hickey's paper of the same name was English-run."
+
+# ── Religious reform ────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-05-035"
+kind = "long"
+topic = "Religious reform and debate"
+origin = "ncert-exercise"
+ref = "NCERT p.128 Q3(c) · p.121–122"
+marks = 5
+prompt = "What did the spread of print culture in 19th-century India mean to reformers and religious groups?"
+answer = """
+- Debates on religious issues were carried out publicly in print. Tracts and newspapers spread new ideas, shaped the debate, and let a wider public take part.
+- In Bengal, reformers and the Hindu orthodoxy clashed over widow immolation, monotheism, Brahmanical priesthood and idolatry. Rammohun Roy published Sambad Kaumudi from 1821, and the orthodoxy countered with Samachar Chandrika, using everyday spoken language to reach more people.
+- The ulama, anxious about colonial rule, used cheap lithographic presses for Persian and Urdu translations of scripture and religious papers. The Deoband Seminary (1867) published thousands of fatwas.
+- Among Hindus, print encouraged reading religious texts in vernaculars: the first printed Ramcharitmanas (Calcutta, 1810), and later the Naval Kishore Press (Lucknow) and Shri Venkateshwar Press (Bombay). These were portable and could be read aloud to the non-literate.
+- Print also connected communities across India, creating pan-Indian identities.
+"""
+points = [
+  "Public debates carried out in print",
+  "Sambad Kaumudi vs Samachar Chandrika",
+  "Ulama and Deoband fatwas in Urdu print",
+  "Vernacular religious texts (Ramcharitmanas)",
+  "Created pan-Indian identities",
+]
+
+[[card]]
+id = "hist-05-036"
+kind = "match"
+topic = "Religious reform and debate"
+origin = "novel"
+ref = "NCERT p.121–122"
+prompt = "Match the publication with its detail."
+pairs = [
+  ["Sambad Kaumudi", "Published by Rammohun Roy from 1821"],
+  ["Samachar Chandrika", "Commissioned by the Hindu orthodoxy"],
+  ["Jam-i-Jahan Nama and Shamsul Akhbar", "Persian newspapers from 1822"],
+  ["Bombay Samachar", "Gujarati newspaper, 1822"],
+]
+
+[[card]]
+id = "hist-05-037"
+kind = "flash"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.121 (New words)"
+prompt = "Who are the ulama, and what is a fatwa?"
+answer = "Ulama: legal scholars of Islam and the sharia. Fatwa: a legal pronouncement on Islamic law, usually given by a mufti, to clarify issues on which the law is uncertain."
+
+# ── New forms; women; poor ──────────────────────────────────────────────────
+
+[[card]]
+id = "hist-05-038"
+kind = "short"
+topic = "New forms of publication"
+origin = "novel"
+ref = "NCERT p.123"
+marks = 3
+prompt = "How did a new visual culture take shape in late 19th-century India?"
+answer = """
+- More printing presses meant images could easily be reproduced in multiple copies. Painters like Raja Ravi Varma produced mythological images for mass circulation.
+- Poor wood engravers set up shop near letterpresses. Cheap prints and calendars could be bought even by the poor, and they shaped popular ideas of modernity, tradition, religion and politics.
+- From the 1870s, caricatures and cartoons in journals commented on social and political issues: some mocked Western tastes, some imperial cartoons lampooned nationalists, and nationalist cartoons criticised imperial rule.
+"""
+points = [
+  "Mass reproduction of images (Raja Ravi Varma)",
+  "Cheap prints and calendars for the poor",
+  "Caricatures and cartoons from the 1870s",
+]
+
+[[card]]
+id = "hist-05-039"
+kind = "long"
+topic = "Women and print"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q25 · NCERT p.128 Q3(a) · p.124–126"
+marks = 3
+prompt = "Provide evidence that print culture had a significant impact on the social lives of women in India."
+answer = """
+- Women's reading increased in middle-class homes. Liberal husbands and fathers educated women at home, and journals carried writings by women, argued for women's education, and gave syllabi for home schooling.
+- Rebel women defied prohibitions. Rashsundari Debi learnt to read secretly in her kitchen and wrote Amar Jiban (1876), the first full-length Bengali autobiography.
+- Women wrote about their own lives: Kailashbashini Debi (1860s) on women's confinement and injustice; Tarabai Shinde and Pandita Ramabai (1880s) on upper-caste women and widows.
+- Hindi journals for and by women discussed education, widowhood, widow remarriage and the national movement. Battala publications reached women at home through pedlars.
+"""
+points = [
+  "Home education and women's journals",
+  "Rashsundari Debi's Amar Jiban (1876)",
+  "Women writers: Kailashbashini Debi, Tarabai Shinde, Pandita Ramabai",
+  "Journals on widowhood, remarriage, national movement",
+]
+
+[[card]]
+id = "hist-05-040"
+kind = "ar"
+topic = "Women and print"
+origin = "novel"
+ref = "NCERT p.124–125"
+assertion = "Not all families welcomed women's reading in 19th-century India."
+reason = "Conservative Hindus believed a literate girl would be widowed, and Muslims feared educated women would be corrupted by reading Urdu romances."
+correct = "a"
+
+[[card]]
+id = "hist-05-041"
+kind = "flash"
+topic = "Women and print"
+origin = "novel"
+ref = "NCERT p.124 (Source E)"
+prompt = "What did Begum Rokeya Sakhawat Hossein argue in 1926?"
+answer = "Addressing the Bengal Women's Education Conference, she condemned men for withholding education from women in the name of religion. She said this went against the basic tenet of Islam, which gives women an equal right to education: ‘If men are not led astray once educated, why should women?’"
+
+[[card]]
+id = "hist-05-042"
+kind = "long"
+topic = "Print and the poor"
+origin = "ncert-exercise"
+ref = "NCERT p.128 Discuss Q3 · p.126"
+marks = 5
+prompt = "What were the effects of the spread of print culture for poor people in 19th-century India?"
+answer = """
+- Very cheap small books were sold at crossroads in Madras towns, so poor people going to market could buy them.
+- Public libraries from the early 20th century, mostly in cities, towns and prosperous villages, expanded access to books.
+- Caste discrimination was written about: Jyotiba Phule's Gulamgiri (1871), and later B. R. Ambedkar and E. V. Ramaswamy Naicker (Periyar), whose writings were read across India.
+- Workers wrote too. Kashibaba, a Kanpur millworker, published Chhote Aur Bade Ka Sawal (1938) linking caste and class exploitation, and Sudarshan Chakr's poems were collected as Sacchi Kavitayan.
+- By the 1930s Bangalore cotton millworkers set up libraries to educate themselves, following Bombay workers.
+"""
+points = [
+  "Cheap books sold at crossroads",
+  "Public libraries",
+  "Writings on caste: Phule, Ambedkar, Periyar",
+  "Millworkers' writings: Kashibaba, Sudarshan Chakr",
+  "Workers' libraries in Bangalore and Bombay",
+]
+
+[[card]]
+id = "hist-05-043"
+kind = "mcq"
+topic = "Print and the poor"
+origin = "novel"
+ref = "NCERT p.126"
+prompt = "Jyotiba Phule wrote about the injustices of the caste system in:"
+options = ["Amar Jiban", "Gulamgiri", "Chhote Aur Bade Ka Sawal", "Istri Dharm Vichar"]
+correct = "b"
+
+[[card]]
+id = "hist-05-044"
+kind = "flash"
+topic = "Women and print"
+origin = "novel"
+ref = "NCERT p.126"
+prompt = "What was Battala?"
+answer = "An area in central Calcutta devoted to printing popular books: cheap religious tracts and scriptures, and literature considered obscene and scandalous. Pedlars carried these to homes, so women could read them in their leisure time."
+
+# ── Censorship ──────────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-05-045"
+kind = "short"
+topic = "Vernacular Press Act"
+origin = "ncert-exercise"
+ref = "NCERT p.128 Q2(c) · p.127"
+marks = 3
+prompt = "Write a short note on the Vernacular Press Act."
+answer = """
+- After the revolt of 1857 the attitude to press freedom changed. As vernacular papers became assertively nationalist, the government debated stringent controls.
+- The Act was passed in 1878, modelled on the Irish Press Laws. It gave the government extensive rights to censor reports and editorials in the vernacular press.
+- The government tracked vernacular newspapers. If a report was judged seditious, the paper was warned; if the warning was ignored, the press could be seized and the printing machinery confiscated.
+"""
+points = [
+  "Passed 1878 after the revolt of 1857",
+  "Modelled on the Irish Press Laws",
+  "Extensive rights to censor",
+  "Warning, then seizure of press and machinery",
+]
+
+[[card]]
+id = "hist-05-046"
+kind = "short"
+topic = "Censorship"
+origin = "ncert-exercise"
+ref = "NCERT p.128 Q1(d) · p.127"
+marks = 3
+prompt = "Why did Gandhi say the fight for Swaraj is a fight for liberty of speech, liberty of the press and freedom of association?"
+answer = """
+- He saw these as the three powerful vehicles for expressing and cultivating public opinion.
+- In 1922 the colonial government was seeking to crush them through press laws, censorship and repression of nationalist papers. Under the Defence of India Rules, 18 of 22 newspapers shut down rather than furnish securities.
+- Without these freedoms people could not organise or voice demands, so the fight for Swaraj and Khilafat meant fighting for these threatened freedoms before all else.
+"""
+points = [
+  "Three vehicles of public opinion",
+  "Government trying to crush them",
+  "Without them no organised national struggle",
+]
+
+[[card]]
+id = "hist-05-047"
+kind = "long"
+topic = "Print and nationalism"
+origin = "ncert-exercise"
+ref = "NCERT p.128 Discuss Q4 · p.122–127"
+marks = 5
+prompt = "Explain how print culture assisted the growth of nationalism in India."
+answer = """
+- Newspapers conveyed news from one place to another and connected communities across India, creating pan-Indian identities.
+- Despite repression, nationalist newspapers grew in all parts of India, reporting colonial misrule and encouraging nationalist activities.
+- Repression provoked protest. When Tilak wrote sympathetically in Kesari about deported Punjab revolutionaries (1907), he was jailed in 1908, sparking protests across India.
+- Cartoons, caricatures and cheap prints criticised imperial rule. Indian manufacturers' adverts and calendars carried the swadeshi message.
+- Print in vernaculars, and debates over reform, caste and women, created an informed public able to question authority and discuss the nation's future.
+"""
+points = [
+  "Newspapers created pan-Indian identities",
+  "Nationalist papers exposed colonial misrule",
+  "Tilak's Kesari and his imprisonment sparked protests",
+  "Nationalist cartoons and prints",
+  "Vernacular print built an informed public",
+]
+
+[[card]]
+id = "hist-05-048"
+kind = "chrono"
+topic = "Censorship"
+origin = "novel"
+ref = "NCERT p.127"
+prompt = "Arrange these press-control events in chronological order."
+items = [
+  "Calcutta Supreme Court regulations to control press freedom",
+  "Bentinck agrees to revise press laws; Macaulay restores freedoms",
+  "Vernacular Press Act passed",
+  "Tilak imprisoned for writing in Kesari",
+  "About 90 newspapers suppressed during Quit India",
+]
+explain = "1820s → 1835 → 1878 → 1908 → August 1942."
+
+[[card]]
+id = "hist-05-049"
+kind = "ar"
+topic = "Censorship"
+origin = "novel"
+ref = "NCERT p.127"
+assertion = "Before 1798, the East India Company's early press controls were directed against Englishmen in India."
+reason = "The Company feared that Englishmen's criticism of Company misrule might be used by critics in England to attack its trade monopoly."
+correct = "a"
+
+[[card]]
+id = "hist-05-050"
+kind = "short"
+topic = "Fear of print"
+origin = "ncert-exercise"
+ref = "NCERT p.128 Discuss Q2 · p.112–113, 127"
+marks = 3
+prompt = "Why did some people fear the effect of easily available printed books? Give one example from Europe and one from India."
+answer = """
+- Religious authorities, monarchs, writers and artists feared that without control over what was printed and read, rebellious and irreligious thoughts would spread and the authority of ‘valuable’ literature would be destroyed.
+- Europe: the Roman Catholic Church, troubled by readings like Menocchio's, imposed controls on publishers and kept an Index of Prohibited Books from 1558. Erasmus feared a glut of seditious books.
+- India: the colonial government feared nationalist criticism in vernacular papers and passed the Vernacular Press Act (1878). Conservative families feared women reading.
+"""
+points = [
+  "Fear of rebellious and irreligious ideas",
+  "Europe: Church's Index of Prohibited Books",
+  "India: Vernacular Press Act / conservative fears",
+]
+
+[[card]]
+id = "hist-05-051"
+kind = "case"
+topic = "Newspapers"
+origin = "novel"
+ref = "NCERT p.122 (Why Newspapers?)"
+title = "Why Newspapers?"
+passage = """
+‘Krishnaji Trimbuck Ranade inhabitant of Poona intends to publish a Newspaper in the Marathi Language with a view of affording useful information on every topic of local interest. It will be open for free discussion on subjects of general utility, scientific investigation and the speculations connected with the antiquities, statistics, curiosities, history and geography of the country and of the Deccan especially…’ (Bombay Telegraph and Courier, 1849)
+
+‘The task of the native newspapers and political associations is identical to the role of the Opposition in the House of Commons in Parliament in England. That is of critically examining government policy to suggest improvements, by removing those parts that will not be to the benefit of the people, and also by ensuring speedy implementation.’ (Native Opinion, 1870)
+"""
+[[card.sub]]
+prompt = "What purpose did Ranade give for his Marathi newspaper?"
+answer = "To provide useful information on local interest and to be open for free discussion on general utility, science, history and geography, especially of the Deccan."
+marks = 1
+[[card.sub]]
+prompt = "To what does Native Opinion compare the role of native newspapers?"
+answer = "To the Opposition in the British House of Commons: critically examining government policy."
+marks = 1
+[[card.sub]]
+prompt = "How do these extracts show print helping the growth of public opinion and nationalism?"
+answer = "Vernacular newspapers created spaces for free public discussion and held the colonial government to account, building an informed public that questioned colonial policy, a basis for nationalism."
+points = ["Free public discussion", "Critical scrutiny of colonial government"]
+marks = 2

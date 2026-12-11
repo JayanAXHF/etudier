@@ -1,0 +1,488 @@
+[chapter]
+subject = "geography"
+number = 3
+title = "Water Resources"
+source = "NCERT Contemporary India II, ch. 3 (jess103.pdf)"
+syllabus = "Fully in the board exam. Map: dams (Salal, Bhakra Nangal, Tehri, Rana Pratap Sagar, Sardar Sarovar, Hirakud, Nagarjuna Sagar, Tungabhadra)."
+
+[[card]]
+id = "geo-03-001"
+kind = "flash"
+topic = "Water as a resource"
+origin = "ncert-exercise"
+ref = "NCERT p.29 Q2(i) · p.19"
+prompt = "Explain how water is a renewable resource."
+answer = "Freshwater comes mainly from surface run-off and groundwater, which are continually renewed and recharged through the hydrological cycle. All water moves within this cycle, so water is renewable."
+
+[[card]]
+id = "geo-03-002"
+kind = "long"
+topic = "Water scarcity"
+origin = "ncert-exercise"
+ref = "NCERT p.29 Q2(ii) · p.19–21"
+marks = 5
+prompt = "What is water scarcity, and what are its main causes?"
+answer = """
+Water scarcity is the shortage of water relative to demand. It is caused mostly by over-exploitation, excessive use and unequal access among social groups, not just low rainfall.
+- A large and growing population needs more water for domestic use and to grow more food. Irrigated agriculture is the largest consumer, and private wells and tube-wells lower groundwater levels.
+- Intensive industrialisation: industries are heavy water users and also need hydroelectric power.
+- Urbanisation: dense cities and urban lifestyles add to water and energy needs, and housing societies pump their own groundwater.
+- Poor quality: even where water is ample, pollution by domestic and industrial waste, chemicals, pesticides and fertilisers makes it unsafe.
+- Unequal access: some groups get far less than others.
+"""
+points = [
+  "Over-exploitation and unequal access, not just low rainfall",
+  "Population growth; irrigation biggest consumer",
+  "Industrialisation",
+  "Urbanisation and groundwater pumping",
+  "Pollution makes water unusable",
+]
+
+[[card]]
+id = "geo-03-003"
+kind = "mcq"
+topic = "Water scarcity"
+origin = "ncert-exercise"
+ref = "NCERT p.29 Q1(i)"
+prompt = "Which region is NOT suffering from water scarcity?"
+options = [
+  "High annual rainfall only",
+  "High annual rainfall and a large population",
+  "High annual rainfall but highly polluted water",
+  "Low rainfall and low population",
+]
+correct = "a"
+explain = "A large population, polluted water, or low rainfall can each cause scarcity. Heavy rainfall alone does not."
+
+[[card]]
+id = "geo-03-004"
+kind = "ar"
+topic = "Water scarcity"
+origin = "novel"
+ref = "NCERT p.19–20"
+assertion = "A region with ample water resources can still face water scarcity."
+reason = "Water scarcity may result from large and growing populations, unequal access, or water polluted to the point of being unsafe."
+correct = "a"
+
+[[card]]
+id = "geo-03-005"
+kind = "case"
+topic = "Water scarcity"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q35 · NCERT p.19–21"
+title = "Water scarcity"
+passage = """
+Given the abundance and renewability of water, it is difficult to imagine that we may suffer from water scarcity. The moment we speak of water shortages, we immediately associate it with regions having low rainfall or those that are drought prone. We instantaneously visualise the deserts of Rajasthan and women balancing many ‘matkas’ used for collecting and storing water and travelling long distances to get water. True, the availability of water resources varies over space and time, mainly due to the variations in seasonal and annual precipitation, but water scarcity in most cases is caused by over-exploitation, excessive use and unequal access to water among different social groups.
+"""
+[[card.sub]]
+prompt = "Give one reason that could contribute to water scarcity in the future."
+answer = "A large and growing population, needing more water for domestic use and food production. Over-exploitation of groundwater for irrigation is another reason."
+marks = 1
+[[card.sub]]
+prompt = "Why would a resident of Rajasthan choose to install a submersible water pump?"
+answer = "People in Rajasthan travel long distances to collect water. A submersible pump draws groundwater at home, saving that effort."
+marks = 1
+[[card.sub]]
+prompt = "Why is water conservation crucial? Discuss one key to effective water conservation."
+answer = "It safeguards against health hazards, ensures food security and livelihoods, and prevents degradation of ecosystems. Rainwater harvesting (rooftop systems, tankas) is one key method; multi-purpose projects and efficient irrigation are others."
+points = ["Health, food security, livelihoods, ecosystems", "e.g. rainwater harvesting"]
+marks = 2
+
+[[card]]
+id = "geo-03-006"
+kind = "match"
+topic = "Government schemes"
+origin = "novel"
+ref = "NCERT p.21, 23"
+prompt = "Match the scheme with its aim."
+pairs = [
+  ["Jal Jeevan Mission", "Potable piped water for every rural household at 55 litres per capita per day"],
+  ["Atal Bhujal Yojana (Atal Jal)", "Shift from consumption to conservation in water-stressed panchayats"],
+  ["PM Krishi Sinchayee Yojana", "‘Har khet ko pani’ and ‘per drop more crop’"],
+]
+
+[[card]]
+id = "geo-03-007"
+kind = "mcq"
+topic = "Government schemes"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q15 · NCERT p.23"
+prompt = "Which statement best evaluates the overall goal of the Pradhan Mantri Krishi Sinchayee Yojana?"
+options = [
+  "Addressing the negative ecological effects of large dams by reducing water use",
+  "Providing better irrigation and sustainable water conservation practices for farmers",
+  "Shifting farmers to commercial, water-intensive crops",
+  "Preserving natural river flow and preventing fragmentation of aquatic ecosystems",
+]
+correct = "b"
+
+# ── Ancient hydraulics ──────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-03-008"
+kind = "match"
+topic = "Ancient hydraulic structures"
+origin = "novel"
+ref = "NCERT p.21–22 (box)"
+prompt = "Match the ancient hydraulic structure with its detail."
+pairs = [
+  ["Sringaverapura (1st century BC)", "Channelled Ganga floodwater near Allahabad"],
+  ["Chandragupta Maurya's time", "Dams, lakes and irrigation systems built extensively"],
+  ["Bhopal Lake (11th century)", "One of the largest artificial lakes of its time"],
+  ["Hauz Khas tank (13th–14th century)", "Built by Allauddin Khalji to supply the Siri Fort area"],
+]
+
+[[card]]
+id = "geo-03-009"
+kind = "mcq"
+topic = "Ancient hydraulic structures"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q2 · NCERT p.22"
+prompt = "Which place in India has an artificial lake built to conserve water that dates to the 11th century?"
+options = ["Delhi", "Bhopal", "Mumbai", "Kolhapur"]
+correct = "b"
+
+# ── Dams & multipurpose projects ────────────────────────────────────────────
+
+[[card]]
+id = "geo-03-010"
+kind = "flash"
+topic = "Dams"
+origin = "novel"
+ref = "NCERT p.22 (box)"
+prompt = "What is a dam?"
+answer = "A barrier across flowing water that obstructs, directs or retards the flow, often creating a reservoir, lake or impoundment. Most have a spillway or weir. Dams are classified by structure and material (timber, embankment, masonry), purpose, or height."
+
+[[card]]
+id = "geo-03-011"
+kind = "short"
+topic = "Multipurpose projects"
+origin = "novel"
+ref = "NCERT p.22"
+marks = 3
+prompt = "Why are dams now called multi-purpose projects? Why did Nehru call them ‘temples of modern India’?"
+answer = """
+- Dams were traditionally built to store water for irrigation. Today they also serve electricity generation, domestic and industrial water supply, flood control, recreation, inland navigation and fish breeding, all integrated. For example, Bhakra Nangal (Sutlej-Beas) serves hydel power and irrigation, and Hirakud (Mahanadi) combines conservation with flood control.
+- Nehru called them ‘temples of modern India’ because they would integrate the development of agriculture and the village economy with rapid industrialisation and urban growth.
+"""
+points = [
+  "Many integrated uses of impounded water",
+  "Examples: Bhakra Nangal, Hirakud",
+  "Nehru: integrate agriculture with industrialisation",
+]
+
+[[card]]
+id = "geo-03-012"
+kind = "long"
+topic = "Multipurpose projects"
+origin = "ncert-exercise"
+ref = "NCERT p.29 Q2(iii) · p.22–23"
+marks = 5
+prompt = "Compare the advantages and disadvantages of multi-purpose river projects."
+answer = """
+Advantages:
+- Irrigation for drought-prone areas, hydroelectric power, domestic and industrial water supply, flood control, inland navigation, fish breeding and recreation.
+
+Disadvantages:
+- Damming affects natural flow, causing poor sediment flow and excessive sedimentation in reservoirs, rockier stream beds and poorer aquatic habitats. Rivers are fragmented, so fish cannot migrate to spawn.
+- Reservoirs submerge vegetation and soil, which decompose.
+- Large-scale displacement and loss of livelihood for local communities, leading to protests like the Narmada Bachao Andolan.
+- Ironically, dams have triggered floods through sedimentation, deprived floodplains of silt, induced earthquakes, and caused water-borne diseases and pollution.
+- Irrigation shifted farmers to water-intensive commercial crops, causing soil salinisation. Benefits often go to landowners and industry, not the poor.
+"""
+points = [
+  "Advantages: irrigation, power, flood control, water supply, navigation",
+  "Sedimentation; poor aquatic habitats; fragmented rivers",
+  "Submergence and displacement",
+  "Floods, earthquakes, diseases",
+  "Commercial crops and salinisation",
+]
+
+[[card]]
+id = "geo-03-013"
+kind = "mcq"
+topic = "Multipurpose projects"
+origin = "ncert-exercise"
+ref = "NCERT p.29 Q1(ii)"
+prompt = "Which statement is NOT an argument in favour of multi-purpose river projects?"
+options = [
+  "They bring water to areas suffering from water scarcity",
+  "By regulating water flow, they help control floods",
+  "They lead to large-scale displacement and loss of livelihood",
+  "They generate electricity for industries and homes",
+]
+correct = "c"
+
+[[card]]
+id = "geo-03-014"
+kind = "ar"
+topic = "Multipurpose projects"
+origin = "novel"
+ref = "NCERT p.23"
+assertion = "Dams built to control floods have sometimes triggered floods."
+reason = "Sedimentation in the reservoir reduces its capacity, and big dams have mostly failed to control floods during excessive rainfall."
+correct = "a"
+
+[[card]]
+id = "geo-03-015"
+kind = "case"
+topic = "Narmada Bachao Andolan"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q35 · NCERT p.23"
+title = "Save Narmada Movement"
+passage = """
+Narmada Bachao Andolan or Save Narmada Movement is a Non-Governmental Organisation (NGO) that mobilized tribal people, farmers, environmentalists and human rights activists against the Sardar Sarovar Dam being built across the Narmada river in Gujarat. It originally focused on the environmental issues related to trees that would be submerged under the dam water. Recently it has re-focused the aim to enable poor citizens, especially the oustees (displaced people) to get full rehabilitation facilities from the government.
+
+‘…So, often the survivors of Rihand told us that they accepted their sufferings as sacrifice for the sake of their nation. But now, after thirty bitter years of being adrift, their livelihood having even being more precarious, they keep asking: “Are we the only ones chosen to make sacrifices for the nation?”’
+"""
+[[card.sub]]
+prompt = "With what objective was the Sardar Sarovar Dam built?"
+answer = "To meet the water needs of drought-prone and desert areas: irrigating 18.45 lakh hectares in Gujarat and drought-prone districts of Rajasthan (Barmer, Jalore) and Maharashtra."
+marks = 1
+[[card.sub]]
+prompt = "Analyse the reason for the tribal people's protest."
+answer = "They were displaced from their land and livelihoods, but did not receive the promised benefits or proper rehabilitation."
+marks = 1
+[[card.sub]]
+prompt = "Highlight the issues on which the Save Narmada Movement worked."
+answer = "First, environmental issues: trees and land that would be submerged by the dam. Later, full rehabilitation for the poor oustees displaced by the project."
+points = ["Environmental submergence", "Rehabilitation of displaced people"]
+marks = 2
+
+[[card]]
+id = "geo-03-016"
+kind = "short"
+topic = "Sardar Sarovar"
+origin = "novel"
+ref = "NCERT p.23 (box)"
+marks = 3
+prompt = "Describe the Sardar Sarovar Project and its benefits."
+answer = """
+- Built on the Narmada river in Gujarat, it is one of India's largest water projects, covering Maharashtra, Madhya Pradesh, Gujarat and Rajasthan.
+- It will irrigate 18.45 lakh hectares (3,112 villages in 15 districts) in Gujarat, 2,46,000 hectares in the desert districts of Barmer and Jalore in Rajasthan, and 37,500 hectares in Maharashtra's tribal hills through lift irrigation.
+- About 75% of its Gujarat command area and all of the Rajasthan command area is drought-prone. Assured water will make them drought-proof.
+"""
+points = [
+  "Narmada river, Gujarat; four states",
+  "Irrigation for Gujarat, Rajasthan, Maharashtra",
+  "Makes drought-prone areas drought-proof",
+]
+
+[[card]]
+id = "geo-03-017"
+kind = "flash"
+topic = "Inter-state disputes"
+origin = "novel"
+ref = "NCERT p.23"
+prompt = "What is the Krishna-Godavari dispute about?"
+answer = "Karnataka and Andhra Pradesh objected to Maharashtra diverting more water at Koyna for a multipurpose project. This would reduce downstream flow in their states, hurting agriculture and industry."
+
+[[card]]
+id = "geo-03-018"
+kind = "flash"
+topic = "Multipurpose projects"
+origin = "novel"
+ref = "NCERT p.23 (Bhadu song)"
+prompt = "Which river is called the ‘river of sorrow’ in the Bhadu song, and why?"
+answer = "The Damodar, because its floods caused great trouble for people in the Damodar valley."
+
+# ── Map: dams ───────────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-03-019"
+kind = "match"
+topic = "Map: dams"
+origin = "novel"
+ref = "CBSE map list 2025-26 · NCERT p.24 map"
+prompt = "Match the dam with its river."
+pairs = [
+  ["Salal", "Chenab"],
+  ["Bhakra Nangal", "Sutlej"],
+  ["Tehri", "Bhagirathi"],
+  ["Rana Pratap Sagar", "Chambal"],
+  ["Sardar Sarovar", "Narmada"],
+  ["Hirakud", "Mahanadi"],
+  ["Nagarjuna Sagar", "Krishna"],
+  ["Tungabhadra", "Tungabhadra"],
+]
+
+[[card]]
+id = "geo-03-020"
+kind = "match"
+topic = "Map: dams"
+origin = "novel"
+ref = "CBSE map list 2025-26"
+prompt = "Match the dam with its state."
+pairs = [
+  ["Salal", "Jammu and Kashmir"],
+  ["Bhakra Nangal", "Himachal Pradesh / Punjab border"],
+  ["Tehri", "Uttarakhand"],
+  ["Rana Pratap Sagar", "Rajasthan"],
+  ["Hirakud", "Odisha"],
+  ["Nagarjuna Sagar", "Telangana / Andhra Pradesh border"],
+  ["Tungabhadra", "Karnataka"],
+]
+
+[[card]]
+id = "geo-03-021"
+kind = "mcq"
+topic = "Map: dams"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q19 I(p) · NCERT p.22"
+prompt = "Which dam in the Sutlej-Beas basin is used for both hydel power production and irrigation?"
+options = ["Tehri", "Bhakra Nangal", "Salal", "Rana Pratap Sagar"]
+correct = "b"
+
+[[card]]
+id = "geo-03-022"
+kind = "mcq"
+topic = "Map: dams"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q19 I(q) · SQP 2022-23 Q37b · NCERT p.22"
+prompt = "Which dam in the Mahanadi basin integrates conservation of water with flood control?"
+options = ["Nagarjuna Sagar", "Hirakud", "Tungabhadra", "Sardar Sarovar"]
+correct = "b"
+explain = "Hirakud is in Odisha."
+
+[[card]]
+id = "geo-03-023"
+kind = "mcq"
+topic = "Map: dams"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q37b(iii) · CBSE map list"
+prompt = "Which is the tallest dam in India?"
+options = ["Bhakra Nangal", "Tehri", "Sardar Sarovar", "Hirakud"]
+correct = "b"
+explain = "Tehri dam is on the Bhagirathi in Uttarakhand."
+
+# ── Rainwater harvesting ────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-03-024"
+kind = "match"
+topic = "Traditional harvesting"
+origin = "novel"
+ref = "NCERT p.25"
+prompt = "Match the traditional water harvesting system with its region."
+pairs = [
+  ["Guls or kuls", "Diversion channels in the Western Himalayas"],
+  ["Inundation channels", "Floodplains of Bengal"],
+  ["Khadins", "Jaisalmer"],
+  ["Johads", "Other parts of Rajasthan"],
+  ["Tankas", "Underground tanks in Bikaner, Phalodi, Barmer"],
+  ["Bamboo drip irrigation", "Meghalaya"],
+]
+
+[[card]]
+id = "geo-03-025"
+kind = "long"
+topic = "Traditional harvesting"
+origin = "ncert-exercise"
+ref = "NCERT p.29 Q3(i) · p.25–26"
+marks = 5
+prompt = "Discuss how rainwater harvesting is carried out in the semi-arid regions of Rajasthan."
+answer = """
+- In Bikaner, Phalodi and Barmer, almost every house traditionally had an underground tank, or tanka, for drinking water, as large as a big room. One in Phalodi was 6.1 m deep, 4.27 m long and 2.44 m wide.
+- Tankas were built in the main house or courtyard and connected to the sloping roof by a pipe. Rain from the rooftop flowed down into the tank.
+- The first spell of rain was not collected because it cleaned the roofs and pipes; later showers were stored.
+- The water lasted until the next rainfall, a reliable drinking source in summer. Rainwater (palar pani) is considered the purest form of water. Underground rooms next to tankas kept cool in summer.
+- Fields were also turned into rain-fed storage structures (khadins in Jaisalmer, johads elsewhere). The practice is now declining because of the perennial Indira Gandhi Canal.
+"""
+points = [
+  "Underground tankas in Bikaner, Phalodi, Barmer",
+  "Connected to sloping roofs by pipes",
+  "First rain not collected",
+  "Palar pani: reliable, purest; cool rooms",
+  "Khadins and johads; decline due to Indira Gandhi Canal",
+]
+
+[[card]]
+id = "geo-03-026"
+kind = "ar"
+topic = "Traditional harvesting"
+origin = "ncert-exercise"
+ref = "NCERT p.29 Q1(iii)(c) · p.27"
+assertion = "The practice of rooftop rainwater harvesting is declining in western Rajasthan."
+reason = "Plenty of water is now available from the perennial Indira Gandhi Canal."
+correct = "a"
+explain = "The NCERT false statement says it ‘gained popularity’. In fact it has declined, though some houses keep tankas because they dislike the taste of tap water."
+
+[[card]]
+id = "geo-03-027"
+kind = "long"
+topic = "Modern adaptations"
+origin = "ncert-exercise"
+ref = "NCERT p.29 Q3(ii) · p.26–28"
+marks = 5
+prompt = "Describe how modern adaptations of traditional rainwater harvesting methods are being carried out to conserve and store water."
+answer = """
+- Rooftop rainwater is collected through PVC pipes, filtered through sand and bricks, and taken to a sump for immediate use. The excess recharges groundwater through wells, hand pumps or abandoned dugwells.
+- In Gendathur, a village in Mysuru, Karnataka, about 200 households harvest rooftop rain. With 1,000 mm of rain, each house can collect about 50,000 litres a year, earning the village the distinction of being rich in rainwater.
+- In Shillong, Meghalaya, near Cherrapunji and Mawsynram (the world's highest rainfall), almost every household has rooftop harvesting, meeting 15–25% of its water needs.
+- Tamil Nadu is the first state to make rooftop rainwater harvesting compulsory for all houses, with legal penalties for defaulters.
+- Meghalaya's 200-year-old bamboo drip irrigation carries 18–20 litres of spring water through bamboo pipes, delivering 20–80 drops per minute at the plant.
+"""
+points = [
+  "Rooftop collection, filtration and groundwater recharge",
+  "Gendathur, Karnataka",
+  "Shillong, Meghalaya",
+  "Tamil Nadu made it compulsory",
+  "Bamboo drip irrigation, Meghalaya",
+]
+
+[[card]]
+id = "geo-03-028"
+kind = "mcq"
+topic = "Modern adaptations"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q14 · NCERT p.27"
+prompt = "Which state has made rooftop rainwater harvesting compulsory in India?"
+options = ["Rajasthan", "Meghalaya", "Assam", "Tamil Nadu"]
+correct = "d"
+
+[[card]]
+id = "geo-03-029"
+kind = "ar"
+topic = "Modern adaptations"
+origin = "novel"
+ref = "NCERT p.27"
+assertion = "Shillong faces acute water shortage even though Cherrapunji and Mawsynram nearby receive the highest rainfall in the world."
+reason = "Nearly every household in Shillong has a rooftop rainwater harvesting structure."
+correct = "b"
+explain = "Both are true, but rooftop harvesting is a response to the shortage, not its cause."
+
+[[card]]
+id = "geo-03-030"
+kind = "flash"
+topic = "Traditional harvesting"
+origin = "novel"
+ref = "NCERT p.28 Fig 3.7"
+prompt = "Describe Meghalaya's bamboo drip irrigation system."
+answer = "A 200-year-old system that taps stream and spring water using bamboo pipes, moving it downhill by gravity over hundreds of metres. About 18–20 litres enter the system and reduce to 20–80 drops per minute at the root of the plant."
+
+[[card]]
+id = "geo-03-031"
+kind = "mcq"
+topic = "Water scarcity"
+origin = "novel"
+ref = "NCERT p.19"
+prompt = "Which is the largest consumer of water in India?"
+options = ["Industry", "Domestic urban use", "Irrigated agriculture", "Hydroelectric power"]
+correct = "c"
+
+[[card]]
+id = "geo-03-032"
+kind = "short"
+topic = "Multipurpose projects"
+origin = "ncert-exercise"
+ref = "NCERT p.29 Q1(iii)(a),(b)"
+marks = 2
+prompt = "Correct these false statements: (a) Growing urban centres with dense populations have helped proper use of water resources. (b) Damming rivers does not affect their natural flow and sediment flow."
+answer = """
+- (a) Multiplying urban centres with large, dense populations and urban lifestyles have added to water and energy needs and led to over-exploitation of water resources.
+- (b) Regulating and damming rivers affects their natural flow, causing poor sediment flow and excessive sedimentation at the bottom of the reservoir.
+"""
+points = [
+  "Urbanisation causes over-exploitation",
+  "Damming disturbs natural and sediment flow",
+]

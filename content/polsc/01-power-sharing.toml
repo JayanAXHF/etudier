@@ -1,0 +1,379 @@
+[chapter]
+subject = "polsc"
+number = 1
+title = "Power-sharing"
+source = "NCERT Democratic Politics II, ch. 1 (jess401.pdf)"
+syllabus = "Fully in the board exam."
+
+[[card]]
+id = "pol-01-001"
+kind = "mcq"
+topic = "Belgium"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q20 · NCERT p.2"
+prompt = "Which statements about Belgium's ethnic composition are true? (I) 59% live in Wallonia and speak French (II) 40% live in Flanders and speak Dutch (III) 1% speak German (IV) In Brussels, 80% speak French and 20% Dutch"
+options = ["I and II", "III and IV", "I, II and III", "I and IV"]
+correct = "b"
+explain = "I and II swap the regions: 59% live in Flanders and speak Dutch; 40% live in Wallonia and speak French."
+
+[[card]]
+id = "pol-01-002"
+kind = "short"
+topic = "Belgium"
+origin = "novel"
+ref = "NCERT p.2"
+marks = 3
+prompt = "Why were there tensions between the Dutch- and French-speaking communities in Belgium, and why was Brussels a special problem?"
+answer = """
+- The minority French-speaking community was relatively rich and powerful.
+- The Dutch-speaking majority resented this, since it got the benefits of economic development and education much later. Tensions peaked in the 1950s and 1960s.
+- In Brussels the Dutch speakers, a majority in the country, were a minority (20%) in the capital.
+"""
+points = [
+  "French-speaking minority rich and powerful",
+  "Dutch majority got development and education later",
+  "Dutch a minority in Brussels",
+]
+
+[[card]]
+id = "pol-01-003"
+kind = "flash"
+topic = "Sri Lanka"
+origin = "novel"
+ref = "NCERT p.2–3"
+prompt = "What is Sri Lanka's ethnic composition?"
+answer = "Sinhala speakers 74% (mostly Buddhist), Tamil speakers 18% (mostly Hindu or Muslim): Sri Lankan Tamils 13%, concentrated in the north and east, and Indian Tamils, descended from colonial-era plantation workers. About 7% are Christians, both Tamil and Sinhala."
+
+[[card]]
+id = "pol-01-004"
+kind = "flash"
+topic = "Sri Lanka"
+origin = "novel"
+ref = "NCERT p.3"
+prompt = "What is majoritarianism?"
+answer = "A belief that the majority community should be able to rule a country in whichever way it wants, disregarding the wishes and needs of the minority."
+
+[[card]]
+id = "pol-01-005"
+kind = "long"
+topic = "Sri Lanka"
+origin = "novel"
+ref = "NCERT p.3–4"
+marks = 5
+prompt = "Describe the majoritarian measures adopted in Sri Lanka and their consequences."
+answer = """
+- After independence in 1948, Sinhala leaders sought dominance over government by virtue of their majority.
+- An Act of 1956 recognised Sinhala as the only official language, disregarding Tamil.
+- Governments followed preferential policies favouring Sinhala applicants for university places and government jobs. A new constitution required the state to protect and foster Buddhism.
+- Sri Lankan Tamils felt alienated and denied equal rights. They demanded Tamil as an official language, regional autonomy and equal opportunity; by the 1980s some demanded an independent Tamil Eelam.
+- Distrust turned into a civil war: thousands killed, many families made refugees, livelihoods lost, and a terrible setback to social, cultural and economic life. It ended in 2009.
+"""
+points = [
+  "Sinhala sought dominance after 1948",
+  "1956 Sinhala-only Act",
+  "Preferential jobs and admissions; state to foster Buddhism",
+  "Tamil alienation; demand for Eelam",
+  "Civil war until 2009",
+]
+
+[[card]]
+id = "pol-01-006"
+kind = "mcq"
+topic = "Sri Lanka"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q13 · NCERT p.3"
+prompt = "Under the majoritarian measures in Sri Lanka, the new constitution required the state to protect and foster which religion?"
+options = ["Hinduism", "Christianity", "Buddhism", "Islam"]
+correct = "c"
+
+[[card]]
+id = "pol-01-007"
+kind = "long"
+topic = "Belgium"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q28.3 · NCERT p.4–5"
+marks = 5
+prompt = "Explain the elements of the Belgian model of accommodation."
+answer = """
+- The Constitution prescribes an equal number of Dutch- and French-speaking ministers in the central government. Some special laws need the support of a majority of members from each linguistic group, so no single community can decide unilaterally.
+- Many powers of the central government were given to the state governments of the two regions. The state governments are not subordinate to the centre.
+- Brussels has a separate government in which both communities have equal representation. The French speakers accepted equal representation in Brussels because the Dutch accepted it in the central government.
+- A third kind of government, the community government, is elected by people of one language community (Dutch, French, German) wherever they live. It handles cultural, educational and language issues.
+- The Constitution was amended four times between 1970 and 1993 to work this out.
+"""
+points = [
+  "Equal Dutch and French ministers at centre",
+  "State governments not subordinate",
+  "Brussels: equal representation",
+  "Community government",
+  "Four amendments, 1970–1993",
+]
+
+[[card]]
+id = "pol-01-008"
+kind = "mcq"
+topic = "Belgium"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q8 · NCERT p.4–5"
+prompt = "Which statement about Belgium's power-sharing arrangements is INCORRECT?"
+options = [
+  "Equal number of Dutch and French members in the central government",
+  "A separate government for Brussels with equal representation of communities",
+  "The state government is subordinate to the central government",
+  "A community government elected by people of one language community",
+]
+correct = "c"
+
+[[card]]
+id = "pol-01-009"
+kind = "mcq"
+topic = "Belgium"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 · NCERT p.5"
+prompt = "When many countries of Europe came together to form the European Union, which city was chosen as its headquarters?"
+options = ["Brussels", "Paris", "London", "Zurich"]
+correct = "a"
+
+[[card]]
+id = "pol-01-010"
+kind = "case"
+topic = "Belgium and Sri Lanka"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q28 · NCERT p.3–5"
+title = "Two paths"
+passage = """
+Sri Lanka emerged as an independent country in 1948. The leaders of the Sinhala community sought to secure dominance over government by virtue of their majority. As a result, the democratically elected government adopted a series of MAJORITARIAN measures to establish Sinhala supremacy. Over the years, it created feelings of alienation among the Sri Lankan Tamils… On the other hand, the Belgian leaders took a different path. They recognised the existence of regional differences and cultural diversities. Between 1970 and 1993, they amended their constitution four times to work out an arrangement that would enable everyone to live together within the same country.
+"""
+[[card.sub]]
+prompt = "State any one demand of the Tamils in Sri Lanka."
+answer = "Recognition of Tamil as an official language, or regional autonomy, or equality of opportunity in education and jobs."
+marks = 1
+[[card.sub]]
+prompt = "State the result of the majoritarian government in Sri Lanka."
+answer = "Distrust between the communities led to a civil war: thousands killed, many families forced to leave as refugees."
+marks = 1
+[[card.sub]]
+prompt = "Explain any two provisions of the Belgian model."
+answer = "Equal number of Dutch- and French-speaking ministers at the centre; state governments not subordinate to the centre; equal representation in Brussels; a community government for each language group."
+points = ["Equal ministers at centre", "Any other provision"]
+marks = 2
+
+[[card]]
+id = "pol-01-011"
+kind = "short"
+topic = "Lessons"
+origin = "ncert-exercise"
+ref = "NCERT p.5"
+marks = 3
+prompt = "What do we learn from the stories of Belgium and Sri Lanka?"
+answer = """
+- Both are democracies, yet they handled power-sharing differently.
+- Belgian leaders realised that the country's unity is possible only by respecting the feelings and interests of different communities and regions. This produced mutually acceptable power-sharing that avoided civic strife and a division on linguistic lines.
+- Sri Lanka shows that if a majority forces its dominance and refuses to share power, it can undermine the unity of the country.
+"""
+points = [
+  "Both democracies, different approaches",
+  "Belgium: accommodation preserved unity",
+  "Sri Lanka: majoritarianism undermined unity",
+]
+
+[[card]]
+id = "pol-01-012"
+kind = "mcq"
+topic = "Lessons"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 · NCERT p.3–6"
+prompt = "Which statement correctly distinguishes majoritarianism from power-sharing?"
+options = [
+  "Majoritarianism stresses dominance of the majority; power-sharing stresses sharing power among groups",
+  "Majoritarianism stresses consensus; power-sharing excludes minorities",
+  "Majoritarianism accommodates minorities; power-sharing stresses majority rule",
+  "Majoritarianism seeks peaceful resolution; power-sharing uses force",
+]
+correct = "a"
+
+# ── Why power-sharing ─────────────────────────────────────────────────────
+
+[[card]]
+id = "pol-01-013"
+kind = "short"
+topic = "Why power-sharing"
+origin = "ncert-exercise"
+ref = "NCERT p.6"
+marks = 3
+prompt = "Distinguish between the prudential and moral reasons for power-sharing."
+answer = """
+- Prudential reasons stress better outcomes. Power-sharing reduces the possibility of conflict between social groups. Since conflict often leads to violence and instability, it ensures the stability of political order. Imposing the majority's will may look attractive in the short run but undermines unity in the long run.
+- Moral reasons value the act itself. Power-sharing is the very spirit of democracy: people affected by power have a right to be consulted on how they are governed.
+- A legitimate government is one where citizens, through participation, acquire a stake in the system.
+"""
+points = [
+  "Prudential: reduces conflict, ensures stability",
+  "Moral: spirit of democracy; right to be consulted",
+  "Legitimacy through participation",
+]
+
+[[card]]
+id = "pol-01-014"
+kind = "mcq"
+topic = "Why power-sharing"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q21 (VI) · NCERT p.6"
+prompt = "Which statements about power-sharing are correct? (I) It imposes the will of the majority over others (II) It reduces the possibility of conflict between social groups (III) It is a good way to ensure the stability of political order (IV) It brings socio-political opposition among parties"
+options = ["I and II", "I and III", "II and IV", "II and III"]
+correct = "d"
+
+[[card]]
+id = "pol-01-015"
+kind = "flash"
+topic = "Why power-sharing"
+origin = "novel"
+ref = "NCERT p.6"
+prompt = "What does ‘prudential’ mean?"
+answer = "Based on prudence, or careful calculation of gains and losses. Prudential decisions are usually contrasted with decisions based purely on moral considerations."
+
+[[card]]
+id = "pol-01-016"
+kind = "ar"
+topic = "Why power-sharing"
+origin = "novel"
+ref = "NCERT p.6"
+assertion = "Tyranny of the majority is oppressive not only for the minority but often for the majority as well."
+reason = "Social conflict caused by majoritarianism leads to violence and political instability that harm everyone."
+correct = "a"
+
+# ── Forms ──────────────────────────────────────────────────────────────────
+
+[[card]]
+id = "pol-01-017"
+kind = "long"
+topic = "Forms of power-sharing"
+origin = "novel"
+ref = "NCERT p.8–9"
+marks = 5
+prompt = "Describe the different forms of power-sharing in modern democracies, with examples."
+answer = """
+- Horizontal distribution among organs of government at the same level (legislature, executive, judiciary). Each checks the others: a system of checks and balances. Ministers are responsible to Parliament; judges, though appointed by the executive, can check it.
+- Vertical distribution among governments at different levels: central or union, state or provincial, and local (municipalities, panchayats). The constitution lays down their powers.
+- Among social groups, such as religious and linguistic groups: Belgium's community government, or reserved constituencies for weaker sections and women.
+- Among political parties, pressure groups and movements: competition ensures power does not stay in one hand. Coalition governments share power directly.
+- Interest groups (traders, farmers, industrial workers) share power through government committees or by influencing decisions.
+"""
+points = [
+  "Horizontal: organs; checks and balances",
+  "Vertical: levels of government",
+  "Social groups: community govt, reservations",
+  "Parties: competition and coalitions",
+  "Pressure and interest groups",
+]
+
+[[card]]
+id = "pol-01-018"
+kind = "match"
+topic = "Forms of power-sharing"
+origin = "ncert-exercise"
+ref = "NCERT Exercise Q · p.8–9"
+prompt = "Match the form of power-sharing with its example."
+pairs = [
+  ["Among organs of government", "Judiciary checking laws made by the legislature"],
+  ["Among governments at different levels", "Powers divided between Union and state governments"],
+  ["Among social groups", "Community government in Belgium"],
+  ["Among political parties", "Coalition government"],
+]
+
+[[card]]
+id = "pol-01-019"
+kind = "flash"
+topic = "Forms of power-sharing"
+origin = "novel"
+ref = "NCERT p.8"
+prompt = "Why is the horizontal distribution of power called a system of checks and balances?"
+answer = "Organs at the same level (legislature, executive, judiciary) exercise different powers and each checks the others, so none can exercise unlimited power. This results in a balance of power."
+
+[[card]]
+id = "pol-01-020"
+kind = "case"
+topic = "Forms of power-sharing"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q36 · NCERT p.9"
+title = "Parties, pressure groups and power"
+passage = """
+Power sharing arrangements can also be seen in the way political parties, pressure groups and movements control or influence those in power. In a democracy, the citizens must have freedom to choose among various contenders for power… Such competition ensures that power does not remain in one hand. In the long run, power is shared among different political parties that represent different ideologies and social groups. Sometimes this kind of sharing can be direct, when two or more parties form an alliance to contest elections. If their alliance is elected, they form a coalition government and thus share power. In a democracy, we find interest groups such as those of traders, businessmen, industrialists, farmers and industrial workers…
+"""
+[[card.sub]]
+prompt = "‘Power-sharing is an essential component of democracy.’ Give one example."
+answer = "Separation of powers among legislature, executive and judiciary; or federal division between Centre and states; or coalition governments."
+marks = 1
+[[card.sub]]
+prompt = "How is alliance building an example of power-sharing?"
+answer = "When two or more parties form an alliance and win, they form a coalition government and share power directly."
+marks = 1
+[[card.sub]]
+prompt = "How do interest groups share in governmental power?"
+answer = "By participating in government committees or by influencing the decision-making process."
+points = ["Committees", "Influence on decisions"]
+marks = 2
+
+[[card]]
+id = "pol-01-021"
+kind = "ar"
+topic = "Forms of power-sharing"
+origin = "novel"
+ref = "NCERT p.8"
+assertion = "The idea of power-sharing emerged in opposition to the notion of undivided political power."
+reason = "Earlier it was believed that dispersing power would make quick decisions and their enforcement impossible."
+correct = "b"
+explain = "Both true. R describes the old belief, but it doesn't explain why power-sharing arose; democracy's principle that people are the source of power does."
+
+[[card]]
+id = "pol-01-022"
+kind = "short"
+topic = "Lebanon"
+origin = "novel"
+ref = "NCERT p.7 (Khalil's dilemma)"
+marks = 3
+prompt = "Describe Lebanon's power-sharing pact after its civil war. Why does Khalil dislike it?"
+answer = """
+- The President must be a Maronite Catholic Christian, the Prime Minister a Sunni Muslim, the Deputy PM an Orthodox Christian and the Speaker a Shi'a Muslim.
+- Christians agreed not to seek French protection; Muslims agreed not to seek unification with Syria.
+- Khalil, a non-practising man of mixed parentage, is shut out of the top post. He wants ‘normal’ open elections, while his elders see the pact as the best guarantee of peace.
+"""
+points = [
+  "Posts reserved by community",
+  "Mutual commitments (France, Syria)",
+  "Khalil excluded; elders value peace",
+]
+
+[[card]]
+id = "pol-01-023"
+kind = "ar"
+topic = "Belgium"
+origin = "novel"
+ref = "NCERT p.4"
+assertion = "French-speaking people in Belgium accepted equal representation in the Brussels government."
+reason = "The Dutch-speaking community had accepted equal representation in the central government."
+correct = "a"
+
+[[card]]
+id = "pol-01-024"
+kind = "flash"
+topic = "Sri Lanka"
+origin = "novel"
+ref = "NCERT p.4"
+prompt = "What is a civil war?"
+answer = "A violent conflict between opposing groups within a country that becomes so intense it appears like a war."
+
+[[card]]
+id = "pol-01-025"
+kind = "mcq"
+topic = "Lessons"
+origin = "novel"
+ref = "NCERT p.6 (Annette and Selvi)"
+prompt = "Annette (Belgium) and Selvi (northern Sri Lanka) both want schooling in their language. Whose parents are more likely to succeed, and why?"
+options = [
+  "Annette's, because Belgium's community governments control education and language",
+  "Selvi's, because Tamils are a majority in the north",
+  "Both, because both are democracies",
+  "Neither, because language policy is decided by the central government in both",
+]
+correct = "a"

@@ -1,0 +1,386 @@
+[chapter]
+subject = "economics"
+number = 3
+title = "Money and Credit"
+source = "NCERT Understanding Economic Development, ch. 3 (jess203; written from the NCERT chapter, PDF not available locally)"
+
+[[card]]
+id = "eco-03-001"
+kind = "short"
+topic = "Money as a medium of exchange"
+origin = "novel"
+ref = "NCERT Econ ch.3 · Money as a medium of exchange"
+marks = 3
+prompt = "What is double coincidence of wants, and how does money solve the problem?"
+answer = """
+- In a barter system, goods are exchanged directly for goods. Both parties must want what the other has to sell: this is double coincidence of wants. For example, a shoe maker who wants wheat must find a wheat farmer who wants shoes.
+- This is hard to achieve, so it limits trade.
+- Money acts as an intermediate in exchange: a medium of exchange. The shoe maker sells shoes for money and uses the money to buy wheat, so there is no need for double coincidence of wants.
+"""
+points = [
+  "Barter: goods for goods",
+  "Both must want each other's goods",
+  "Money is a medium of exchange removing this need",
+]
+
+[[card]]
+id = "eco-03-002"
+kind = "mcq"
+topic = "Money as a medium of exchange"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q8 · NCERT Econ ch.3"
+prompt = "Rahul has cotton and needs wheat; Anush has wheat and needs cotton, so they can exchange. Without such a coincidence they could not trade. What describes this situation, and what removes the problem?"
+options = [
+  "Double coincidence of wants; exchanging commodity for commodity",
+  "Double coincidence of wants; credit on commodity",
+  "Double coincidence of wants; loan on commodity",
+  "Double coincidence of wants; money",
+]
+correct = "d"
+
+[[card]]
+id = "eco-03-003"
+kind = "mcq"
+topic = "Money as a medium of exchange"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q33 · NCERT Econ ch.3"
+prompt = "How does the requirement of a double coincidence of wants limit trade in a barter system?"
+options = [
+  "Each person must have what the other wants, limiting the pool of trading partners",
+  "Trade is more efficient because both know what they need",
+  "It increases the number of exchanges",
+  "It creates value by ensuring direct need for each other's goods",
+]
+correct = "a"
+
+[[card]]
+id = "eco-03-004"
+kind = "long"
+topic = "Modern forms of money"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q33B · NCERT Econ ch.3"
+marks = 5
+prompt = "‘Money, by providing the crucial intermediate step, eliminates the need for double coincidence of wants.’ Justify, highlighting the significance of modern forms of money in India."
+answer = """
+- Money acts as a medium of exchange: a seller accepts money and uses it to buy what they need, so no double coincidence is required.
+- Modern currency (paper notes and coins) has no use of its own but is accepted because it is authorised by the government. The Reserve Bank of India issues currency notes on behalf of the central government.
+- Rupee currency is legal tender. No individual in India can legally refuse payment made in rupees.
+- Bank deposits are also money. Demand deposits can be withdrawn on demand, earn interest, and are safe. Payments can be made by cheque instead of cash, and today also by digital transfers.
+- Since demand deposits are widely accepted as means of payment, they share the essential features of money and, with currency, form modern money in India.
+"""
+points = [
+  "Medium of exchange removes double coincidence",
+  "Currency authorised by government; RBI issues notes",
+  "Legal tender: cannot be refused",
+  "Demand deposits and cheques",
+  "Deposits share features of money",
+]
+
+[[card]]
+id = "eco-03-005"
+kind = "mcq"
+topic = "Modern forms of money"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q32 · NCERT Econ ch.3"
+prompt = "Which one of the following issues currency notes in India?"
+options = ["Finance Ministry", "Reserve Bank of India", "State Bank of India", "Central Bank of India"]
+correct = "b"
+
+[[card]]
+id = "eco-03-006"
+kind = "flash"
+topic = "Modern forms of money"
+origin = "novel"
+ref = "NCERT Econ ch.3"
+prompt = "What is a cheque?"
+answer = "A paper instructing the bank to pay a specific amount from the person's account to the person in whose name the cheque has been issued."
+
+[[card]]
+id = "eco-03-007"
+kind = "ar"
+topic = "Modern forms of money"
+origin = "novel"
+ref = "NCERT Econ ch.3"
+assertion = "Demand deposits are considered money in the modern economy."
+reason = "They can be withdrawn on demand and are widely accepted as a means of payment through cheques."
+correct = "a"
+
+[[card]]
+id = "eco-03-008"
+kind = "short"
+topic = "Banks"
+origin = "novel"
+ref = "NCERT Econ ch.3 · Loan activities of banks"
+marks = 3
+prompt = "How do banks use people's deposits? What is their main source of income?"
+answer = """
+- Banks keep only a small proportion of deposits as cash (about 15% in India) to meet withdrawals, since only some depositors withdraw on any given day.
+- They use the major portion of deposits to extend loans to people who need money.
+- Banks charge a higher interest rate on loans than they pay on deposits. The difference is their main source of income. Banks thus mediate between depositors and borrowers.
+"""
+points = [
+  "Keep about 15% as cash",
+  "Use most deposits for loans",
+  "Interest on loans higher than on deposits",
+  "Difference is main income",
+]
+
+# ── Credit ─────────────────────────────────────────────────────────────────
+
+[[card]]
+id = "eco-03-009"
+kind = "flash"
+topic = "Credit"
+origin = "novel"
+ref = "NCERT Econ ch.3 · Two different credit situations"
+prompt = "What is credit (loan)?"
+answer = "An agreement in which the lender supplies the borrower with money, goods or services in return for the promise of future payment."
+
+[[card]]
+id = "eco-03-010"
+kind = "long"
+topic = "Credit"
+origin = "novel"
+ref = "NCERT Econ ch.3 · Salim and Swapna"
+marks = 5
+prompt = "‘Credit can play both a positive and a negative role.’ Explain with examples."
+answer = """
+- Positive: Salim, a shoe manufacturer, gets an order before festivals. He takes credit (advance payment and raw material on credit) to meet working capital needs, completes the order on time, earns a good profit and repays the loan. Credit helps him increase earnings.
+- Negative: Swapna, a small farmer, borrows from a moneylender to cultivate groundnut. Her crop fails because of pests, so she cannot repay. The debt grows with interest, and she has to sell part of her land.
+- This is a debt trap: credit pushes the borrower into a situation from which recovery is very painful.
+- Whether credit is useful depends on the risks involved and on support in case of loss. In rural areas, crop production carries high risk.
+- So credit can raise incomes or make people worse off, depending on the situation.
+"""
+points = [
+  "Credit as working capital (Salim)",
+  "Helps production and higher earnings",
+  "Crop failure leads to inability to repay (Swapna)",
+  "Debt trap; selling land",
+  "Depends on risk and support",
+]
+
+[[card]]
+id = "eco-03-011"
+kind = "mcq"
+topic = "Credit"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q8 · NCERT Econ ch.3"
+prompt = "Mr X takes credit to make candles for the festive season. Which describe the importance of credit? (i) It helps meet his target and raise income. (ii) It helps meet ongoing production expenses. (iii) It helps complete production on time. (iv) It trains him to take more credit."
+options = ["Only iv", "iii and iv", "i, ii and iii", "Only ii"]
+correct = "c"
+
+[[card]]
+id = "eco-03-012"
+kind = "flash"
+topic = "Credit"
+origin = "novel"
+ref = "NCERT Econ ch.3"
+prompt = "What is a debt trap?"
+answer = "A situation where failure to repay a loan, often after crop failure, forces the borrower to take more loans to repay the earlier ones. Debt keeps rising and recovery becomes very painful, sometimes forcing the sale of land or assets."
+
+[[card]]
+id = "eco-03-013"
+kind = "match"
+topic = "Terms of credit"
+origin = "novel"
+ref = "NCERT Econ ch.3 · Terms of credit"
+prompt = "Match the term of credit with its meaning."
+pairs = [
+  ["Interest rate", "Extra amount paid to the lender along with the principal"],
+  ["Collateral", "Asset pledged as a guarantee until the loan is repaid"],
+  ["Documentation", "Papers required by the lender, such as income and employment records"],
+  ["Mode of repayment", "How and when the loan is paid back, for example in instalments"],
+]
+
+[[card]]
+id = "eco-03-014"
+kind = "mcq"
+topic = "Terms of credit"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q18 · NCERT Econ ch.3"
+prompt = "Rohan takes a Rs 5 lakh bank loan at 12% interest to buy a house and must submit the house papers and salary records to the bank. What is this called?"
+options = ["Interest rate", "Collateral", "Principal amount", "Instalments"]
+correct = "b"
+
+[[card]]
+id = "eco-03-015"
+kind = "short"
+topic = "Terms of credit"
+origin = "novel"
+ref = "NCERT Econ ch.3"
+marks = 3
+prompt = "What is collateral, and why do lenders ask for it?"
+answer = """
+- Collateral is an asset the borrower owns, such as land, a building, a vehicle, livestock or bank deposits, used as a guarantee to the lender until the loan is repaid.
+- If the borrower fails to repay, the lender can sell the asset to recover the money.
+- So it protects the lender. But poor people who lack assets cannot offer collateral and are often denied bank loans.
+"""
+points = [
+  "Asset owned by borrower: land, building, livestock",
+  "Guarantee until repayment; lender can sell it",
+  "Poor without assets are denied loans",
+]
+
+# ── Formal vs informal ──────────────────────────────────────────────────────
+
+[[card]]
+id = "eco-03-016"
+kind = "long"
+topic = "Formal and informal credit"
+origin = "novel"
+ref = "NCERT Econ ch.3 · Formal sector credit in India"
+marks = 5
+prompt = "Distinguish between formal and informal sources of credit."
+answer = """
+- Formal sources are banks and cooperatives. Informal sources are moneylenders, traders, employers, relatives and friends.
+- The Reserve Bank of India supervises formal lenders. It makes banks keep a minimum cash balance, checks that they lend to small cultivators, small-scale industries and small borrowers, and requires periodic reports on lending and interest rates.
+- No organisation supervises informal lenders. They lend at any interest rate and may use unfair means to recover money.
+- Informal lenders charge much higher interest, so a larger part of the borrower's earnings goes to repayment, and it can lead to a debt trap.
+- Formal loans need collateral and documentation, which the poor often lack, so they depend on informal credit.
+"""
+points = [
+  "Formal: banks, cooperatives. Informal: moneylenders, traders, relatives",
+  "RBI supervises formal lenders",
+  "Informal lenders unregulated; unfair recovery",
+  "Informal interest much higher; debt trap",
+  "Formal needs collateral; poor excluded",
+]
+
+[[card]]
+id = "eco-03-017"
+kind = "short"
+topic = "Formal and informal credit"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q33A · NCERT Econ ch.3"
+marks = 5
+prompt = "A farmer borrows from a moneylender at a high rate of interest. Unable to pay the interest, he borrows from a landlord to pay it. State the consequences he may face."
+answer = """
+- He falls into a debt trap: each new loan to repay the earlier one adds more interest, so his total debt keeps rising.
+- A large part of his earnings goes on repayment, leaving little for his family's needs or for investing in the next crop.
+- He may be forced to sell or mortgage his land or other assets, or work on the lender's land at low wages to settle the debt.
+- Informal lenders are unregulated and may use unfair or coercive means to recover the money.
+- His income and standard of living fall, and he may be trapped in poverty for years.
+"""
+points = [
+  "Debt trap: rising debt",
+  "Earnings go on repayment",
+  "Loss of land and assets",
+  "Coercion by unregulated lenders",
+  "Persistent poverty",
+]
+
+[[card]]
+id = "eco-03-018"
+kind = "short"
+topic = "Formal and informal credit"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q36 · NCERT Econ ch.3"
+marks = 3
+prompt = "‘Expanding access to formal-sector loans is important, but it is equally critical that these loans reach all people.’ Justify."
+answer = """
+- Formal loans are cheaper than informal ones. Cheap, affordable credit raises incomes and lets people invest in crops, businesses and education, which drives development.
+- At present, rich urban households get most formal credit, while poor households depend heavily on costly informal lenders.
+- Unless banks and cooperatives lend to the poor, especially in rural areas, the benefits go only to the well-off and inequality grows. So formal credit must be expanded and shared fairly.
+"""
+points = [
+  "Formal credit is cheaper and aids development",
+  "Rich get most formal credit; poor rely on informal",
+  "Equal access reduces inequality",
+]
+
+[[card]]
+id = "eco-03-019"
+kind = "ar"
+topic = "Formal and informal credit"
+origin = "novel"
+ref = "NCERT Econ ch.3"
+assertion = "Poor households depend heavily on informal sources of credit."
+reason = "Banks are not present everywhere, and getting a bank loan requires collateral and documentation that the poor lack."
+correct = "a"
+
+[[card]]
+id = "eco-03-020"
+kind = "flash"
+topic = "Formal and informal credit"
+origin = "novel"
+ref = "NCERT Econ ch.3"
+prompt = "How does the RBI supervise formal sources of loans?"
+answer = "It makes banks maintain a minimum cash balance out of deposits, monitors that banks lend not just to profit-making businesses but also to small cultivators, small-scale industries and small borrowers, and requires periodic information on lending, to whom, and at what interest rates."
+
+# ── SHGs ───────────────────────────────────────────────────────────────────
+
+[[card]]
+id = "eco-03-021"
+kind = "long"
+topic = "Self-help groups"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q33A · SQP 2023-24 Q33B · SQP 2022-23 Q33 · NCERT Econ ch.3"
+marks = 5
+prompt = "Explain the role of Self-Help Groups (SHGs) in rural society, especially for women."
+answer = """
+- An SHG has 15–20 members, usually women from one neighbourhood, who meet and save regularly. Members can take small loans from the group at lower interest than moneylenders charge.
+- After a year or two of regular saving, the group becomes eligible for a bank loan in its name, without collateral, to create self-employment (for example, a food store, sewing, or livestock).
+- The group decides savings and loan activities, terms, and interest, and is collectively responsible for repayment. Peer pressure ensures repayment; any default is followed up by members.
+- This helps borrowers overcome the lack of collateral and frees them from informal lenders.
+- SHGs make women financially self-reliant, and regular meetings provide a platform to discuss social issues like health, nutrition and domestic violence. They empower women and help reduce poverty.
+"""
+points = [
+  "15–20 members pool savings",
+  "Small loans at lower interest",
+  "Bank loan without collateral after 1–2 years",
+  "Group decides and is responsible for repayment",
+  "Women self-reliant; platform for social issues",
+]
+
+[[card]]
+id = "eco-03-022"
+kind = "flash"
+topic = "Self-help groups"
+origin = "novel"
+ref = "NCERT Econ ch.3 · Grameen Bank box"
+prompt = "What is the Grameen Bank of Bangladesh known for?"
+answer = "Founded by Professor Muhammad Yunus, it lends to the rural poor, mostly women, at reasonable rates without collateral, and has a very high repayment record. Yunus and the bank received the Nobel Peace Prize in 2006."
+
+[[card]]
+id = "eco-03-023"
+kind = "mcq"
+topic = "Self-help groups"
+origin = "novel"
+ref = "NCERT Econ ch.3"
+prompt = "Who is responsible for repaying a bank loan taken by an SHG?"
+options = [
+  "The individual member who uses it",
+  "The group collectively",
+  "The local government",
+  "The bank's guarantor",
+]
+correct = "b"
+
+[[card]]
+id = "eco-03-024"
+kind = "ar"
+topic = "Self-help groups"
+origin = "novel"
+ref = "NCERT Econ ch.3"
+assertion = "SHGs help borrowers overcome the problem of lack of collateral."
+reason = "Banks lend to the SHG as a group, and the group takes responsibility for repayment."
+correct = "a"
+
+[[card]]
+id = "eco-03-025"
+kind = "short"
+topic = "Credit"
+origin = "novel"
+ref = "NCERT Econ ch.3"
+marks = 3
+prompt = "Why is cheap and affordable credit crucial for a country's development?"
+answer = """
+- Credit lets farmers and businesses buy inputs, expand production and create jobs, raising incomes.
+- High-cost credit means most earnings go to repaying interest, leaving little for investment; it can cause debt traps.
+- Cheap credit lets more people, especially the poor, start small businesses and escape dependence on moneylenders, leading to inclusive growth.
+"""
+points = [
+  "Funds production and employment",
+  "Costly credit eats earnings; debt traps",
+  "Cheap credit enables inclusive growth",
+]

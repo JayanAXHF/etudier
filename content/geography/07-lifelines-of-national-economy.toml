@@ -1,0 +1,254 @@
+[chapter]
+subject = "geography"
+number = 7
+title = "Lifelines of National Economy"
+source = "NCERT Contemporary India II, ch. 7 (jess107.pdf)"
+syllabus = "Board exam: map pointing only (major sea ports, international airports). The rest of the chapter is internal (interdisciplinary project with Economics ch. 4). Those cards are marked internal."
+
+# ═══ BOARD: MAP WORK ════════════════════════════════════════════════════════
+
+[[card]]
+id = "geo-07-001"
+kind = "match"
+topic = "Map: sea ports (west coast)"
+origin = "novel"
+ref = "CBSE map list 2025-26 · NCERT p.77"
+prompt = "Match the west-coast major port with its state."
+pairs = [
+  ["Kandla (Deendayal)", "Gujarat"],
+  ["Mumbai", "Maharashtra"],
+  ["Marmagao", "Goa"],
+  ["New Mangalore", "Karnataka"],
+  ["Kochi", "Kerala"],
+]
+
+[[card]]
+id = "geo-07-002"
+kind = "match"
+topic = "Map: sea ports (east coast)"
+origin = "sample-paper"
+ref = "CBSE map list 2025-26 · SQP 2024-25 Q37b · NCERT p.77–78"
+prompt = "Match the east-coast major port with its state."
+pairs = [
+  ["Tuticorin (V.O. Chidambaranar)", "Tamil Nadu"],
+  ["Visakhapatnam", "Andhra Pradesh"],
+  ["Paradip", "Odisha"],
+  ["Haldia", "West Bengal"],
+]
+
+[[card]]
+id = "geo-07-003"
+kind = "chrono"
+topic = "Map: sea ports"
+origin = "novel"
+ref = "CBSE map list 2025-26"
+prompt = "Order these map-list ports from north to south along the WEST coast."
+items = ["Kandla", "Mumbai", "Marmagao", "New Mangalore", "Kochi"]
+
+[[card]]
+id = "geo-07-004"
+kind = "chrono"
+topic = "Map: sea ports"
+origin = "novel"
+ref = "CBSE map list 2025-26"
+prompt = "Order these map-list ports from south to north along the EAST coast."
+items = ["Tuticorin", "Chennai", "Visakhapatnam", "Paradip", "Haldia"]
+
+[[card]]
+id = "geo-07-005"
+kind = "match"
+topic = "Map: international airports"
+origin = "sample-paper"
+ref = "CBSE map list 2025-26 · SQP 2025-26 Q19"
+prompt = "Match the international airport with its city."
+pairs = [
+  ["Raja Sansi (Sri Guru Ram Das Ji)", "Amritsar"],
+  ["Indira Gandhi", "Delhi"],
+  ["Chhatrapati Shivaji", "Mumbai"],
+  ["Meenambakkam", "Chennai"],
+  ["Netaji Subhash Chandra Bose", "Kolkata"],
+  ["Rajiv Gandhi", "Hyderabad"],
+]
+
+[[card]]
+id = "geo-07-006"
+kind = "mcq"
+topic = "Map: international airports"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q19 · map list"
+prompt = "Which international airport on the CBSE map list is in Tamil Nadu?"
+options = ["Meenambakkam", "Rajiv Gandhi", "Raja Sansi", "Netaji Subhash Chandra Bose"]
+correct = "a"
+
+[[card]]
+id = "geo-07-007"
+kind = "mcq"
+topic = "Map: sea ports"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q37b · SQP 2025-26 Q19"
+prompt = "Which map-list major sea port is in West Bengal?"
+options = ["Haldia", "Paradip", "Visakhapatnam", "Tuticorin"]
+correct = "a"
+
+[[card]]
+id = "geo-07-008"
+kind = "mcq"
+topic = "Map: sea ports"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q37b · map list"
+prompt = "Which major port lies at the entrance of a lagoon in Kerala?"
+options = ["Kochi", "New Mangalore", "Marmagao", "Tuticorin"]
+correct = "a"
+
+# ═══ INTERNAL ═══════════════════════════════════════════════════════════════
+
+[[card]]
+id = "geo-07-009"
+kind = "match"
+topic = "Sea ports"
+origin = "novel"
+ref = "NCERT p.77–78"
+assessment = "internal"
+prompt = "Match the port with its distinguishing feature."
+pairs = [
+  ["Kandla", "First port after Independence; tidal port, replaced the loss of Karachi"],
+  ["Marmagao", "Premier iron ore exporting port (about 50% of exports)"],
+  ["Visakhapatnam", "Deepest landlocked, well-protected port"],
+  ["Kolkata", "Inland riverine tidal port needing constant dredging of the Hooghly"],
+  ["New Mangalore", "Exports iron ore concentrates from Kudremukh"],
+]
+
+[[card]]
+id = "geo-07-010"
+kind = "short"
+topic = "Roadways"
+origin = "ncert-exercise"
+ref = "NCERT p.72"
+assessment = "internal"
+marks = 3
+prompt = "Why is road transport growing in importance compared to rail transport?"
+answer = """
+- Roads cost much less to build than railway lines, and they can cross dissected, undulating terrain and steeper gradients, even the Himalayas.
+- Road transport is economical for a few people and smaller amounts of goods over short distances.
+- Roads give door-to-door service, reducing loading and unloading costs, and act as feeders to railway stations, airports and sea ports.
+"""
+points = [
+  "Cheaper to build; cross difficult terrain",
+  "Economical for small loads over short distances",
+  "Door-to-door; feeder to other modes",
+]
+
+[[card]]
+id = "geo-07-011"
+kind = "flash"
+topic = "Roadways"
+origin = "novel"
+ref = "NCERT p.72"
+assessment = "internal"
+prompt = "What is the Golden Quadrilateral, and what are the two corridors?"
+answer = "Six-lane super highways linking Delhi, Kolkata, Chennai and Mumbai, implemented by NHAI to cut time and distance between mega cities. The North-South corridor links Srinagar to Kanniyakumari; the East-West corridor links Silchar to Porbandar."
+
+[[card]]
+id = "geo-07-012"
+kind = "flash"
+topic = "Roadways"
+origin = "novel"
+ref = "NCERT p.73"
+assessment = "internal"
+prompt = "What does the Border Roads Organisation do?"
+answer = "Set up in 1960, it builds and maintains strategic roads in the northern and north-eastern border areas, improving access in difficult terrain. It built the Atal Tunnel (9.02 km), linking Manali to Lahul-Spiti year-round."
+
+[[card]]
+id = "geo-07-013"
+kind = "short"
+topic = "Railways"
+origin = "novel"
+ref = "NCERT p.74–75"
+assessment = "internal"
+marks = 3
+prompt = "How have physiographic factors influenced the distribution of railways in India?"
+answer = """
+- The northern plains, with level land, dense population and rich agriculture, are most favourable, though wide rivers need bridges.
+- In the peninsula, lines run through low hills, gaps or tunnels. The Sahyadri can be crossed only through gaps or ghats; the Konkan Railway faces track sinking and landslides.
+- The Himalayas (high relief, sparse population), the sandy plains of Rajasthan, the swamps of Gujarat, and the forests of MP, Chhattisgarh, Odisha and Jharkhand are unfavourable.
+"""
+points = [
+  "Northern plains favourable",
+  "Peninsula: gaps, ghats, tunnels",
+  "Himalayas, deserts, swamps, forests unfavourable",
+]
+
+[[card]]
+id = "geo-07-014"
+kind = "short"
+topic = "Pipelines"
+origin = "novel"
+ref = "NCERT p.75"
+assessment = "internal"
+marks = 3
+prompt = "Explain the merits of pipeline transport and name India's three main pipeline networks."
+answer = """
+- Pipelines carry crude oil, petroleum products and gas (and solids as slurry) to refineries, fertiliser plants and power plants. They made inland refineries like Barauni, Mathura and Panipat possible.
+- Laying them costs a lot at first, but running costs are minimal, with no trans-shipment losses or delays.
+- Networks: upper Assam to Kanpur via Guwahati, Barauni and Prayagraj; Salaya (Gujarat) to Jalandhar via Viramgam, Mathura, Delhi and Sonipat; and the Hazira-Vijaipur-Jagdishpur gas pipeline.
+"""
+points = [
+  "Enable inland refineries and plants",
+  "High initial, low running cost; no losses",
+  "Assam-Kanpur, Salaya-Jalandhar, HVJ",
+]
+
+[[card]]
+id = "geo-07-015"
+kind = "match"
+topic = "Waterways"
+origin = "novel"
+ref = "NCERT p.76"
+assessment = "internal"
+prompt = "Match the National Waterway with its stretch."
+pairs = [
+  ["NW 1", "Ganga: Prayagraj to Haldia (1620 km)"],
+  ["NW 2", "Brahmaputra: Sadiya to Dhubri (891 km)"],
+  ["NW 3", "West Coast Canal, Kerala (205 km)"],
+]
+
+[[card]]
+id = "geo-07-016"
+kind = "ar"
+topic = "Waterways"
+origin = "novel"
+ref = "NCERT p.75–76"
+assessment = "internal"
+assertion = "Waterways are the cheapest means of transport."
+reason = "They are fuel-efficient, environment-friendly, and suited to heavy and bulky goods."
+correct = "a"
+
+[[card]]
+id = "geo-07-017"
+kind = "flash"
+topic = "Airways"
+origin = "novel"
+ref = "NCERT p.78–79"
+assessment = "internal"
+prompt = "Why is air travel preferred in the north-eastern states?"
+answer = "The region has big rivers, dissected relief, dense forests, frequent floods and international frontiers, all of which make surface transport hard. Air transport covers such terrain with ease. Pawan Hans provides helicopter services to inaccessible areas, and UDAN promotes affordable regional flights."
+
+[[card]]
+id = "geo-07-018"
+kind = "flash"
+topic = "Trade"
+origin = "novel"
+ref = "NCERT p.76 · Trade section"
+assessment = "internal"
+prompt = "What is balance of trade? When is it favourable?"
+answer = "The difference between a country's exports and imports. It is favourable (a surplus) when exports are worth more than imports, and unfavourable (a deficit) when imports are worth more."
+
+[[card]]
+id = "geo-07-019"
+kind = "flash"
+topic = "Sea ports"
+origin = "novel"
+ref = "NCERT p.77"
+assessment = "internal"
+prompt = "How much of India's trade moves by sea?"
+answer = "95% by volume (68% by value). India has a coastline of about 11,099 km with 12 major and 200 notified non-major ports."

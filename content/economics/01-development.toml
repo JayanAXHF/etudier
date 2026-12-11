@@ -1,0 +1,331 @@
+[chapter]
+subject = "economics"
+number = 1
+title = "Development"
+source = "NCERT Understanding Economic Development, ch. 1 (jess201; written from the NCERT chapter, PDF not available locally)"
+
+[[card]]
+id = "eco-01-001"
+kind = "short"
+topic = "Development goals"
+origin = "novel"
+ref = "NCERT Econ ch.1 · What development promises"
+marks = 3
+prompt = "Why do different persons have different notions of development? Give examples."
+answer = """
+- People have different life situations, so their aspirations differ. Each seeks what is most important to them.
+- A landless rural labourer wants more days of work and better wages, local schools for children, and no social discrimination. A prosperous Punjab farmer wants assured high prices for crops and the ability to settle children abroad. An urban unemployed youth wants a good job.
+- Goals can even conflict. An industrialist may want more dams for electricity, but dams may submerge land and displace tribal people, so what is development for one may be destructive for another.
+"""
+points = [
+  "Different life situations, different aspirations",
+  "Examples: landless labourer, rich farmer, urban youth",
+  "Goals can conflict (dam vs displaced people)",
+]
+
+[[card]]
+id = "eco-01-002"
+kind = "short"
+topic = "Income and other goals"
+origin = "novel"
+ref = "NCERT Econ ch.1 · Income and other goals"
+marks = 3
+prompt = "‘Besides income, people also seek other things as development goals.’ Explain."
+answer = """
+- People want regular work, better wages and decent prices for crops, which means more income.
+- They also want non-material things: equal treatment, freedom, security, and respect from others. They resent discrimination.
+- For example, a woman with a job may gain dignity and self-confidence. If women feel unsafe, they cannot take up jobs outside the home. So the quality of life depends on non-material things too.
+"""
+points = [
+  "Income is one important goal",
+  "Equal treatment, freedom, security, respect",
+  "Example: safety and dignity for working women",
+]
+
+[[card]]
+id = "eco-01-003"
+kind = "ar"
+topic = "Development goals"
+origin = "novel"
+ref = "NCERT Econ ch.1"
+assertion = "Development for one person may be destructive for another."
+reason = "People can have conflicting development goals, such as an industrialist wanting more dams while tribals fear displacement."
+correct = "a"
+
+# ── National development ────────────────────────────────────────────────────
+
+[[card]]
+id = "eco-01-004"
+kind = "flash"
+topic = "National development"
+origin = "novel"
+ref = "NCERT Econ ch.1 · National development"
+prompt = "What is per capita income?"
+answer = "The total income of the country divided by its total population. It is also called average income."
+
+[[card]]
+id = "eco-01-005"
+kind = "short"
+topic = "National development"
+origin = "novel"
+ref = "NCERT Econ ch.1 · How to compare countries"
+marks = 3
+prompt = "Why is average (per capita) income used instead of total income to compare countries? What is its limitation?"
+answer = """
+- Countries have different populations, so total income does not tell us what an average person is likely to earn. Per capita income gives a basis for comparison.
+- The World Bank uses it in its World Development Report to classify countries.
+- Limitation: average income hides disparities. Two countries with the same average may have very different distributions; in one, most people may be poor while a few are very rich.
+"""
+points = [
+  "Populations differ, so total income misleads",
+  "Average income used by the World Bank",
+  "Averages hide inequality in distribution",
+]
+
+[[card]]
+id = "eco-01-006"
+kind = "case"
+topic = "National development"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q36 · NCERT Econ ch.1"
+title = "Per capita income"
+passage = """
+For comparison between countries, total income is not such a useful measure. Since countries have different populations, comparing total income will not tell us what an average person is likely to earn. Hence, we compare the average income which is the total income of the country divided by its total population. The average income is also called per capita income. In World Development Reports, brought out by the World Bank, this criterion is used in classifying countries. Countries with per capita income of US$ 49,300 per annum and above in 2019 are called high income or rich countries and those with per capita income of US$ 2500 or less are called low-income countries. The rich countries, excluding countries of the Middle East and certain other small countries, are generally called developed countries.
+"""
+[[card.sub]]
+prompt = "Explain the significance of per capita income."
+answer = "It shows what an average person in a country is likely to earn. It allows countries with different populations to be compared, and is used by the World Bank to classify countries as rich or low-income."
+points = ["Average earning of a person", "Basis for comparing and classifying countries"]
+marks = 2
+[[card.sub]]
+prompt = "How are countries classified on the basis of per capita income, and who classifies them?"
+answer = "The World Bank, in its World Development Report. Countries with US$ 49,300 per annum and above (2019) are high-income or rich; those with US$ 2,500 or less are low-income. India is in the low-middle income group."
+points = ["World Bank, World Development Report", "High income ≥ $49,300; low income ≤ $2,500"]
+marks = 2
+
+[[card]]
+id = "eco-01-007"
+kind = "mcq"
+topic = "National development"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q30 · NCERT Econ ch.1"
+prompt = "What can be inferred about the limitations of using per capita income to compare well-being across countries?"
+options = [
+  "It shows how equally or unequally income is distributed",
+  "Per capita income is the only measure needed to understand development",
+  "It gives a basic idea of economic well-being but hides income inequality",
+  "It only reflects industrial growth and ignores other factors",
+]
+correct = "c"
+
+# ── Beyond income ───────────────────────────────────────────────────────────
+
+[[card]]
+id = "eco-01-008"
+kind = "match"
+topic = "Indicators"
+origin = "novel"
+ref = "NCERT Econ ch.1 · Income and other criteria"
+prompt = "Match the development indicator with its definition."
+pairs = [
+  ["Infant mortality rate", "Children dying before age one per 1,000 live births in a year"],
+  ["Literacy rate", "Proportion of literate population aged 7 and above"],
+  ["Net attendance ratio", "Children aged 14–15 attending school as a % of all children that age"],
+  ["Life expectancy at birth", "Average expected length of life of a person at birth"],
+]
+
+[[card]]
+id = "eco-01-009"
+kind = "mcq"
+topic = "Indicators"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q14 · NCERT Econ ch.1"
+prompt = "Haryana: per capita income Rs 2,36,147, IMR 30, literacy 82%, net attendance ratio 61. Kerala: Rs 2,04,105, IMR 7, literacy 94%, NAR 83. Bihar: Rs 40,982, IMR 32, literacy 62%, NAR 43. Children of which state attained the maximum elementary school education?"
+options = ["Haryana", "Bihar", "Haryana and Kerala both", "Kerala"]
+correct = "d"
+
+[[card]]
+id = "eco-01-010"
+kind = "mcq"
+topic = "Indicators"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q3 · NCERT Econ ch.1"
+prompt = "State A has an infant mortality rate of 30 and literacy of 82%. State B has an IMR of 7 and literacy of 94%. Why does state B have a low infant mortality rate?"
+options = [
+  "It has high per capita income",
+  "It has better infrastructure than state A",
+  "It has good teachers and schools",
+  "It has health care and education for all",
+]
+correct = "d"
+
+[[card]]
+id = "eco-01-011"
+kind = "short"
+topic = "Public facilities"
+origin = "novel"
+ref = "NCERT Econ ch.1 · Public facilities"
+marks = 3
+prompt = "Why is money in your pocket not enough to buy all the goods and services needed to live well? Give the role of public facilities."
+answer = """
+- Income cannot buy a pollution-free environment, unadulterated medicines, or protection from infectious diseases, unless the whole community takes preventive steps.
+- Many important goods and services are best provided collectively: security, schools, health centres, clean water.
+- Kerala has a low infant mortality rate because it provides adequate basic health and educational facilities. Where the public distribution system works well, as in some states, people's health and nutrition are better.
+"""
+points = [
+  "Money cannot buy a clean environment or safe medicines",
+  "Collective provision is cheaper and better",
+  "Kerala: public health and education lower IMR",
+  "Working PDS improves nutrition",
+]
+
+[[card]]
+id = "eco-01-012"
+kind = "ar"
+topic = "Public facilities"
+origin = "novel"
+ref = "NCERT Econ ch.1"
+assertion = "Kerala has a lower infant mortality rate than Haryana despite a lower per capita income."
+reason = "Kerala provides adequate basic health and educational facilities to its people."
+correct = "a"
+
+[[card]]
+id = "eco-01-013"
+kind = "case"
+topic = "Human development"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q36 · NCERT Econ ch.1"
+title = "Human Development Report"
+passage = """
+Once it is realised that even though the level of income is important, yet it is an inadequate measure of the level of development, we begin to think of other criteria. Health and education indicators, such as the ones we used in comparison of Kerala and Punjab, are among them. Over the past decade or so, health and education indicators have come to be widely used along with income as a measure of development. For instance, the Human Development Report published by UNDP compares countries based on the educational levels of the people, their health status and per capita income.
+"""
+[[card.sub]]
+prompt = "On what basis does the UNDP compare countries on human development?"
+answer = "Educational levels of the people, their health status, and per capita income."
+marks = 1
+[[card.sub]]
+prompt = "Explain human development briefly."
+answer = "Development measured not by income alone but by people's well-being: their health (life expectancy), education (literacy, enrolment) and standard of living. It widens people's choices and capabilities."
+points = ["Beyond income", "Health, education, living standard"]
+marks = 2
+[[card.sub]]
+prompt = "Mention other aspects that should be considered in measuring human development."
+answer = "Equality and freedom, security, dignity and respect, gender equality, a clean environment, and sustainability of resources."
+marks = 1
+
+[[card]]
+id = "eco-01-014"
+kind = "flash"
+topic = "Human development"
+origin = "novel"
+ref = "NCERT Econ ch.1 · HDR"
+prompt = "Which organisation publishes the Human Development Report, and what three things does the HDI combine?"
+answer = "UNDP (United Nations Development Programme). It combines health (life expectancy), education (educational levels) and per capita income."
+
+[[card]]
+id = "eco-01-015"
+kind = "mcq"
+topic = "Human development"
+origin = "novel"
+ref = "NCERT Econ ch.1"
+prompt = "Which of these is NOT a criterion in the UNDP's Human Development Index?"
+options = ["Life expectancy", "Educational levels", "Per capita income", "Size of armed forces"]
+correct = "d"
+
+[[card]]
+id = "eco-01-016"
+kind = "mcq"
+topic = "Indicators"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q15 · NCERT Econ ch.1"
+prompt = "In rural Uttar Pradesh, 82% of girls aged 10–14 attend school. What percentage of girls are NOT attending school?"
+options = ["81%", "61%", "69%", "18%"]
+correct = "d"
+
+[[card]]
+id = "eco-01-017"
+kind = "flash"
+topic = "Indicators"
+origin = "novel"
+ref = "NCERT Econ ch.1 · BMI box"
+prompt = "How is Body Mass Index (BMI) calculated, and what do the values mean?"
+answer = "Weight in kg divided by the square of height in metres. Below 18.5 means undernourished; above 25 means overweight."
+
+# ── Sustainability ──────────────────────────────────────────────────────────
+
+[[card]]
+id = "eco-01-018"
+kind = "short"
+topic = "Sustainability"
+origin = "novel"
+ref = "NCERT Econ ch.1 · Sustainability of development"
+marks = 3
+prompt = "Why is the issue of sustainability important for development?"
+answer = """
+- Present levels of development may not be sustainable for future generations if resources are over-used.
+- Groundwater is renewable but is being overused in many parts of India, nearly a third of the country, faster than it is recharged. Crude oil and other non-renewable resources will be exhausted.
+- Environmental degradation does not respect national boundaries. So development must meet present needs without compromising the needs of future generations.
+"""
+points = [
+  "Overuse threatens future generations",
+  "Groundwater overuse",
+  "Non-renewable resources like oil will run out",
+  "Environmental damage crosses borders",
+]
+
+[[card]]
+id = "eco-01-019"
+kind = "ar"
+topic = "Sustainability"
+origin = "novel"
+ref = "NCERT Econ ch.1"
+assertion = "Groundwater, though renewable, can be overused."
+reason = "If it is used faster than it is replenished by rain, it gets depleted."
+correct = "a"
+
+[[card]]
+id = "eco-01-020"
+kind = "long"
+topic = "Development"
+origin = "novel"
+ref = "NCERT Econ ch.1 · Exercises"
+marks = 5
+prompt = "‘Income is an important but inadequate measure of development.’ Explain."
+answer = """
+- Income shows what people can buy and is used by the World Bank to classify countries.
+- But averages hide disparities. A country can have a high average income while most people remain poor.
+- Many needs cannot be bought with money: a pollution-free environment, safety, unadulterated medicines, freedom, respect.
+- Health and education indicators matter. Kerala has a lower per capita income than Haryana but a much lower IMR and higher literacy and attendance, thanks to public facilities.
+- So the UNDP's Human Development Report uses health, education and income. Sri Lanka ranks higher than India on HDI despite similar incomes. Sustainability for future generations also matters.
+"""
+points = [
+  "Income used by the World Bank",
+  "Averages hide inequality",
+  "Money cannot buy everything",
+  "Kerala vs Haryana: health and education",
+  "HDI uses health, education, income",
+]
+
+[[card]]
+id = "eco-01-021"
+kind = "mcq"
+topic = "Development goals"
+origin = "novel"
+ref = "NCERT Econ ch.1"
+prompt = "Which development goal is most likely for a landless rural labourer?"
+options = [
+  "Assured high prices for crops",
+  "More days of work and better wages",
+  "Settling children abroad",
+  "More dams for electricity",
+]
+correct = "b"
+
+[[card]]
+id = "eco-01-022"
+kind = "flash"
+topic = "National development"
+origin = "novel"
+ref = "NCERT Econ ch.1"
+prompt = "What are ‘developed countries’ according to the World Bank's classification?"
+answer = "Rich, high-income countries, excluding countries of the Middle East and certain other small countries."

@@ -1,0 +1,737 @@
+[chapter]
+subject = "history"
+number = 4
+title = "The Age of Industrialisation"
+source = "NCERT India and the Contemporary World II, ch. 4 (jess304.pdf)"
+assessment = "internal"
+syllabus = "Periodic Assessment only. Not assessed in the board exam (CBSE 2025-26)."
+
+# ── Proto-industrialisation ─────────────────────────────────────────────────
+
+[[card]]
+id = "hist-04-001"
+kind = "short"
+topic = "Proto-industrialisation"
+origin = "ncert-exercise"
+ref = "NCERT p.102 Q3 · p.81"
+marks = 3
+prompt = "Explain what is meant by proto-industrialisation."
+answer = """
+- It was the phase of industrialisation before factories: large-scale industrial production for an international market that was not based in factories.
+- Merchants from towns gave advances to peasants and artisans in the countryside to produce goods for them.
+- Production happened within family farms and households, under merchant control. It was part of a network of commercial exchanges.
+"""
+points = [
+  "Early phase before factories",
+  "Large-scale production for international markets",
+  "Merchants gave advances to rural peasants and artisans",
+  "Household-based production controlled by merchants",
+]
+
+[[card]]
+id = "hist-04-002"
+kind = "short"
+topic = "Proto-industrialisation"
+origin = "ncert-exercise"
+ref = "NCERT p.102 Q1(b) · p.81"
+marks = 3
+prompt = "Why did merchants from towns in 17th-century Europe begin employing peasants and artisans in the villages?"
+answer = """
+- World trade expanded and colonies were acquired, so the demand for goods grew.
+- Merchants could not expand production in towns because powerful urban crafts and trade guilds controlled production, regulated prices and competition, and restricted new entrants. Rulers also gave guilds monopoly rights.
+- In the countryside, open fields were disappearing and commons were being enclosed. Poor peasants and cottagers needed new sources of income and eagerly accepted merchants' advances.
+"""
+points = [
+  "Growing demand from world trade and colonies",
+  "Town guilds restricted entry and held monopolies",
+  "Enclosure of commons left peasants needing income",
+  "Peasants eagerly accepted advances",
+]
+
+[[card]]
+id = "hist-04-003"
+kind = "flash"
+topic = "Proto-industrialisation"
+origin = "novel"
+ref = "NCERT p.81"
+prompt = "What were guilds?"
+answer = "Associations of producers that trained craftspeople, maintained control over production, regulated competition and prices, and restricted the entry of new people into the trade. Rulers granted guilds monopoly rights over specific products."
+
+[[card]]
+id = "hist-04-004"
+kind = "ar"
+topic = "Proto-industrialisation"
+origin = "novel"
+ref = "NCERT p.81–82"
+assertion = "Peasant households eagerly agreed to produce goods for merchants under the proto-industrial system."
+reason = "It let them stay in the countryside, supplement their shrinking income from cultivation, and make fuller use of family labour."
+correct = "a"
+
+[[card]]
+id = "hist-04-005"
+kind = "chrono"
+topic = "Proto-industrialisation"
+origin = "novel"
+ref = "NCERT p.82"
+prompt = "Put the stages of the English merchant clothier's production chain in order."
+items = [
+  "Wool bought from a wool stapler",
+  "Spinners spin the yarn",
+  "Weavers weave the cloth",
+  "Fullers gather the cloth",
+  "Dyers colour it",
+  "Finishing in London; export merchant sells it",
+]
+
+[[card]]
+id = "hist-04-006"
+kind = "match"
+topic = "Key terms"
+origin = "novel"
+ref = "NCERT p.81–82 (New words)"
+prompt = "Match each term with its meaning."
+pairs = [
+  ["Stapler", "Sorts wool according to its fibre"],
+  ["Fuller", "Gathers cloth by pleating"],
+  ["Carding", "Preparing fibres such as cotton or wool before spinning"],
+  ["Proto", "The first or early form"],
+]
+
+# ── Factories in Britain ─────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-04-007"
+kind = "short"
+topic = "Coming of the factory"
+origin = "novel"
+ref = "NCERT p.82–83"
+marks = 3
+prompt = "What advantages did Richard Arkwright's cotton mill bring over countryside production?"
+answer = """
+- Costly new machines could be bought, set up and maintained in one place.
+- All processes were brought together under one roof and one management.
+- This allowed careful supervision of production, a watch over quality, and regulation of labour, all of which were hard when production was scattered in the countryside.
+"""
+points = [
+  "Costly machines housed and maintained in the mill",
+  "All processes under one roof and management",
+  "Supervision, quality control, regulation of labour",
+]
+
+[[card]]
+id = "hist-04-008"
+kind = "mcq"
+topic = "Coming of the factory"
+origin = "novel"
+ref = "NCERT p.82"
+prompt = "Britain's imports of raw cotton rose from 2.5 million pounds in 1760 to how much by 1787?"
+options = ["5 million pounds", "12 million pounds", "22 million pounds", "50 million pounds"]
+correct = "c"
+
+[[card]]
+id = "hist-04-009"
+kind = "long"
+topic = "Pace of change"
+origin = "novel"
+ref = "NCERT p.83–84"
+marks = 5
+prompt = "‘Industrialisation in Britain was not rapid or dramatic.’ Explain with four points."
+answer = """
+- Cotton led the first phase of industrialisation up to the 1840s, and iron and steel after that, driven by railways. By 1873, Britain's iron and steel exports (about £77 million) were double the value of its cotton exports.
+- New industries could not easily displace traditional ones. Even at the end of the 19th century, less than 20% of the workforce was in technologically advanced sectors, and much textile output came from domestic units.
+- Traditional industries grew through small, ordinary innovations: food processing, building, pottery, glass, tanning, furniture.
+- Technology spread slowly. It was expensive and broke down often, and repairs were costly. Watt's steam engine (patented 1781) found few buyers: there were only 321 steam engines in England by the early 1800s.
+- The typical mid-19th-century worker was a traditional craftsperson or labourer, not a machine operator.
+"""
+points = [
+  "Cotton led to the 1840s, then iron and steel",
+  "Less than 20% of workers in advanced sectors",
+  "Traditional industries grew via small innovations",
+  "Technology expensive, unreliable, slow to spread",
+  "Only 321 steam engines in early-1800s England",
+]
+
+[[card]]
+id = "hist-04-010"
+kind = "mcq"
+topic = "Pace of change"
+origin = "novel"
+ref = "NCERT p.84"
+prompt = "Who improved Newcomen's steam engine and patented the new model in 1781?"
+options = ["Richard Arkwright", "James Hargreaves", "James Watt", "Matthew Boulton"]
+correct = "c"
+explain = "Matthew Boulton, Watt's industrialist friend, manufactured it."
+
+[[card]]
+id = "hist-04-011"
+kind = "ar"
+topic = "Pace of change"
+origin = "novel"
+ref = "NCERT p.84"
+assertion = "Merchants and industrialists in Britain were cautious about using new technology."
+reason = "Machines were expensive, often broke down, cost a lot to repair, and were not as effective as their inventors claimed."
+correct = "a"
+
+# ── Hand labour ──────────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-04-012"
+kind = "long"
+topic = "Hand labour vs machines"
+origin = "ncert-exercise"
+ref = "NCERT p.102 Discuss Q1 · p.85–86"
+marks = 5
+prompt = "Why did some industrialists in 19th-century Europe prefer hand labour over machines?"
+answer = """
+- Labour was plentiful. Poor peasants and vagrants flocked to the cities, so wages were low and there was no labour shortage.
+- Machines needed large capital investment and replaced human labour, which industrialists did not need to do.
+- Many industries were seasonal (gas works, breweries, bookbinders, ports), so industrialists preferred hiring hands for the season.
+- Many products needed intricate designs and specific shapes that only human skill could produce. Mid-19th-century Britain made 500 varieties of hammers and 45 kinds of axes.
+- The Victorian upper classes preferred handmade goods as symbols of refinement and class. Machine-made goods were for export to the colonies.
+"""
+points = [
+  "Plentiful labour, low wages",
+  "Machines required large capital",
+  "Seasonal demand suited hand labour",
+  "Intricate, varied designs needed human skill",
+  "Upper classes preferred handmade goods",
+]
+
+[[card]]
+id = "hist-04-013"
+kind = "ar"
+topic = "Hand labour vs machines"
+origin = "novel"
+ref = "NCERT p.86"
+assertion = "Nineteenth-century American industrialists were keen on using mechanical power."
+reason = "America faced a shortage of labour, so machines helped minimise the need for human hands."
+correct = "a"
+
+[[card]]
+id = "hist-04-014"
+kind = "short"
+topic = "Life of workers"
+origin = "novel"
+ref = "NCERT p.86–87"
+marks = 3
+prompt = "Describe the life of workers in 19th-century Britain."
+answer = """
+- Abundant labour meant getting a job depended on networks of friends and kin. Many job-seekers waited weeks, sleeping under bridges, in Night Refuges, or in Poor Law Casual Wards.
+- Seasonal work meant long periods without work, after which the poor were back on the streets.
+- Wages rose somewhat, but real wages fell when prices rose, as during the Napoleonic War. Income depended on the number of days worked. About 10% of the urban population were extremely poor, and in slumps like the 1830s unemployment reached 35–75%.
+"""
+points = [
+  "Jobs depended on social networks",
+  "Long waits; night shelters",
+  "Seasonal unemployment",
+  "Real wages eroded by price rises",
+  "High poverty and unemployment in slumps",
+]
+
+[[card]]
+id = "hist-04-015"
+kind = "short"
+topic = "Spinning Jenny"
+origin = "ncert-exercise"
+ref = "NCERT p.102 Q1(a) · p.87–88"
+marks = 3
+prompt = "Why did women workers in Britain attack the Spinning Jenny?"
+answer = """
+- The Spinning Jenny (James Hargreaves, 1764) let one worker turn a single wheel to set many spindles in motion and spin several threads at once.
+- It speeded up spinning and reduced the demand for labour.
+- Women who survived on hand spinning feared losing their jobs, and unemployment was already widespread, so they attacked the new machines.
+"""
+points = [
+  "One wheel drives many spindles",
+  "Reduced labour demand",
+  "Fear of unemployment among hand spinners",
+]
+
+[[card]]
+id = "hist-04-016"
+kind = "flash"
+topic = "Spinning Jenny"
+origin = "novel"
+ref = "NCERT p.87"
+prompt = "Who devised the Spinning Jenny, and when?"
+answer = "James Hargreaves, in 1764."
+
+[[card]]
+id = "hist-04-017"
+kind = "flash"
+topic = "Life of workers"
+origin = "novel"
+ref = "NCERT p.88"
+prompt = "How did employment opportunities in British cities change after the 1840s?"
+answer = "Building activity intensified: roads were widened, railway stations and lines built, tunnels dug, drainage and sewers laid, and rivers embanked. Workers in transport doubled in the 1840s and doubled again over the next 30 years."
+
+# ── India: textiles ──────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-04-018"
+kind = "short"
+topic = "Indian textiles"
+origin = "novel"
+ref = "NCERT p.89"
+marks = 3
+prompt = "Describe India's pre-colonial textile export network."
+answer = """
+- Before machine industries, Indian silk and cotton goods dominated the international textile market, especially in finer varieties.
+- Armenian and Persian merchants took goods overland from Punjab to Afghanistan, eastern Persia and Central Asia. By sea, Surat linked India to Gulf and Red Sea ports, and Masulipatam and Hoogly to Southeast Asia.
+- Supply merchants gave advances to weavers and carried cloth to ports. There, brokers of the big shippers and export merchants negotiated prices.
+"""
+points = [
+  "India dominated fine textile trade",
+  "Overland routes via north-west to Central Asia",
+  "Ports: Surat, Masulipatam, Hoogly",
+  "Supply merchants and brokers linked weavers to exporters",
+]
+
+[[card]]
+id = "hist-04-019"
+kind = "short"
+topic = "Decline of Surat"
+origin = "ncert-exercise"
+ref = "NCERT p.102 Q1(c) · p.89–90"
+marks = 3
+prompt = "Why did the port of Surat decline by the end of the 18th century?"
+answer = """
+- European companies gained power, securing concessions from local courts and then monopoly rights to trade.
+- Exports through Surat (and Hoogly), the ports used by Indian merchants, fell dramatically. Credit dried up and local bankers went bankrupt.
+- Trade through Surat fell from Rs 16 million (late 17th century) to Rs 3 million by the 1740s. Trade shifted to Bombay and Calcutta, the new ports controlled by European companies.
+"""
+points = [
+  "European companies won concessions and monopolies",
+  "Exports fell; credit dried up; bankers went bankrupt",
+  "Rs 16 million to Rs 3 million",
+  "Shift to Bombay and Calcutta",
+]
+
+[[card]]
+id = "hist-04-020"
+kind = "mcq"
+topic = "Decline of Surat"
+origin = "novel"
+ref = "NCERT p.90"
+prompt = "The shift of trade from Surat and Hoogly to Bombay and Calcutta indicated:"
+options = [
+  "The decline of European trading companies",
+  "The growth of colonial power",
+  "The rise of Indian shipping",
+  "The end of the textile trade",
+]
+correct = "b"
+
+[[card]]
+id = "hist-04-021"
+kind = "long"
+topic = "Weavers and the Company"
+origin = "ncert-exercise"
+ref = "NCERT p.102 Discuss Q2 · p.90–92"
+marks = 5
+prompt = "How did the East India Company procure regular supplies of cotton and silk textiles from Indian weavers?"
+answer = """
+- After establishing political power in Bengal and the Carnatic (1760s–70s), it asserted a monopoly right to trade, to eliminate competition, control costs and ensure regular supplies.
+- It eliminated the existing traders and brokers and set up direct control over weavers through gomasthas, paid servants who supervised weavers, collected supplies and examined cloth quality.
+- It prevented Company weavers from dealing with other buyers through a system of advances. Weavers given loans for raw material had to hand over their cloth only to the gomastha.
+- Weavers leased out their land to weave full-time, with the whole family involved.
+- Gomasthas were arrogant outsiders who came with sepoys and peons and flogged weavers for delays. Prices were miserably low, and the loans tied weavers to the Company.
+"""
+points = [
+  "Monopoly right to trade",
+  "Eliminated traders and brokers",
+  "Appointed gomasthas to supervise weavers",
+  "System of advances tied weavers to the Company",
+  "Coercion and low prices",
+]
+
+[[card]]
+id = "hist-04-022"
+kind = "flash"
+topic = "Weavers and the Company"
+origin = "novel"
+ref = "NCERT p.91"
+prompt = "Who was a gomastha?"
+answer = "A paid servant appointed by the East India Company to supervise weavers, collect supplies and examine the quality of cloth."
+
+[[card]]
+id = "hist-04-023"
+kind = "short"
+topic = "Weavers and the Company"
+origin = "novel"
+ref = "NCERT p.91–92"
+marks = 3
+prompt = "How did weavers respond to the Company's new system of control?"
+answer = """
+- There were frequent clashes between weavers and gomasthas, who unlike the old supply merchants had no social ties to the village.
+- In many places in the Carnatic and Bengal, weavers deserted their villages and set up looms in other villages where they had family.
+- Elsewhere weavers revolted together with village traders. Over time many refused loans, closed their workshops and became agricultural labourers.
+"""
+points = [
+  "Clashes with gomasthas",
+  "Deserted villages and migrated",
+  "Revolted with village traders",
+  "Refused loans; became agricultural labourers",
+]
+
+[[card]]
+id = "hist-04-024"
+kind = "long"
+topic = "Manchester comes to India"
+origin = "novel"
+ref = "NCERT p.92–93"
+marks = 5
+prompt = "What problems did Indian cotton weavers face in the 19th century?"
+answer = """
+- Their export market collapsed. Britain imposed import duties to protect Manchester goods, and piece-goods fell from 33% of India's exports (1811–12) to 3% (1850–51).
+- Their local market shrank, glutted with cheap machine-made Manchester imports. Cotton piece-goods were over 31% of India's imports by 1850 and over 50% by the 1870s.
+- In the 1860s, the American Civil War cut off US cotton, so Britain turned to India. Raw cotton exports rose and prices shot up, and weavers were starved of supplies or had to buy at exorbitant prices.
+- By the end of the century, Indian factories also flooded the market with machine goods.
+- Reports from weaving regions told of decline and desolation. For example, the Koshtis of the Central Provinces emigrated to Berar as day labourers.
+"""
+points = [
+  "Export market collapsed under British tariffs",
+  "Local market flooded with cheap Manchester cloth",
+  "American Civil War raised raw cotton prices",
+  "Competition from Indian mills",
+  "Decline and desolation; weavers emigrated",
+]
+
+[[card]]
+id = "hist-04-025"
+kind = "mcq"
+topic = "Manchester comes to India"
+origin = "ncert-exercise"
+ref = "NCERT p.102 Q2(c) · p.92–93"
+prompt = "What was the effect of the American Civil War on India?"
+options = [
+  "Cotton exports from India fell",
+  "Raw cotton exports from India rose and its price shot up",
+  "Indian weavers got cheaper raw cotton",
+  "Manchester imports into India stopped",
+]
+correct = "b"
+explain = "The NCERT statement ‘The American Civil War resulted in the reduction of cotton exports from India’ is False."
+
+[[card]]
+id = "hist-04-026"
+kind = "flash"
+topic = "Manchester comes to India"
+origin = "novel"
+ref = "NCERT p.92"
+prompt = "Who was Henry Patullo, and what did he predict?"
+answer = "A Company official who said in 1772 that demand for Indian textiles could never fall, since no other nation produced goods of the same quality. He was proved wrong within decades."
+
+# ── Factories in India ───────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-04-027"
+kind = "chrono"
+topic = "Factories come up"
+origin = "novel"
+ref = "NCERT p.94–95"
+prompt = "Arrange the setting up of these industries in order."
+items = [
+  "First cotton mill in Bombay comes up",
+  "First jute mill in Bengal",
+  "Four Bombay mills at work with 94,000 spindles",
+  "First spinning and weaving mill of Madras begins production",
+  "J. N. Tata sets up iron and steel works at Jamshedpur",
+  "Seth Hukumchand sets up first Indian jute mill in Calcutta",
+]
+explain = "1854 → 1855 → 1862 → 1874 → 1912 → 1917."
+
+[[card]]
+id = "hist-04-028"
+kind = "match"
+topic = "Early entrepreneurs"
+origin = "novel"
+ref = "NCERT p.94–95"
+prompt = "Match the entrepreneur with the detail."
+pairs = [
+  ["Dwarkanath Tagore", "Set up six joint-stock companies in Bengal in the 1830s–40s"],
+  ["Dinshaw Petit and J. N. Tata", "Parsis of Bombay; wealth from China exports and raw cotton"],
+  ["Seth Hukumchand", "First Indian jute mill in Calcutta, 1917"],
+  ["Jamsetjee Jeejeebhoy", "Son of a Parsi weaver; forced to sell his ship fleet by the 1850s"],
+]
+
+[[card]]
+id = "hist-04-029"
+kind = "short"
+topic = "Early entrepreneurs"
+origin = "novel"
+ref = "NCERT p.94–95"
+marks = 3
+prompt = "Where did early Indian industrialists get their capital from?"
+answer = """
+- Many earned through the China trade, as junior partners in the opium trade: Dwarkanath Tagore, Dinshaw Petit, J. N. Tata, Seth Hukumchand, and G. D. Birla's father and grandfather.
+- Some, like the Parsis of Bombay, also profited from raw cotton shipments to England.
+- Others traded with Burma, the Middle East and East Africa, or were internal commercial groups that moved goods, banked money and financed traders.
+"""
+points = [
+  "China (opium) trade",
+  "Raw cotton shipments to England",
+  "Trade with Burma, Middle East, East Africa",
+  "Internal banking and trade networks",
+]
+
+[[card]]
+id = "hist-04-030"
+kind = "short"
+topic = "Early entrepreneurs"
+origin = "novel"
+ref = "NCERT p.95"
+marks = 3
+prompt = "How did colonial control limit Indian businessmen?"
+answer = """
+- They were barred from trading with Europe in manufactured goods and had to export mostly raw materials and food grains: raw cotton, opium, wheat and indigo.
+- They were gradually edged out of shipping.
+- Until WWI, European Managing Agencies (Bird Heiglers, Andrew Yule, Jardine Skinner) controlled much of industry. Indian financiers supplied capital while Europeans made the decisions, and Indians could not join European chambers of commerce.
+"""
+points = [
+  "Barred from trading manufactured goods with Europe",
+  "Edged out of shipping",
+  "European Managing Agencies took decisions",
+  "Excluded from European chambers of commerce",
+]
+
+[[card]]
+id = "hist-04-031"
+kind = "mcq"
+topic = "Early entrepreneurs"
+origin = "novel"
+ref = "NCERT p.95"
+prompt = "Which of these was NOT one of the three biggest European Managing Agencies in India?"
+options = ["Bird Heiglers & Co.", "Andrew Yule", "Jardine Skinner & Co.", "Tata & Sons"]
+correct = "d"
+
+[[card]]
+id = "hist-04-032"
+kind = "short"
+topic = "Workers"
+origin = "novel"
+ref = "NCERT p.95–96"
+marks = 3
+prompt = "Where did Indian factory workers come from, and what role did the jobber play?"
+answer = """
+- Most came from surrounding districts. Over 50% of Bombay cotton workers in 1911 came from Ratnagiri, and Kanpur mills drew from villages in Kanpur district. Some travelled far, like workers from the United Provinces to Bombay and Calcutta. Many moved between village and city for harvests and festivals.
+- Jobs were scarce, so industrialists used a jobber, usually an old trusted worker, to recruit. He brought people from his village, found them jobs, helped them settle and lent money in crises.
+- He became powerful, demanding money and gifts and controlling workers' lives.
+"""
+points = [
+  "Mostly from nearby districts (Ratnagiri for Bombay)",
+  "Workers moved between village and city",
+  "Jobber recruited from his village and helped settle",
+  "Jobber gained power; demanded money and gifts",
+]
+
+[[card]]
+id = "hist-04-033"
+kind = "mcq"
+topic = "Workers"
+origin = "novel"
+ref = "NCERT p.95"
+prompt = "The number of workers in Indian factories rose from 584,000 in 1901 to over how many by 1946?"
+options = ["1 million", "2.4 million", "5 million", "10 million"]
+correct = "b"
+
+# ── Peculiarities of growth ─────────────────────────────────────────────────
+
+[[card]]
+id = "hist-04-034"
+kind = "short"
+topic = "Peculiarities of growth"
+origin = "novel"
+ref = "NCERT p.97"
+marks = 3
+prompt = "Why did early Indian cotton mills produce coarse yarn rather than fabric, and why did they later shift to cloth?"
+answer = """
+- They avoided competing with Manchester goods in India. Yarn was not an important British import (only superior yarn was imported), so coarse yarn faced little competition. It was sold to Indian handloom weavers or exported to China.
+- From 1906, exports of yarn to China fell as Chinese and Japanese mills flooded that market.
+- With the Swadeshi movement mobilising boycott of foreign cloth and industrialists pressing for tariff protection, they shifted to cloth. Cotton piece-goods production doubled between 1900 and 1912.
+"""
+points = [
+  "Avoided competing with Manchester cloth",
+  "Yarn for handlooms and China",
+  "Yarn exports to China fell from 1906",
+  "Swadeshi boycott; shift to cloth (doubled 1900–1912)",
+]
+
+[[card]]
+id = "hist-04-035"
+kind = "long"
+topic = "First World War"
+origin = "ncert-exercise"
+ref = "NCERT p.102 Discuss Q4 · p.97–98"
+marks = 5
+prompt = "Why did industrial production in India increase during the First World War?"
+answer = """
+- British mills were busy with war production for the army, so Manchester imports into India declined.
+- Indian mills suddenly had a vast home market to supply.
+- As the war went on, Indian factories were called on to supply war needs: jute bags, cloth for army uniforms, tents, leather boots, horse and mule saddles and more.
+- New factories were set up, old ones ran multiple shifts, and more workers were employed for longer hours.
+- After the war, Manchester never recaptured its position. Britain could not compete with the US, Germany and Japan, so local industrialists captured the home market.
+"""
+points = [
+  "British mills busy with war production",
+  "Manchester imports declined",
+  "Vast home market for Indian mills",
+  "War supplies: jute bags, uniforms, tents, boots, saddles",
+  "New factories, multiple shifts",
+]
+
+[[card]]
+id = "hist-04-036"
+kind = "ar"
+topic = "First World War"
+origin = "novel"
+ref = "NCERT p.98"
+assertion = "After the First World War, Manchester could never recapture its old position in the Indian market."
+reason = "Unable to modernise and compete with the US, Germany and Japan, Britain's economy crumbled after the war."
+correct = "a"
+
+[[card]]
+id = "hist-04-037"
+kind = "flash"
+topic = "Small-scale industries"
+origin = "novel"
+ref = "NCERT p.98"
+prompt = "What share of India's industrial labour worked in registered factories in 1911 and 1931?"
+answer = "Only 5% in 1911 and 10% in 1931. The rest worked in small workshops and household units. About 67% of large industries (1911) were in Bengal and Bombay."
+
+[[card]]
+id = "hist-04-038"
+kind = "long"
+topic = "Small-scale industries"
+origin = "novel"
+ref = "NCERT p.98–99"
+marks = 5
+prompt = "How did handloom production expand in 20th-century India despite factory competition?"
+answer = """
+- Handloom cloth production almost trebled between 1900 and 1940.
+- Weavers adopted new technology that did not push up costs too much. By 1941 over 35% of handlooms had fly shuttles, and 70–80% in Travancore, Madras, Mysore, Cochin and Bengal. This raised productivity.
+- Weavers of finer varieties were better placed: demand from the well-to-do was stable even in famines (Banarasi and Baluchari saris). Demand for coarse cloth from the poor fluctuated.
+- Mills could not imitate specialised weaves: saris with woven borders, and Madras lungis and handkerchiefs.
+- Yet weavers lived hard lives with long hours and whole-family labour. They were integral to industrialisation, not remnants of the past.
+"""
+points = [
+  "Handloom output nearly trebled 1900–1940",
+  "Fly shuttle adoption raised productivity",
+  "Stable demand for fine cloth",
+  "Mills could not copy specialised weaves",
+  "Hard lives; integral to industrialisation",
+]
+
+[[card]]
+id = "hist-04-039"
+kind = "flash"
+topic = "Small-scale industries"
+origin = "novel"
+ref = "NCERT p.98 (New words)"
+prompt = "What is a fly shuttle?"
+answer = "A mechanical weaving device moved by ropes and pulleys that places the weft (horizontal threads) into the warp (vertical threads). It let weavers operate large looms and weave wide cloth."
+
+[[card]]
+id = "hist-04-040"
+kind = "ar"
+topic = "Small-scale industries"
+origin = "novel"
+ref = "NCERT p.99"
+assertion = "Weavers of coarse cloth were worse placed than weavers of fine cloth in surviving mill competition."
+reason = "Famines did not affect the sale of Banarasi or Baluchari saris."
+correct = "a"
+explain = "Coarse cloth was bought by the poor, whose demand collapsed in famines. The rich kept buying fine cloth, so demand for it was stable."
+
+# ── Market for goods ────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-04-041"
+kind = "long"
+topic = "Advertisements"
+origin = "novel"
+ref = "NCERT p.100–101"
+marks = 5
+prompt = "How did producers use advertisements to create markets for new products in India?"
+answer = """
+- Manchester cloth bundles carried labels showing the place of manufacture and company name as a mark of quality. ‘MADE IN MANCHESTER’ inspired confidence.
+- Labels carried images of Indian gods and goddesses (Kartika, Lakshmi, Saraswati, Krishna). This gave divine approval and made foreign goods seem familiar.
+- From the late 19th century, manufacturers printed calendars. Even people who could not read used them in tea shops and poor homes, so they saw the adverts daily.
+- Figures of emperors and nawabs (such as Maharaja Ranjit Singh) suggested royal approval of quality.
+- Indian manufacturers carried the nationalist swadeshi message: if you care for the nation, buy what Indians produce.
+"""
+points = [
+  "Labels: place of manufacture as quality mark",
+  "Images of gods: divine approval and familiarity",
+  "Calendars reached even non-literate people",
+  "Royal figures implied quality",
+  "Indian ads carried the swadeshi message",
+]
+
+[[card]]
+id = "hist-04-042"
+kind = "mcq"
+topic = "Advertisements"
+origin = "novel"
+ref = "NCERT p.101"
+prompt = "Why were calendars an effective advertising medium in late 19th-century India?"
+options = [
+  "They were distributed free by the government",
+  "Even people who could not read used them, and saw the ads every day",
+  "They were printed only in English for the elite",
+  "They carried no images, only text",
+]
+correct = "b"
+
+# ── NCERT true/false, images, timeline ──────────────────────────────────────
+
+[[card]]
+id = "hist-04-043"
+kind = "mcq"
+topic = "Pace of change"
+origin = "ncert-exercise"
+ref = "NCERT p.102 Q2(a)"
+prompt = "True or false: at the end of the 19th century, 80% of the workforce in Europe was employed in the technologically advanced industrial sector."
+options = ["True", "False: it was less than 20%", "False: it was about 50%", "False: it was nearly 100%"]
+correct = "b"
+
+[[card]]
+id = "hist-04-044"
+kind = "flash"
+topic = "Images of progress"
+origin = "novel"
+ref = "NCERT p.79–80"
+prompt = "What does the ‘Two Magicians’ image (1901) show, and what view of history does it reflect?"
+answer = "Aladdin (the East and the past) building a palace with a magic lamp, contrasted with the modern mechanic (the West and modernity) building bridges, ships and towers. It reflects a triumphant account of industrialisation as simply a story of technological progress."
+
+[[card]]
+id = "hist-04-045"
+kind = "flash"
+topic = "Key terms"
+origin = "novel"
+ref = "NCERT p.79"
+prompt = "What does ‘Orient’ mean, and what viewpoint lies behind it?"
+answer = "The countries east of the Mediterranean, usually Asia. The term reflects a western viewpoint that sees the region as pre-modern, traditional and mysterious."
+
+[[card]]
+id = "hist-04-046"
+kind = "case"
+topic = "Spinning Jenny"
+origin = "novel"
+ref = "NCERT p.87 (Source B)"
+title = "A magistrate's report, 1790"
+passage = """
+‘From the depredations of a lawless Banditti of colliers and their wives, for the wives had lost their work to spinning engines … they advanced at first with much insolence, avowing their intention of cutting to pieces the machine lately introduced in the woollen manufacture; which they suppose, if generally adopted, will lessen the demand for manual labour. The women became clamorous. The men were more open to conviction and after some expostulation were induced to desist from their purpose and return peaceably home.’
+"""
+[[card.sub]]
+prompt = "Why had the colliers' wives lost their work?"
+answer = "Spinning engines (like the Jenny) had replaced hand spinning."
+marks = 1
+[[card.sub]]
+prompt = "What did the crowd intend to do, and why?"
+answer = "Cut the new machine to pieces, because they believed that if it were widely adopted it would reduce the demand for manual labour."
+marks = 1
+[[card.sub]]
+prompt = "What does the report reveal about attitudes towards workers and new technology?"
+answer = "The magistrate calls the workers a ‘lawless Banditti’, siding with the manufacturer's property. The fear of unemployment made workers hostile to new technology, and women, whose livelihoods depended on hand spinning, were the most militant."
+points = ["Authorities protected manufacturers' property", "Fear of unemployment drove hostility; women most affected"]
+marks = 2

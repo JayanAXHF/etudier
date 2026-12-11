@@ -1,0 +1,582 @@
+[chapter]
+subject = "geography"
+number = 4
+title = "Agriculture"
+source = "NCERT Contemporary India II, ch. 4 (jess104.pdf)"
+syllabus = "Fully in the board exam. Map: rice and wheat areas; largest or major producer states of sugarcane, tea, coffee, rubber, cotton and jute."
+
+# ── Types of farming ────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-04-001"
+kind = "short"
+topic = "Primitive subsistence farming"
+origin = "novel"
+ref = "NCERT p.30–31"
+marks = 3
+prompt = "Describe primitive subsistence farming."
+answer = """
+- Practised on small patches of land with primitive tools like the hoe, dao and digging sticks, using family or community labour.
+- It depends on the monsoon, the natural fertility of the soil and other environmental conditions.
+- It is ‘slash and burn’ agriculture. Farmers clear a patch, grow cereals and food crops for the family, and move to a fresh patch when fertility declines, letting nature restore the soil. Productivity is low because no fertilisers or modern inputs are used.
+"""
+points = [
+  "Small patches; primitive tools; family labour",
+  "Depends on monsoon and natural soil fertility",
+  "Slash and burn; shifting to new patches",
+  "Low productivity; no modern inputs",
+]
+
+[[card]]
+id = "geo-04-002"
+kind = "match"
+topic = "Primitive subsistence farming"
+origin = "novel"
+ref = "NCERT p.30–31"
+prompt = "Match the regional name for slash-and-burn agriculture with its region."
+pairs = [
+  ["Jhumming", "North-eastern states"],
+  ["Pamlou", "Manipur"],
+  ["Dipa", "Bastar, Chhattisgarh"],
+  ["Bewar or Dahiya", "Madhya Pradesh"],
+  ["Podu or Penda", "Andhra Pradesh"],
+  ["Kuruwa", "Jharkhand"],
+  ["Milpa", "Mexico and Central America"],
+  ["Ladang", "Indonesia"],
+]
+
+[[card]]
+id = "geo-04-003"
+kind = "short"
+topic = "Intensive subsistence farming"
+origin = "novel"
+ref = "NCERT p.31"
+marks = 3
+prompt = "What is intensive subsistence farming, and why does it persist?"
+answer = """
+- It is practised in areas of high population pressure on land.
+- It is labour-intensive, using high doses of biochemical inputs and irrigation to obtain higher production.
+- The right of inheritance has divided land among generations, making holdings uneconomical. With no alternative livelihood, farmers still try to get the maximum output from limited land.
+"""
+points = [
+  "High population pressure",
+  "Labour-intensive; heavy biochemical inputs and irrigation",
+  "Inheritance makes holdings uneconomical",
+  "No alternative livelihood",
+]
+
+[[card]]
+id = "geo-04-004"
+kind = "short"
+topic = "Commercial farming"
+origin = "novel"
+ref = "NCERT p.31"
+marks = 3
+prompt = "Describe commercial farming and plantation agriculture."
+answer = """
+- Commercial farming uses higher doses of modern inputs (HYV seeds, chemical fertilisers, insecticides, pesticides) for higher productivity. The degree of commercialisation varies by region.
+- Plantation is a type of commercial farming where a single crop is grown on a large area. It is an interface of agriculture and industry, uses capital-intensive inputs and migrant labour, and all the produce is industrial raw material.
+- Examples: tea in Assam and North Bengal, coffee in Karnataka, rubber, sugarcane, banana. A well-developed transport and communication network linking plantations, processing industries and markets is essential.
+"""
+points = [
+  "Modern inputs for high productivity",
+  "Plantation: single crop over large area",
+  "Interface of agriculture and industry; migrant labour",
+  "Needs transport network to markets",
+]
+
+[[card]]
+id = "geo-04-005"
+kind = "mcq"
+topic = "Commercial farming"
+origin = "ncert-exercise"
+ref = "NCERT p.40 Q1(i)"
+prompt = "Which describes a system of agriculture where a single crop is grown on a large area?"
+options = ["Shifting agriculture", "Plantation agriculture", "Horticulture", "Intensive agriculture"]
+correct = "b"
+
+[[card]]
+id = "geo-04-006"
+kind = "short"
+topic = "Commercial farming"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q16 · NCERT p.31"
+marks = 2
+prompt = "Rice is a commercial crop in Haryana and Punjab but a subsistence crop in Odisha. Explain why, using geographical and economic factors."
+answer = """
+- Geography and climate: Punjab and Haryana get less rainfall but have a dense network of canals and tubewells, so rice is grown with assured irrigation for the market. Odisha has the high rainfall and humidity rice needs, and it is the staple food grown mainly for local consumption.
+- Economics and practice: Punjab and Haryana use modern machinery, HYV seeds and fertilisers, with good access to large markets and procurement, so they grow for profit. In Odisha farming is more traditional and focused on family sustenance.
+"""
+points = [
+  "Irrigation-based cultivation in Punjab/Haryana vs rain-fed staple in Odisha",
+  "Modern inputs and market access vs traditional family farming",
+]
+
+[[card]]
+id = "geo-04-007"
+kind = "ar"
+topic = "Primitive subsistence farming"
+origin = "novel"
+ref = "NCERT p.30"
+assertion = "Land productivity is low in primitive subsistence farming."
+reason = "The farmer does not use fertilisers or other modern inputs."
+correct = "a"
+
+# ── Cropping seasons ────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-04-008"
+kind = "long"
+topic = "Cropping seasons"
+origin = "novel"
+ref = "NCERT p.32–33"
+marks = 5
+prompt = "Distinguish between the rabi, kharif and zaid cropping seasons."
+answer = """
+- Rabi: sown in winter (October–December), harvested in summer (April–June). Crops: wheat, barley, peas, gram, mustard. Important in Punjab, Haryana, Himachal Pradesh, Jammu and Kashmir, Uttarakhand and UP. Winter rain from western temperate cyclones and the green revolution help these crops.
+- Kharif: sown with the onset of the monsoon and harvested in September–October. Crops: paddy, maize, jowar, bajra, tur, moong, urad, cotton, jute, groundnut, soyabean. Major rice regions are Assam, West Bengal, coastal Odisha, Andhra Pradesh, Telangana, Tamil Nadu, Kerala, the Konkan coast, UP and Bihar.
+- In Assam, West Bengal and Odisha three paddy crops are grown a year: Aus, Aman and Boro.
+- Zaid: a short summer season between rabi and kharif. Crops: watermelon, muskmelon, cucumber, vegetables and fodder.
+- Sugarcane takes almost a year to grow.
+"""
+points = [
+  "Rabi: Oct–Dec sowing, Apr–Jun harvest; wheat, gram, mustard",
+  "Western cyclones and green revolution aid rabi",
+  "Kharif: monsoon sowing, Sep–Oct harvest; paddy, cotton, jute",
+  "Aus, Aman, Boro paddy",
+  "Zaid: summer; melons, cucumber, fodder",
+]
+
+[[card]]
+id = "geo-04-009"
+kind = "mcq"
+topic = "Cropping seasons"
+origin = "ncert-exercise"
+ref = "NCERT p.40 Q1(ii)"
+prompt = "Which one of the following is a rabi crop?"
+options = ["Rice", "Gram", "Millets", "Cotton"]
+correct = "b"
+
+[[card]]
+id = "geo-04-010"
+kind = "ar"
+topic = "Cropping seasons"
+origin = "novel"
+ref = "NCERT p.32"
+assertion = "North and north-western states are important producers of wheat and other rabi crops."
+reason = "Winter precipitation from western temperate cyclones helps these crops succeed."
+correct = "a"
+
+[[card]]
+id = "geo-04-011"
+kind = "flash"
+topic = "Cropping seasons"
+origin = "novel"
+ref = "NCERT p.32"
+prompt = "What are Aus, Aman and Boro?"
+answer = "Three crops of paddy grown in a year in Assam, West Bengal and Odisha."
+
+# ── Major crops ─────────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-04-012"
+kind = "long"
+topic = "Rice"
+origin = "ncert-exercise"
+ref = "NCERT p.40 Q3(ii) · p.33–34"
+marks = 5
+prompt = "Describe the geographical conditions required for the growth of rice, and where it is grown."
+answer = """
+- Rice is a kharif crop and the staple food of most Indians. India is the second largest producer after China.
+- It needs high temperature (above 25°C) and high humidity.
+- It needs annual rainfall above 100 cm. In areas of less rainfall it grows with irrigation.
+- It is grown in the plains of north and north-east India, coastal areas and deltaic regions.
+- Dense canal and tubewell irrigation has made it possible in low-rainfall areas like Punjab, Haryana, western UP and parts of Rajasthan.
+"""
+points = [
+  "Kharif staple; India second after China",
+  "Temperature above 25°C; high humidity",
+  "Rainfall above 100 cm, or irrigation",
+  "Northern and NE plains, coasts, deltas",
+  "Irrigation enables Punjab, Haryana",
+]
+
+[[card]]
+id = "geo-04-013"
+kind = "short"
+topic = "Wheat"
+origin = "novel"
+ref = "NCERT p.34"
+marks = 3
+prompt = "Describe the conditions for growing wheat and the main wheat-growing zones."
+answer = """
+- Wheat is the second most important cereal and the main food crop of north and north-west India. It is a rabi crop.
+- It needs a cool growing season, bright sunshine at ripening, and 50–75 cm of annual rainfall evenly distributed over the growing season.
+- The two main zones are the Ganga-Satluj plains in the north-west and the black soil region of the Deccan. Major states: Punjab, Haryana, UP, MP, Bihar and Rajasthan.
+"""
+points = [
+  "Rabi; second most important cereal",
+  "Cool season, bright sunshine at ripening",
+  "50–75 cm rainfall, evenly distributed",
+  "Ganga-Satluj plains and Deccan black soil",
+]
+
+[[card]]
+id = "geo-04-014"
+kind = "mcq"
+topic = "Maize"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q5 · NCERT p.34"
+prompt = "Identify the crop: used as both food and fodder; a kharif crop needing 21°C–27°C; grows well in old alluvial soil; modern inputs have raised its production."
+options = ["Wheat", "Maize", "Rice", "Sugarcane"]
+correct = "b"
+
+[[card]]
+id = "geo-04-015"
+kind = "match"
+topic = "Millets"
+origin = "novel"
+ref = "NCERT p.34"
+prompt = "Match the millet with its feature."
+pairs = [
+  ["Jowar", "Third most important food crop by area and production; rain-fed"],
+  ["Bajra", "Grows on sandy and shallow black soils; Rajasthan leads"],
+  ["Ragi", "Rich in iron, calcium and roughage; Karnataka leads"],
+]
+
+[[card]]
+id = "geo-04-016"
+kind = "ar"
+topic = "Millets"
+origin = "novel"
+ref = "NCERT p.34"
+assertion = "Millets are known as coarse grains."
+reason = "Millets have very high nutritional value."
+correct = "b"
+explain = "Both are true, but their high nutritional value is not why they are called coarse grains. The two facts contrast."
+
+[[card]]
+id = "geo-04-017"
+kind = "short"
+topic = "Pulses"
+origin = "novel"
+ref = "NCERT p.36"
+marks = 3
+prompt = "Why are pulses important, and why are they grown in rotation with other crops?"
+answer = """
+- India is the largest producer and consumer of pulses in the world. They are the major source of protein in a vegetarian diet: tur, urad, moong, masur, peas, gram.
+- They need less moisture and survive even in dry conditions.
+- Being leguminous, all except arhar fix nitrogen from the air and restore soil fertility, so they are grown in rotation. Major states: MP, Rajasthan, Maharashtra, UP and Karnataka.
+"""
+points = [
+  "Largest producer and consumer; protein source",
+  "Need little moisture",
+  "Leguminous: fix nitrogen (except arhar)",
+  "Grown in rotation to restore fertility",
+]
+
+[[card]]
+id = "geo-04-018"
+kind = "mcq"
+topic = "Pulses"
+origin = "ncert-exercise"
+ref = "NCERT p.40 Q1(iii)"
+prompt = "Which one of the following is a leguminous crop?"
+options = ["Pulses", "Jowar", "Millets", "Sesamum"]
+correct = "a"
+
+[[card]]
+id = "geo-04-019"
+kind = "short"
+topic = "Sugarcane"
+origin = "novel"
+ref = "NCERT p.36"
+marks = 3
+prompt = "What geographical conditions does sugarcane need? Name the major producing states."
+answer = """
+- A tropical and subtropical crop that grows in hot, humid climates at 21°C–27°C with 75–100 cm of annual rainfall. It needs irrigation where rainfall is low.
+- It grows on a variety of soils and needs manual labour from sowing to harvesting. India is the second largest producer after Brazil. It gives sugar, gur, khandsari and molasses.
+- Major states: Uttar Pradesh, Maharashtra, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Bihar, Punjab and Haryana.
+"""
+points = [
+  "Hot, humid; 21–27°C",
+  "75–100 cm rainfall or irrigation",
+  "Labour-intensive; India second after Brazil",
+  "UP leads, then Maharashtra, Karnataka",
+]
+
+[[card]]
+id = "geo-04-020"
+kind = "short"
+topic = "Oilseeds"
+origin = "novel"
+ref = "NCERT p.36"
+marks = 3
+prompt = "Write a note on oilseed production in India."
+answer = """
+- Oilseeds cover about 12% of total cropped area. India was the second largest groundnut producer after China in 2020.
+- Main oilseeds: groundnut, mustard, coconut, sesamum, soyabean, castor, cotton seed, linseed, sunflower. Most are edible cooking mediums, and some are used in soap, cosmetics and ointments.
+- Groundnut is kharif and makes up about half of major oilseeds (Gujarat largest producer, then Rajasthan and Tamil Nadu). Linseed and mustard are rabi. Sesamum is kharif in the north and rabi in the south. Castor is both.
+"""
+points = [
+  "12% of cropped area",
+  "Groundnut: kharif, half of oilseeds, Gujarat leads",
+  "Linseed, mustard: rabi",
+  "Sesamum differs north/south; castor both",
+  "Uses: cooking, soap, cosmetics",
+]
+
+[[card]]
+id = "geo-04-021"
+kind = "short"
+topic = "Tea"
+origin = "ncert-exercise"
+ref = "NCERT p.40 Q2(i) · p.36–37"
+marks = 3
+prompt = "Name one important beverage crop and the geographical conditions it needs."
+answer = """
+Tea, an example of plantation agriculture introduced by the British.
+- It grows in tropical and sub-tropical climates with deep, fertile, well-drained soil rich in humus and organic matter.
+- It needs a warm, moist, frost-free climate all year, with frequent, evenly distributed showers for continuous growth of tender leaves.
+- It is labour-intensive, needing abundant, cheap and skilled labour, and is processed within the garden. Major states: Assam, Darjeeling and Jalpaiguri (West Bengal), Tamil Nadu and Kerala.
+"""
+points = [
+  "Tea: plantation crop",
+  "Deep fertile well-drained humus-rich soil",
+  "Warm, moist, frost-free; frequent showers",
+  "Labour-intensive; Assam, West Bengal hills",
+]
+
+[[card]]
+id = "geo-04-022"
+kind = "short"
+topic = "Tea"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q23 · NCERT p.34–37"
+marks = 2
+prompt = "Mr Palani from Tamil Nadu wants to grow either tea or wheat. Which can he cultivate in his state? Give two reasons."
+answer = """
+Tea.
+- Tamil Nadu's hills (Nilgiris) have a warm, moist, frost-free tropical climate with frequent showers and well-drained, humus-rich soil, ideal for tea.
+- Wheat needs a cool growing season and is grown mainly in the north-west (Ganga-Satluj plains) and the Deccan black soil region. Tamil Nadu's hot tropical climate does not suit it, and Tamil Nadu is a major tea-producing state.
+"""
+points = [
+  "Tea suits Tamil Nadu's warm, moist, frost-free hills",
+  "Wheat needs a cool season, which Tamil Nadu lacks",
+]
+
+[[card]]
+id = "geo-04-023"
+kind = "flash"
+topic = "Coffee"
+origin = "novel"
+ref = "NCERT p.37"
+prompt = "Which variety of coffee is grown in India, and where?"
+answer = "The Arabica variety, first brought from Yemen and in great demand worldwide. It was first introduced on the Baba Budan Hills and is still confined to the Nilgiri in Karnataka, Kerala and Tamil Nadu."
+
+[[card]]
+id = "geo-04-024"
+kind = "short"
+topic = "Horticulture"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q27 · NCERT p.37"
+marks = 3
+prompt = "Define the agricultural term for the cultivation of fruits and vegetables. Write its features with reference to India."
+answer = """
+Horticulture.
+- In 2020 India was the second largest producer of fruits and vegetables after China, producing both tropical and temperate fruits.
+- Regional specialities: mangoes of Maharashtra, Andhra Pradesh, Telangana, UP and West Bengal; oranges of Nagpur and Cherrapunji; bananas of Kerala, Mizoram, Maharashtra and Tamil Nadu; lichi and guava of UP and Bihar; pineapples of Meghalaya; grapes of Andhra Pradesh, Telangana and Maharashtra; apples, pears, apricots and walnuts of J&K and Himachal.
+- India is an important producer of peas, cauliflower, onion, cabbage, tomato, brinjal and potato.
+"""
+points = [
+  "Horticulture",
+  "Second largest producer after China",
+  "Tropical and temperate fruits; regional specialities",
+  "Major vegetables",
+]
+
+[[card]]
+id = "geo-04-025"
+kind = "match"
+topic = "Horticulture"
+origin = "novel"
+ref = "NCERT p.37"
+prompt = "Match the fruit with the region famous for it."
+pairs = [
+  ["Oranges", "Nagpur and Cherrapunji"],
+  ["Pineapples", "Meghalaya"],
+  ["Lichi and guava", "Uttar Pradesh and Bihar"],
+  ["Apples and walnuts", "Jammu and Kashmir, Himachal Pradesh"],
+]
+
+[[card]]
+id = "geo-04-026"
+kind = "short"
+topic = "Rubber"
+origin = "novel"
+ref = "NCERT p.38"
+marks = 2
+prompt = "What conditions does rubber need, and where is it grown in India?"
+answer = """
+- It is an equatorial crop, also grown in tropical and sub-tropical areas under special conditions. It needs a moist, humid climate with over 200 cm of rainfall and temperatures above 25°C. It is an important industrial raw material.
+- Grown mainly in Kerala, Tamil Nadu, Karnataka, Andaman and Nicobar Islands, and the Garo hills of Meghalaya.
+"""
+points = [
+  "Equatorial; over 200 cm rain; above 25°C",
+  "Kerala, TN, Karnataka, A&N, Garo hills",
+]
+
+[[card]]
+id = "geo-04-027"
+kind = "short"
+topic = "Cotton"
+origin = "novel"
+ref = "NCERT p.38"
+marks = 3
+prompt = "Describe the conditions for growing cotton."
+answer = """
+- India is believed to be the original home of cotton and is the second largest producer after China. It is the main raw material for the cotton textile industry.
+- It grows well in the drier parts of the black cotton soil of the Deccan plateau.
+- It needs high temperature, light rainfall or irrigation, 210 frost-free days and bright sunshine. It is a kharif crop taking 6–8 months to mature. Major states: Maharashtra, Gujarat, MP, Karnataka, Andhra Pradesh, Telangana, Tamil Nadu, Punjab, Haryana and UP.
+"""
+points = [
+  "Original home India; second after China",
+  "Drier black soil of Deccan",
+  "High temperature, light rain, 210 frost-free days",
+  "Kharif; 6–8 months",
+]
+
+[[card]]
+id = "geo-04-028"
+kind = "short"
+topic = "Jute"
+origin = "novel"
+ref = "NCERT p.38"
+marks = 2
+prompt = "Why is jute called the golden fibre? What conditions does it need?"
+answer = """
+- Jute is called the golden fibre. It is used for gunny bags, mats, ropes, yarn, carpets and other artefacts.
+- It grows on well-drained fertile soils of floodplains where soil is renewed every year, and needs high temperature during growth. Major states: West Bengal, Bihar, Assam, Odisha and Meghalaya.
+"""
+points = [
+  "Golden fibre; many products",
+  "Floodplain soils renewed yearly; high temperature; West Bengal",
+]
+
+[[card]]
+id = "geo-04-029"
+kind = "flash"
+topic = "Fibre crops"
+origin = "novel"
+ref = "NCERT p.38"
+prompt = "What are the four major fibre crops of India, and what is sericulture?"
+answer = "Cotton, jute, hemp and natural silk. The first three come from crops grown in the soil. Silk comes from cocoons of silkworms fed on green leaves, especially mulberry. Rearing silkworms for silk is called sericulture."
+
+[[card]]
+id = "geo-04-030"
+kind = "match"
+topic = "Map: crops"
+origin = "novel"
+ref = "CBSE map list 2025-26 · NCERT p.36–38"
+prompt = "Match the crop with the state that is its largest or leading producer."
+pairs = [
+  ["Sugarcane", "Uttar Pradesh"],
+  ["Tea", "Assam"],
+  ["Coffee", "Karnataka"],
+  ["Rubber", "Kerala"],
+  ["Jute", "West Bengal"],
+  ["Cotton", "Gujarat / Maharashtra"],
+]
+
+[[card]]
+id = "geo-04-031"
+kind = "match"
+topic = "Crop conditions"
+origin = "novel"
+ref = "NCERT p.33–38"
+prompt = "Match the crop with its rainfall requirement."
+pairs = [
+  ["Rice", "Above 100 cm"],
+  ["Wheat", "50–75 cm, evenly distributed"],
+  ["Sugarcane", "75–100 cm"],
+  ["Rubber", "More than 200 cm"],
+]
+
+# ── Reforms ─────────────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-04-032"
+kind = "long"
+topic = "Technological and institutional reforms"
+origin = "ncert-exercise"
+ref = "NCERT p.40 Q3(i), Q2(iii) · p.39"
+marks = 5
+prompt = "Suggest the initiatives taken by the government to increase agricultural production."
+answer = """
+- Institutional reforms after Independence: collectivisation, consolidation of holdings, cooperation and abolition of zamindari. Land reform was the focus of the First Five Year Plan.
+- The Green Revolution (package technology) and the White Revolution (Operation Flood) in the 1960s–70s.
+- A comprehensive land development programme in the 1980s–90s: crop insurance against drought, flood, cyclone, fire and disease; Grameen banks, cooperative societies and banks for low-interest loans.
+- Schemes like the Kisan Credit Card (KCC) and Personal Accident Insurance Scheme (PAIS). Special weather bulletins and agricultural programmes on radio and TV.
+- Minimum support price, remunerative and procurement prices to protect farmers from speculators and middlemen.
+"""
+points = [
+  "Land reforms: consolidation, zamindari abolition",
+  "Green and White Revolutions",
+  "Crop insurance; Grameen and cooperative banks",
+  "KCC, PAIS; weather bulletins",
+  "Minimum support price",
+]
+
+[[card]]
+id = "geo-04-033"
+kind = "ar"
+topic = "Technological and institutional reforms"
+origin = "novel"
+ref = "NCERT p.39"
+assertion = "A comprehensive land development programme was started in the 1980s and 1990s."
+reason = "The Green and White Revolutions had concentrated development in a few selected areas."
+correct = "a"
+
+[[card]]
+id = "geo-04-034"
+kind = "flash"
+topic = "Bhoodan-Gramdan"
+origin = "novel"
+ref = "NCERT p.39 (box)"
+prompt = "What was the Bhoodan-Gramdan movement?"
+answer = "A movement started by Vinoba Bhave, Gandhiji's spiritual heir. At Pochampally (Telangana), Ram Chandra Reddy offered 80 acres to 80 landless villagers (Bhoodan). Some zamindars later gave whole villages to the landless (Gramdan). It is called the Bloodless Revolution, though some gave land out of fear of land ceiling laws."
+
+[[card]]
+id = "geo-04-035"
+kind = "mcq"
+topic = "Technological and institutional reforms"
+origin = "novel"
+ref = "NCERT p.39"
+prompt = "Why does the government announce minimum support prices for important crops?"
+options = [
+  "To raise the price of food for consumers",
+  "To check the exploitation of farmers by speculators and middlemen",
+  "To discourage the growing of food crops",
+  "To fund crop insurance",
+]
+correct = "b"
+
+[[card]]
+id = "geo-04-036"
+kind = "mcq"
+topic = "Major crops"
+origin = "novel"
+ref = "NCERT p.33–38"
+prompt = "India is the second largest producer of sugarcane in the world, after:"
+options = ["China", "Brazil", "USA", "Cuba"]
+correct = "b"
+explain = "For rice, cotton, tea, groundnut and fruits and vegetables, China is ahead of India."
+
+[[card]]
+id = "geo-04-037"
+kind = "flash"
+topic = "Agriculture"
+origin = "novel"
+ref = "NCERT p.30"
+prompt = "Why is agriculture important to India?"
+answer = "About two-thirds of the population is engaged in agriculture. It is a primary activity that produces most of our food, provides raw materials for industries, and earns exports (tea, coffee, spices)."

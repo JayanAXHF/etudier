@@ -1,0 +1,558 @@
+[chapter]
+subject = "geography"
+number = 5
+title = "Minerals and Energy Resources"
+source = "NCERT Contemporary India II, ch. 5 (jess105.pdf)"
+syllabus = "Fully in the board exam. Map: iron ore, coal and oil fields, and thermal and nuclear power plants."
+
+[[card]]
+id = "geo-05-001"
+kind = "flash"
+topic = "Minerals"
+origin = "novel"
+ref = "NCERT p.43"
+prompt = "How do geologists define a mineral?"
+answer = "A homogeneous, naturally occurring substance with a definable internal structure."
+
+[[card]]
+id = "geo-05-002"
+kind = "flash"
+topic = "Minerals"
+origin = "novel"
+ref = "NCERT p.43"
+prompt = "What is an ore?"
+answer = "An accumulation of a mineral mixed with other elements, in high enough concentration to make extraction commercially viable."
+
+[[card]]
+id = "geo-05-003"
+kind = "long"
+topic = "Mode of occurrence"
+origin = "novel"
+ref = "NCERT p.43–44"
+marks = 5
+prompt = "Describe the modes of occurrence of minerals."
+answer = """
+- Igneous and metamorphic rocks: minerals occur in cracks, crevices, faults or joints. Smaller ones are veins and larger ones lodes, formed when molten or gaseous minerals rise and solidify. Tin, copper, zinc and lead come from these.
+- Sedimentary rocks: minerals occur in beds or layers through deposition and concentration in horizontal strata. Coal and some iron ores formed under long heat and pressure. Gypsum, potash salt and sodium salt form by evaporation in arid regions.
+- Decomposition of surface rocks: soluble parts are removed, leaving a residual mass with ores. Bauxite forms this way.
+- Placer deposits: alluvial deposits in valley-floor sands and hill bases, containing minerals not corroded by water: gold, silver, tin, platinum.
+- Ocean waters: common salt, magnesium and bromine. Ocean beds are rich in manganese nodules.
+"""
+points = [
+  "Veins and lodes in igneous and metamorphic rocks",
+  "Beds and layers in sedimentary rocks",
+  "Residual weathering: bauxite",
+  "Placer deposits: gold, silver, tin, platinum",
+  "Ocean water: salt, magnesium, bromine",
+]
+
+[[card]]
+id = "geo-05-004"
+kind = "mcq"
+topic = "Mode of occurrence"
+origin = "ncert-exercise"
+ref = "NCERT Q1(i)"
+prompt = "Which mineral is formed by decomposition of rocks, leaving a residual mass of weathered material?"
+options = ["Coal", "Bauxite", "Gold", "Zinc"]
+correct = "b"
+
+[[card]]
+id = "geo-05-005"
+kind = "flash"
+topic = "Distribution"
+origin = "novel"
+ref = "NCERT p.44"
+prompt = "Why are the north Indian alluvial plains almost devoid of economic minerals?"
+answer = "Mineral distribution depends on geological structure, processes and time. Peninsular rocks hold most of the coal, metallic minerals and mica; sedimentary rocks of Gujarat and Assam hold petroleum. The young alluvial plains lack the right rock formations."
+
+[[card]]
+id = "geo-05-006"
+kind = "flash"
+topic = "Rat-hole mining"
+origin = "novel"
+ref = "NCERT p.44 (box)"
+prompt = "What is rat-hole mining?"
+answer = "Coal mining by family members through long, narrow tunnels, done in Jowai and Cherrapunji in Meghalaya, where minerals are owned by individuals or communities. The National Green Tribunal has declared it illegal."
+
+# ── Ferrous ────────────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-05-007"
+kind = "short"
+topic = "Iron ore"
+origin = "novel"
+ref = "NCERT p.45"
+marks = 3
+prompt = "Distinguish between magnetite and hematite."
+answer = """
+- Magnetite is the finest iron ore, with up to 70% iron. It has excellent magnetic qualities, valuable in the electrical industry.
+- Hematite is the most important industrial iron ore by quantity used, with slightly less iron (50–60%).
+- In 2018–19, 97% of iron ore came from Odisha, Chhattisgarh, Karnataka and Jharkhand.
+"""
+points = [
+  "Magnetite: up to 70% iron; magnetic",
+  "Hematite: 50–60%; most used industrially",
+  "Odisha, Chhattisgarh, Karnataka, Jharkhand produce 97%",
+]
+
+[[card]]
+id = "geo-05-008"
+kind = "match"
+topic = "Iron ore"
+origin = "novel"
+ref = "NCERT p.45 · CBSE map list 2025-26"
+prompt = "Match the iron ore belt with its key mines."
+pairs = [
+  ["Odisha-Jharkhand belt", "Badampahar (Mayurbhanj, Kendujhar); Gua and Noamundi"],
+  ["Durg-Bastar-Chandrapur belt", "Bailadila range, Bastar"],
+  ["Ballari-Chitradurga-Chikkamagaluru-Tumakuru belt", "Kudremukh, a 100% export unit"],
+  ["Maharashtra-Goa belt", "Goa and Ratnagiri; exported via Marmagao"],
+]
+
+[[card]]
+id = "geo-05-009"
+kind = "ar"
+topic = "Iron ore"
+origin = "novel"
+ref = "NCERT p.45"
+assertion = "Kudremukh iron ore is transported as slurry through a pipeline to a port near Mangaluru."
+reason = "The Kudremukh mines in the Western Ghats of Karnataka are a 100 per cent export unit."
+correct = "b"
+explain = "Both true, but being an export unit doesn't explain the slurry pipeline method."
+
+[[card]]
+id = "geo-05-010"
+kind = "flash"
+topic = "Iron ore"
+origin = "novel"
+ref = "NCERT p.45"
+prompt = "Why is Bailadila iron ore special, and where does it go?"
+answer = "The Bailadila range (Bastar, Chhattisgarh) has 14 deposits of super high-grade hematite with the best physical properties for steel making. It is exported to Japan and South Korea via Visakhapatnam port. The hills resemble an ox's hump."
+
+[[card]]
+id = "geo-05-011"
+kind = "flash"
+topic = "Manganese"
+origin = "novel"
+ref = "NCERT p.45"
+prompt = "What is manganese used for?"
+answer = "Mainly for making steel and ferro-manganese alloy; nearly 10 kg is needed per tonne of steel. Also used in bleaching powder, insecticides and paints."
+
+# ── Non-ferrous ─────────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-05-012"
+kind = "short"
+topic = "Copper"
+origin = "novel"
+ref = "NCERT p.47"
+marks = 2
+prompt = "Why is copper important, and where is it mined in India?"
+answer = """
+- Copper is malleable, ductile and a good conductor, so it is used in electrical cables, electronics and chemical industries. India is critically deficient in copper.
+- Leading producers: Balaghat mines (MP), Khetri mines (Rajasthan) and Singhbhum district (Jharkhand).
+"""
+points = [
+  "Malleable, ductile, conductor; India deficient",
+  "Balaghat, Khetri, Singhbhum",
+]
+
+[[card]]
+id = "geo-05-013"
+kind = "long"
+topic = "Bauxite"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q17A · NCERT p.47"
+marks = 5
+prompt = "Person P was advised to set up a bauxite-based industry in Odisha. Analyse the reasons behind this advice."
+answer = """
+- Odisha was the largest bauxite-producing state in India (2018–19), so raw material is assured.
+- The Panchpatmali deposits in Koraput district are the most important bauxite deposits in the state.
+- Bauxite is the clay-like substance from which alumina and then aluminium are obtained.
+- Aluminium combines the strength of metals like iron with extreme lightness, so it is in great demand.
+- It also has good conductivity and great malleability, so it is widely used, making the venture profitable.
+"""
+points = [
+  "Odisha largest producer",
+  "Panchpatmali, Koraput",
+  "Bauxite gives alumina and aluminium",
+  "Aluminium: strong yet light",
+  "Good conductivity and malleability",
+]
+
+[[card]]
+id = "geo-05-014"
+kind = "flash"
+topic = "Bauxite"
+origin = "novel"
+ref = "NCERT p.47"
+prompt = "Where are India's main bauxite deposits?"
+answer = "Mainly in the Amarkantak plateau, Maikal hills and the plateau region of Bilaspur-Katni. Odisha is the largest producer, with the Panchpatmali deposits in Koraput district."
+
+# ── Non-metallic, rock ──────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-05-015"
+kind = "short"
+topic = "Mica"
+origin = "novel"
+ref = "NCERT p.48"
+marks = 3
+prompt = "Why is mica indispensable to the electrical and electronic industries? Where is it found?"
+answer = """
+- Mica is made of plates or leaves and splits easily into very thin sheets.
+- It has excellent di-electric strength, low power loss factor, insulating properties and resistance to high voltage.
+- Found on the northern edge of the Chota Nagpur plateau. The Koderma-Gaya-Hazaribagh belt of Jharkhand is the leading producer. Ajmer (Rajasthan) and the Nellore belt (Andhra Pradesh) also produce mica.
+"""
+points = [
+  "Splits into thin sheets",
+  "Di-electric strength, insulation, voltage resistance",
+  "Koderma-Gaya-Hazaribagh, Ajmer, Nellore",
+]
+
+[[card]]
+id = "geo-05-016"
+kind = "mcq"
+topic = "Mica"
+origin = "ncert-exercise"
+ref = "NCERT Q1(ii)"
+prompt = "Koderma in Jharkhand is the leading producer of:"
+options = ["Bauxite", "Mica", "Iron ore", "Copper"]
+correct = "b"
+
+[[card]]
+id = "geo-05-017"
+kind = "flash"
+topic = "Limestone"
+origin = "novel"
+ref = "NCERT p.48"
+prompt = "Why is limestone important?"
+answer = "It is found in sedimentary rocks of calcium or calcium-magnesium carbonates. It is the basic raw material for the cement industry and is essential for smelting iron ore in the blast furnace."
+
+# ── Hazards & conservation ──────────────────────────────────────────────────
+
+[[card]]
+id = "geo-05-018"
+kind = "long"
+topic = "Hazards of mining"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q30A · NCERT p.48–49"
+marks = 5
+prompt = "Analyse the impact of mining on the local environment and the health of surrounding communities."
+answer = """
+- Miners inhale dust and noxious fumes, making them vulnerable to pulmonary diseases.
+- There is a constant risk of mine roofs collapsing, inundation and fires in coal mines.
+- Water sources in the region get contaminated.
+- Dumping of waste and slurry degrades land and soil and creates dust in mining areas.
+- Stream and river pollution increases. Stricter safety regulations and enforcement of environmental laws are needed so mining does not become a ‘killer industry’.
+"""
+points = [
+  "Pulmonary diseases from dust and fumes",
+  "Collapse, flooding, fires",
+  "Water contamination",
+  "Land and soil degradation from waste",
+  "River pollution; need for safety laws",
+]
+
+[[card]]
+id = "geo-05-019"
+kind = "short"
+topic = "Conservation of minerals"
+origin = "novel"
+ref = "NCERT p.49–50"
+marks = 3
+prompt = "Why is it necessary to conserve minerals, and how?"
+answer = """
+- Workable mineral deposits are only about 1% of the earth's crust. They form over millions of years and are replenished infinitely slowly, so they are finite and non-renewable.
+- Continued extraction raises costs as ores come from greater depths and decline in quality.
+- Conservation: planned and sustainable use, improved technology to use low-grade ores at low cost, recycling metals, using scrap metal, and substitutes.
+"""
+points = [
+  "Only 1% of crust; non-renewable",
+  "Extraction costs rise; quality falls",
+  "Technology for low-grade ores",
+  "Recycling, scrap, substitutes",
+]
+
+# ── Energy ─────────────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-05-020"
+kind = "mcq"
+topic = "Energy resources"
+origin = "novel"
+ref = "NCERT p.50"
+prompt = "Which of these is a CONVENTIONAL source of energy?"
+options = ["Biogas", "Tidal energy", "Cattle dung cake", "Geothermal energy"]
+correct = "c"
+explain = "Conventional: firewood, cattle dung cake, coal, petroleum, natural gas and electricity. Non-conventional: solar, wind, tidal, geothermal, biogas and atomic."
+
+[[card]]
+id = "geo-05-021"
+kind = "ar"
+topic = "Energy resources"
+origin = "novel"
+ref = "NCERT p.50"
+assertion = "Using cattle dung cake as fuel is being discouraged."
+reason = "It consumes the most valuable manure, which could be used in agriculture."
+correct = "a"
+
+[[card]]
+id = "geo-05-022"
+kind = "match"
+topic = "Coal"
+origin = "novel"
+ref = "NCERT p.51"
+prompt = "Match the type of coal with its feature."
+pairs = [
+  ["Peat", "From decaying swamp plants; low carbon, high moisture"],
+  ["Lignite", "Low-grade brown coal; main reserves at Neyveli"],
+  ["Bituminous", "Most popular commercial coal; metallurgical grade smelts iron"],
+  ["Anthracite", "Highest-quality hard coal"],
+]
+
+[[card]]
+id = "geo-05-023"
+kind = "long"
+topic = "Coal"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q17B · NCERT p.50–52"
+marks = 5
+prompt = "‘Coal is the most important and abundant fossil fuel in India.’ Justify by evaluating its role in the Indian economy in its different forms."
+answer = """
+- Coal is India's most abundant fossil fuel and provides a substantial part of its energy needs: power generation, industry and domestic use. India depends heavily on coal for commercial energy.
+- Lignite, a low-grade brown coal (Neyveli, Tamil Nadu), is used to generate electricity.
+- Bituminous coal is the most popular commercial coal. Metallurgical (high-grade bituminous) coal is vital for smelting iron in blast furnaces, the base of the steel industry.
+- Anthracite is the highest-quality hard coal.
+- Gondwana coal (about 200 million years old; Damodar valley: Jharia, Raniganj, Bokaro, and the Godavari, Mahanadi, Son and Wardha valleys) is metallurgical. Tertiary coal is in the north-east. Since coal is bulky, heavy industries and thermal power stations locate on or near coalfields.
+"""
+points = [
+  "Most abundant; main commercial energy source",
+  "Lignite for electricity",
+  "Bituminous and metallurgical coal for iron and steel",
+  "Gondwana and tertiary deposits",
+  "Industries and thermal plants near coalfields",
+]
+
+[[card]]
+id = "geo-05-024"
+kind = "ar"
+topic = "Coal"
+origin = "novel"
+ref = "NCERT p.52"
+assertion = "Heavy industries and thermal power stations are located on or near coalfields."
+reason = "Coal is a bulky material that loses weight on use as it is reduced to ash."
+correct = "a"
+
+[[card]]
+id = "geo-05-025"
+kind = "short"
+topic = "Petroleum"
+origin = "novel"
+ref = "NCERT p.52"
+marks = 3
+prompt = "How does petroleum occur in India, and where is it produced?"
+answer = """
+- Mostly in anticlines and fault traps in tertiary-age rocks. In anticlines, oil is trapped in the crest of the upfold, in porous limestone or sandstone held between non-porous layers. Gas, being lighter, lies above the oil.
+- Major areas: Mumbai High, Gujarat (Ankaleshwar is its most important field) and Assam (the oldest producer; Digboi, Naharkatiya, Moran-Hugrijan).
+- Refineries are a ‘nodal industry’ for synthetic textiles, fertilisers and chemicals.
+"""
+points = [
+  "Anticlines and fault traps in tertiary rocks",
+  "Mumbai High, Gujarat (Ankaleshwar), Assam (Digboi)",
+  "Refineries a nodal industry",
+]
+
+[[card]]
+id = "geo-05-026"
+kind = "short"
+topic = "Natural gas"
+origin = "novel"
+ref = "NCERT p.52–53"
+marks = 3
+prompt = "Write a note on natural gas in India."
+answer = """
+- Found with petroleum and released when crude oil is brought up. It is used as industrial and domestic fuel, in power generation, as raw material for petrochemicals and fertilisers, and as CNG and PNG.
+- Major reserves are in Mumbai High and allied fields, supplemented by the Cambay basin. New reserves have been found in the Krishna-Godavari basin.
+- GAIL's 1,700 km Hazira-Vijaipur-Jagdishpur (HVJ) pipeline linked Mumbai High and Bassein to fertiliser, power and industrial complexes. The pipeline network has grown to 18,500 km, heading towards a national Gas Grid.
+"""
+points = [
+  "Uses: fuel, power, fertilisers, CNG/PNG",
+  "Mumbai High, Cambay, Krishna-Godavari",
+  "HVJ pipeline by GAIL; national gas grid",
+]
+
+[[card]]
+id = "geo-05-027"
+kind = "match"
+topic = "Map: mines and fields"
+origin = "novel"
+ref = "CBSE map list 2025-26 · NCERT maps"
+prompt = "Match the map-list location with what it is."
+pairs = [
+  ["Mayurbhanj, Durg, Bailadila, Bellary, Kudremukh", "Iron ore mines"],
+  ["Raniganj, Bokaro, Talcher, Neyveli", "Coal mines"],
+  ["Digboi, Naharkatia, Mumbai High, Bassien, Kalol, Ankaleshwar", "Oil fields"],
+]
+
+[[card]]
+id = "geo-05-028"
+kind = "match"
+topic = "Map: mines and fields"
+origin = "novel"
+ref = "CBSE map list 2025-26"
+prompt = "Match the coal mine with its state."
+pairs = [
+  ["Raniganj", "West Bengal"],
+  ["Bokaro", "Jharkhand"],
+  ["Talcher", "Odisha"],
+  ["Neyveli", "Tamil Nadu"],
+]
+
+[[card]]
+id = "geo-05-029"
+kind = "match"
+topic = "Map: power plants"
+origin = "novel"
+ref = "CBSE map list 2025-26 · NCERT p.53 map"
+prompt = "Match the power plant with its state."
+pairs = [
+  ["Namrup (thermal)", "Assam"],
+  ["Ramagundam (thermal)", "Telangana"],
+  ["Narora (nuclear)", "Uttar Pradesh"],
+  ["Kakrapar (nuclear)", "Gujarat"],
+  ["Tarapur (nuclear)", "Maharashtra"],
+  ["Kalpakkam (nuclear)", "Tamil Nadu"],
+]
+
+[[card]]
+id = "geo-05-030"
+kind = "mcq"
+topic = "Map: power plants"
+origin = "novel"
+ref = "CBSE map list 2025-26"
+prompt = "Which of these is a thermal power plant on the CBSE map list, located on the Madhya Pradesh-Uttar Pradesh border?"
+options = ["Singrauli", "Kalpakkam", "Narora", "Tarapur"]
+correct = "a"
+
+[[card]]
+id = "geo-05-031"
+kind = "short"
+topic = "Electricity"
+origin = "novel"
+ref = "NCERT p.53"
+marks = 3
+prompt = "Distinguish between hydroelectricity and thermal electricity."
+answer = """
+- Per capita electricity consumption is considered an index of development.
+- Hydroelectricity is generated by fast-flowing water driving turbines, a renewable resource. Examples: Bhakra Nangal, Damodar Valley Corporation, Kopili Hydel Project.
+- Thermal electricity is generated by burning coal, petroleum and natural gas to drive turbines, using non-renewable fossil fuels.
+"""
+points = [
+  "Hydel: running water, renewable",
+  "Thermal: fossil fuels, non-renewable",
+  "Examples of hydel projects",
+]
+
+# ── Non-conventional ────────────────────────────────────────────────────────
+
+[[card]]
+id = "geo-05-032"
+kind = "long"
+topic = "Non-conventional energy"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q30B · NCERT p.54–56"
+marks = 5
+prompt = "‘Non-conventional resources are the best option to conserve natural resources.’ Substantiate with examples."
+answer = """
+- Fossil fuels are limited, prices are rising and supply is insecure, and they pollute. Non-conventional sources are renewable and clean.
+- Solar: India is tropical. Photovoltaic technology converts sunlight to electricity; solar plants reduce rural dependence on firewood and dung cakes, saving forests and manure.
+- Wind: the largest wind farm cluster runs from Nagarcoil to Madurai (Tamil Nadu); Jaisalmer also uses wind well.
+- Biogas (gobar gas) from shrubs, farm, animal and human waste is more efficient than kerosene and dung cake and gives better manure.
+- Tidal energy (Gulf of Khambhat, Gulf of Kuchchh, Sundarbans), geothermal energy (Manikaran in Parvati valley, HP; Puga valley, Ladakh), and nuclear energy from uranium and thorium (Jharkhand, Aravallis, Kerala monazite).
+"""
+points = [
+  "Renewable, clean; fossil fuels limited",
+  "Solar saves firewood and manure",
+  "Wind: Nagarcoil-Madurai, Jaisalmer",
+  "Biogas: energy plus manure",
+  "Tidal, geothermal, nuclear",
+]
+
+[[card]]
+id = "geo-05-033"
+kind = "match"
+topic = "Non-conventional energy"
+origin = "novel"
+ref = "NCERT p.54–56"
+prompt = "Match the energy source with its location in India."
+pairs = [
+  ["Largest wind farm cluster", "Nagarcoil to Madurai, Tamil Nadu"],
+  ["Geothermal projects", "Manikaran (Parvati valley) and Puga valley, Ladakh"],
+  ["Tidal energy potential", "Gulfs of Khambhat and Kuchchh; Sundarbans"],
+  ["Thorium-rich monazite sands", "Kerala"],
+]
+
+[[card]]
+id = "geo-05-034"
+kind = "short"
+topic = "Non-conventional energy"
+origin = "novel"
+ref = "NCERT p.55"
+marks = 3
+prompt = "Why are gobar gas plants beneficial to rural India?"
+answer = """
+- Decomposition of cattle dung yields biogas, which has higher thermal efficiency than kerosene, dung cake and charcoal.
+- They give farmers twin benefits: energy and improved quality of manure.
+- Biogas is the most efficient use of cattle dung. It prevents the loss of trees and manure from burning fuel wood and dung cakes.
+"""
+points = [
+  "Higher thermal efficiency",
+  "Energy plus better manure",
+  "Saves trees and manure",
+]
+
+[[card]]
+id = "geo-05-035"
+kind = "flash"
+topic = "Non-conventional energy"
+origin = "novel"
+ref = "NCERT p.55"
+prompt = "How is tidal energy generated?"
+answer = "Floodgate dams are built across inlets. At high tide water flows in and is trapped when the gate closes. After the tide falls outside, the retained water flows back to the sea through a pipe that drives a power-generating turbine."
+
+[[card]]
+id = "geo-05-036"
+kind = "flash"
+topic = "Non-conventional energy"
+origin = "novel"
+ref = "NCERT p.56"
+prompt = "What is geothermal energy?"
+answer = "Heat and electricity produced using the heat of the earth's interior. Where the geothermal gradient is high, groundwater absorbs heat from rocks and rises as steam, which drives turbines."
+
+[[card]]
+id = "geo-05-037"
+kind = "short"
+topic = "Energy conservation"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q23 · NCERT p.56"
+marks = 2
+prompt = "Suggest two ways to conserve energy resources in India."
+answer = """
+- Use public transport instead of individual vehicles, switch off electricity when not in use, and use power-saving devices.
+- Use more non-conventional sources like solar, wind and biogas. Energy conservation and renewable energy are the twin planks of sustainable energy: ‘energy saved is energy produced’.
+"""
+points = [
+  "Public transport, switching off, power-saving devices",
+  "Use renewable sources",
+]
+
+[[card]]
+id = "geo-05-038"
+kind = "ar"
+topic = "Energy conservation"
+origin = "novel"
+ref = "NCERT p.56"
+assertion = "India needs to develop a sustainable path of energy development."
+reason = "India is presently one of the least energy-efficient countries in the world, and energy consumption is rising steadily."
+correct = "a"

@@ -1,0 +1,294 @@
+[chapter]
+subject = "polsc"
+number = 5
+title = "Outcomes of Democracy"
+source = "NCERT Democratic Politics II, ch. 5 (jess405.pdf)"
+syllabus = "Fully in the board exam."
+
+[[card]]
+id = "pol-05-001"
+kind = "short"
+topic = "Assessing democracy"
+origin = "novel"
+ref = "NCERT p.64–65"
+marks = 3
+prompt = "Why is democracy considered better than other forms of government?"
+answer = """
+- It promotes equality among citizens and enhances the dignity of the individual.
+- It improves the quality of decision-making and provides a method to resolve conflicts.
+- It allows room to correct mistakes. But democracy is only a form of government: it creates conditions for achieving goals, and citizens must use those conditions.
+"""
+points = [
+  "Equality and dignity",
+  "Better decisions; resolves conflict",
+  "Corrects mistakes; only creates conditions",
+]
+
+[[card]]
+id = "pol-05-002"
+kind = "flash"
+topic = "Assessing democracy"
+origin = "novel"
+ref = "NCERT p.64"
+prompt = "What dilemma do we face about democracy?"
+answer = "Democracy is seen to be good in principle but felt to be not so good in practice. Most people support it against alternatives, yet many are dissatisfied with how it works."
+
+[[card]]
+id = "pol-05-003"
+kind = "long"
+topic = "Accountable government"
+origin = "ncert-exercise"
+ref = "NCERT p.65–67 · Exercise Q1"
+marks = 5
+prompt = "How does democracy produce an accountable, responsive and legitimate government?"
+answer = """
+- Accountable: people have the right to choose their rulers and control over them. Regular, free and fair elections let them hold the government to account.
+- Transparent: decisions follow norms and procedures, so a citizen has the right and means to examine how a decision was made.
+- Responsive: open public debate on major policies and the right to information make the government attentive to people's needs (though records here are mixed).
+- Its decisions take longer, but because procedures are followed they are more acceptable and effective, so the cost of time is worth it.
+- Legitimate: it is people's own government. Democracy may be slow or less clean, but there is overwhelming support for it worldwide, even in South Asian countries without democratic regimes.
+"""
+points = [
+  "Elections: people choose and control rulers",
+  "Transparency through procedures",
+  "Public debate and right to information",
+  "Slower but more acceptable decisions",
+  "Legitimacy: people's own government",
+]
+
+[[card]]
+id = "pol-05-004"
+kind = "flash"
+topic = "Accountable government"
+origin = "novel"
+ref = "NCERT p.65"
+prompt = "What is transparency in a democracy?"
+answer = "A citizen's right and means to examine the process of decision-making: to find out whether a decision was taken through the correct procedures. It is often missing in non-democratic governments."
+
+[[card]]
+id = "pol-05-005"
+kind = "ar"
+topic = "Accountable government"
+origin = "novel"
+ref = "NCERT p.65"
+assertion = "Democratic governments may take longer to reach decisions than non-democratic ones."
+reason = "Democracy is based on deliberation and negotiation, so some delay is bound to happen."
+correct = "a"
+
+[[card]]
+id = "pol-05-006"
+kind = "short"
+topic = "Democratic vs non-democratic"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q28 · NCERT p.65–67"
+marks = 3
+prompt = "Differentiate between democratic and non-democratic governments."
+answer = """
+- Democratic governments are chosen by people in free and fair elections and are accountable to them. Non-democratic rulers are not elected and not accountable.
+- Democracies decide through deliberation and procedures, so decisions are transparent but slower. Non-democracies decide quickly without public debate or transparency.
+- Democracy is legitimate and accommodates social differences and individual dignity. Non-democracies often suppress differences and lack legal backing for freedom and dignity.
+"""
+points = [
+  "Elected and accountable vs not",
+  "Deliberation and transparency vs speed and secrecy",
+  "Legitimacy and accommodation vs suppression",
+]
+
+[[card]]
+id = "pol-05-007"
+kind = "short"
+topic = "Economic growth"
+origin = "novel"
+ref = "NCERT p.68–69"
+marks = 3
+prompt = "‘Democracy is not a guarantee of economic development.’ Explain, and say why we should still prefer it."
+answer = """
+- Between 1950 and 2000, dictatorships had slightly higher growth rates than democracies.
+- But development depends on many factors: population size, global situation, cooperation from other countries and economic priorities. Among poor countries, the difference between dictatorships and democracies is negligible.
+- We can expect democracy not to lag behind dictatorships, and since it has several other positive outcomes, it is better to prefer it.
+"""
+points = [
+  "Dictatorships slightly higher growth (1950–2000)",
+  "Growth depends on many factors; gap negligible in poor countries",
+  "Democracy has other positive outcomes",
+]
+
+[[card]]
+id = "pol-05-008"
+kind = "short"
+topic = "Inequality and poverty"
+origin = "novel"
+ref = "NCERT p.69–70"
+marks = 3
+prompt = "Why have democracies not been very successful in reducing economic inequality?"
+answer = """
+- Democracies are based on political equality, but economic inequality is growing: a small number of ultra-rich enjoy a disproportionate and increasing share of wealth and income.
+- Those at the bottom have declining incomes and sometimes cannot meet basic needs. In South Africa and Brazil the top 20% take over 60% of national income, the bottom 20% under 3%.
+- The poor are a large part of the electorate, yet democratic governments have not been as keen to address poverty as expected. In Bangladesh, over half the population lives in poverty.
+"""
+points = [
+  "Political equality but rising economic inequality",
+  "Top 20% take over 60% in some democracies",
+  "Governments slow to address poverty",
+]
+
+[[card]]
+id = "pol-05-009"
+kind = "ar"
+topic = "Inequality and poverty"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q7 · NCERT p.69"
+assertion = "Democracies are based on political equality."
+reason = "All individuals have equal weight in electing representatives."
+correct = "a"
+
+[[card]]
+id = "pol-05-010"
+kind = "long"
+topic = "Social diversity"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q26 · NCERT p.71"
+marks = 5
+prompt = "‘Democracy leads to a peaceful and harmonious life among citizens.’ Support with arguments, and state the conditions it must fulfil."
+answer = """
+- Democracies develop procedures to conduct competition between groups, reducing the chance of tensions becoming explosive or violent. Belgium negotiated its ethnic differences successfully.
+- No society can fully and permanently resolve conflicts, but democracy helps us respect differences and evolve mechanisms to negotiate them. Non-democracies often ignore or suppress them.
+- Condition 1: democracy is not simply rule by majority opinion. The majority must work with the minority so that governments represent the general view.
+- Condition 2: rule by majority must not become rule by a majority community of religion, race or language. Different persons and groups may form a majority in each decision or election.
+- Democracy remains democracy only as long as every citizen has a chance of being in the majority at some point. If someone is barred by birth, it ceases to be accommodative (as in Sri Lanka).
+"""
+points = [
+  "Procedures to conduct competition",
+  "Respect and negotiate differences",
+  "Majority works with minority",
+  "Majority not a fixed community",
+  "Everyone can be in majority sometime",
+]
+
+[[card]]
+id = "pol-05-011"
+kind = "short"
+topic = "Dignity and freedom"
+origin = "novel"
+ref = "NCERT p.72–73"
+marks = 3
+prompt = "How has democracy promoted the dignity and freedom of individuals? Use examples of women and caste."
+answer = """
+- Democracy is superior to other forms in promoting dignity and freedom. The passion for respect and freedom is its basis.
+- Women: long struggles have made respect for and equal treatment of women necessary ingredients of a democratic society. Once the principle is recognised, it is easier for women to struggle legally and morally against what is unacceptable.
+- Caste: democracy in India has strengthened the claims of disadvantaged castes for equal status and opportunity. Caste-based atrocities still happen, but they lack moral and legal foundations.
+"""
+points = [
+  "Democracy based on respect and freedom",
+  "Women: legal and moral basis for struggle",
+  "Caste: claims to equality strengthened",
+]
+
+[[card]]
+id = "pol-05-012"
+kind = "mcq"
+topic = "Dignity and freedom"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q19 · NCERT p.72"
+prompt = "What is the true meaning of ‘equal treatment of women’ as a necessary ingredient of a democratic society?"
+options = [
+  "Women are always treated with respect and dignity",
+  "It is now easier for women to legally wage a struggle for their rights",
+  "Most societies across the world are now women-dominated",
+  "Women are now treated as equals in the political arena",
+]
+correct = "b"
+
+[[card]]
+id = "pol-05-013"
+kind = "ar"
+topic = "Examination of democracy"
+origin = "novel"
+ref = "NCERT p.73"
+assertion = "The fact that people complain about democracy is a testimony to its success."
+reason = "Complaints show that people have developed awareness and the ability to look critically at power holders."
+correct = "a"
+
+[[card]]
+id = "pol-05-014"
+kind = "flash"
+topic = "Examination of democracy"
+origin = "novel"
+ref = "NCERT p.73"
+prompt = "Why is the examination of democracy said to ‘never get over’?"
+answer = "As democracy passes one test, it produces another. As people get some benefits, they ask for more and want to make democracy better. Public dissatisfaction shows its success: it transforms people from subjects into citizens."
+
+[[card]]
+id = "pol-05-015"
+kind = "mcq"
+topic = "Examination of democracy"
+origin = "ncert-exercise"
+ref = "NCERT Exercise Q5"
+prompt = "In the context of democracies, which idea is correct? Democracies have successfully eliminated:"
+options = [
+  "Conflicts among people",
+  "Economic inequalities among people",
+  "Differences of opinion about how marginalised sections should be treated",
+  "The idea of political inequality",
+]
+correct = "d"
+
+[[card]]
+id = "pol-05-016"
+kind = "mcq"
+topic = "Inequality and poverty"
+origin = "ncert-exercise"
+ref = "NCERT Exercise Q7"
+prompt = "Studies on political and social inequalities in democracy show that:"
+options = [
+  "Democracy and development go together",
+  "Inequalities exist in democracies",
+  "Inequalities do not exist under dictatorship",
+  "Dictatorship is better than democracy",
+]
+correct = "b"
+
+[[card]]
+id = "pol-05-017"
+kind = "short"
+topic = "Assessing democracy"
+origin = "ncert-exercise"
+ref = "NCERT Exercise Q3"
+marks = 3
+prompt = "Oppose the assertion: ‘Industrialised countries can afford democracy, but the poor need dictatorship to become rich.’"
+answer = """
+- Among poor countries, the difference in growth rates between dictatorships and democracies is negligible, so dictatorship does not make poor countries richer.
+- Development depends on many factors, such as population, global situation, cooperation and priorities, not just the type of regime.
+- Democracy also gives dignity, accountability and accommodation of diversity, which dictatorships do not. India's development as a democracy is an example.
+"""
+points = [
+  "Growth gap negligible in poor countries",
+  "Development depends on many factors",
+  "Democracy's other benefits",
+]
+
+[[card]]
+id = "pol-05-018"
+kind = "ar"
+topic = "Accountable government"
+origin = "novel"
+ref = "NCERT p.67"
+assertion = "Democracy's ability to generate its own support is an outcome that cannot be ignored."
+reason = "There is overwhelming support for democracy even in South Asian countries without democratic regimes."
+correct = "a"
+
+[[card]]
+id = "pol-05-019"
+kind = "mcq"
+topic = "Assessing democracy"
+origin = "ncert-exercise"
+ref = "NCERT Exercise Q6"
+prompt = "In assessing democracy, which is the odd one out? Democracies need to ensure:"
+options = [
+  "Free and fair elections",
+  "Dignity of the individual",
+  "Majority rule",
+  "Equal treatment before law",
+]
+correct = "c"
+explain = "Majority rule alone isn't an outcome to ensure; democracy is not simply rule by majority opinion."

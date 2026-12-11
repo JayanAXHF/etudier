@@ -1,0 +1,1124 @@
+[chapter]
+subject = "history"
+number = 2
+title = "Nationalism in India"
+source = "NCERT India and the Contemporary World II, ch. 2 (jess302.pdf)"
+syllabus = "Fully in the board exam. 18 marks + 2 marks map pointing (Congress sessions, satyagrahas, Jallianwala Bagh, Dandi)."
+
+# ── Background ───────────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-02-001"
+kind = "short"
+topic = "Nationalism and anti-colonialism"
+origin = "ncert-exercise"
+ref = "NCERT p.50 Q1(a) · p.29"
+marks = 3
+prompt = "Explain why the growth of nationalism in the colonies is linked to an anti-colonial movement."
+answer = """
+- In India, as in many colonies, people began discovering their unity in the process of their struggle with colonialism.
+- The sense of being oppressed under colonialism gave a shared bond that tied many different groups together.
+- Each class and group felt the effects of colonialism differently, and their notions of freedom were not always the same. The Congress under Gandhiji tried to forge these groups into one movement, though not without conflict.
+"""
+points = [
+  "Unity discovered through struggle against colonialism",
+  "Shared sense of oppression bound groups together",
+  "Groups experienced colonialism differently",
+  "Congress tried to forge them into one movement",
+]
+
+[[card]]
+id = "hist-02-002"
+kind = "long"
+topic = "First World War"
+origin = "ncert-exercise"
+ref = "NCERT p.50 Q1(b) · p.30"
+marks = 5
+prompt = "How did the First World War help in the growth of the National Movement in India?"
+answer = """
+- The war created a new economic and political situation. Defence expenditure rose hugely and was financed by war loans and higher taxes: customs duties were raised and income tax introduced.
+- Prices increased, doubling between 1913 and 1918, causing extreme hardship for the common people.
+- Villages had to supply soldiers, and forced recruitment in rural areas caused widespread anger.
+- Crops failed in 1918–19 and 1920–21, causing acute food shortages, along with an influenza epidemic. The 1921 census records 12–13 million deaths from famine and epidemic.
+- People hoped their hardships would end after the war, but they did not. This discontent prepared the ground for Gandhiji's new mode of mass struggle.
+"""
+points = [
+  "Huge defence expenditure: war loans and higher taxes",
+  "Customs duties raised; income tax introduced",
+  "Prices doubled 1913–1918",
+  "Forced recruitment in villages",
+  "Crop failures and influenza: 12–13 million deaths",
+  "Hopes dashed after the war, so discontent grew",
+]
+
+[[card]]
+id = "hist-02-003"
+kind = "flash"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.30 (New words)"
+prompt = "What was forced recruitment?"
+answer = "A process by which the colonial state forced people to join the army."
+
+# ── Satyagraha ───────────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-02-004"
+kind = "short"
+topic = "Satyagraha"
+origin = "ncert-exercise"
+ref = "NCERT p.50 Q2 · p.31"
+marks = 3
+prompt = "What is meant by the idea of satyagraha?"
+answer = """
+- Satyagraha emphasised the power of truth and the need to search for truth.
+- If the cause was true and the struggle was against injustice, physical force was not needed to fight the oppressor.
+- Without seeking vengeance or being aggressive, a satyagrahi could win through non-violence by appealing to the conscience of the oppressor. People had to be persuaded to see the truth, not forced to accept it through violence.
+- Gandhiji believed this dharma of non-violence could unite all Indians.
+"""
+points = [
+  "Power of truth; search for truth",
+  "No physical force needed against injustice",
+  "Non-violence; no vengeance or aggression",
+  "Appeal to the conscience of the oppressor",
+  "Could unite all Indians",
+]
+
+[[card]]
+id = "hist-02-005"
+kind = "case"
+topic = "Satyagraha"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q34 · NCERT p.31 (Source A)"
+title = "Mahatma Gandhi on Satyagraha"
+passage = """
+‘It is said of “passive resistance” that it is the weapon of the weak, but the power which is the subject of this article can be used only by the strong. This power is not passive resistance; indeed it calls for intense activity … Satyagraha is not physical force. A satyagrahi does not inflict pain on the adversary; he does not seek his destruction … Satyagraha is pure soul-force. Truth is the very substance of the soul … It is certain that India cannot rival Britain or Europe in force of arms … The hundreds of millions in India can never carry arms. They have made the religion of non-violence their own …’
+
+In Hind Swaraj (1909) Gandhiji declared that British rule was established in India with the cooperation of Indians and had survived only because of this cooperation.
+"""
+[[card.sub]]
+prompt = "Why did Gandhiji say that passive resistance is not the weapon of the weak?"
+answer = "Satyagraha is not passive. It calls for intense activity and can be used only by the strong. The movement in South Africa was active, not passive."
+marks = 1
+[[card.sub]]
+prompt = "‘Satyagraha is pure soul-force.’ Substantiate."
+answer = "A satyagrahi uses no physical force, inflicts no pain and bears no ill-will towards the adversary. The strength comes from truth, which is the substance of the soul, and from love and non-violence, the supreme dharma."
+points = ["No physical force or ill-will", "Strength from truth and love"]
+marks = 2
+[[card.sub]]
+prompt = "According to Gandhiji, what was the best weapon to make British rule collapse in India?"
+answer = "Non-cooperation. British rule survived only because of Indian cooperation; if Indians refused to cooperate, it would collapse within a year and swaraj would come."
+marks = 1
+
+[[card]]
+id = "hist-02-006"
+kind = "match"
+topic = "Early satyagrahas"
+origin = "novel"
+ref = "NCERT p.31 · CBSE map list 2025-26"
+prompt = "Match each early Gandhian satyagraha with its cause."
+pairs = [
+  ["Champaran, Bihar (1917)", "Oppressive plantation system (indigo)"],
+  ["Kheda, Gujarat (1918)", "Peasants unable to pay revenue after crop failure and plague"],
+  ["Ahmedabad (1918)", "Cotton mill workers' struggle"],
+  ["Rowlatt Satyagraha (1919)", "Act allowing detention without trial"],
+]
+
+[[card]]
+id = "hist-02-007"
+kind = "mcq"
+topic = "Early satyagrahas"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q37a · NCERT p.31"
+prompt = "Which place saw a peasant satyagraha in 1918, when peasants affected by crop failure and a plague epidemic demanded that revenue collection be relaxed?"
+options = ["Champaran", "Kheda", "Bardoli", "Ahmedabad"]
+correct = "b"
+explain = "Champaran (1917) was against the plantation system. Bardoli (1928) was led by Vallabhbhai Patel. Ahmedabad (1918) involved mill workers."
+
+[[card]]
+id = "hist-02-008"
+kind = "flash"
+topic = "Early satyagrahas"
+origin = "novel"
+ref = "NCERT p.30"
+prompt = "When did Gandhiji return to India, and from where?"
+answer = "January 1915, from South Africa, where he had fought the racist regime with a novel method of mass agitation: satyagraha."
+
+# ── Rowlatt & Jallianwala ────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-02-009"
+kind = "mcq"
+topic = "Rowlatt Act"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q1 · NCERT p.31"
+prompt = "Identify the Act: (i) passed by the Imperial Legislative Council; (ii) gave the government power to repress political activities; (iii) empowered it to detain political prisoners without trial."
+options = ["Rowlatt Act", "Vernacular Press Act", "Government of India Act", "Inland Emigration Act"]
+correct = "a"
+
+[[card]]
+id = "hist-02-010"
+kind = "short"
+topic = "Rowlatt Act"
+origin = "ncert-exercise"
+ref = "NCERT p.50 Q1(c) · p.31"
+marks = 3
+prompt = "Why were Indians outraged by the Rowlatt Act?"
+answer = """
+- It was hurriedly passed through the Imperial Legislative Council despite the united opposition of the Indian members.
+- It gave the government enormous powers to repress political activities.
+- It allowed political prisoners to be detained without trial for two years. Indians saw it as an unjust law that denied basic civil rights.
+"""
+points = [
+  "Passed despite united opposition of Indian members",
+  "Enormous powers to repress political activity",
+  "Detention without trial for two years",
+]
+
+[[card]]
+id = "hist-02-011"
+kind = "case"
+topic = "Rowlatt Act"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q34 · NCERT p.31"
+title = "The Rowlatt Satyagraha"
+passage = """
+Emboldened with this success, Gandhiji in 1919 decided to launch a nationwide satyagraha against the proposed Rowlatt Act (1919). This Act had been hurriedly passed through the Imperial Legislative Council despite the united opposition of the Indian members. It gave the government enormous powers to repress political activities, and allowed detention of political prisoners without trial for two years. Mahatma Gandhi wanted non-violent civil disobedience against such unjust laws, which would start with a hartal on 6 April.
+"""
+[[card.sub]]
+prompt = "Why did the British introduce the Rowlatt Act?"
+answer = "To give the government enormous powers to repress political activities and detain political prisoners without trial for two years."
+marks = 1
+[[card.sub]]
+prompt = "Examine the effect of this Act on Indians."
+answer = "It caused widespread anger. Rallies were held in cities, railway workshop workers struck and shops closed. The government clamped down: Amritsar leaders were arrested, police fired on a procession on 10 April, martial law was imposed, and on 13 April came the Jallianwala Bagh massacre."
+points = ["Rallies, strikes, shop closures", "Repression leading to Jallianwala Bagh"]
+marks = 2
+[[card.sub]]
+prompt = "How did Gandhiji respond to the Rowlatt Act? Give one reason for his response."
+answer = "He launched a nationwide non-violent satyagraha beginning with a hartal on 6 April 1919, because he saw it as an unjust law to be resisted through non-violent civil disobedience."
+marks = 1
+
+[[card]]
+id = "hist-02-012"
+kind = "long"
+topic = "Jallianwala Bagh"
+origin = "ncert-exercise"
+ref = "NCERT p.50 Q3(a) · p.31–32"
+marks = 5
+prompt = "Describe the Jallianwala Bagh massacre and its aftermath."
+answer = """
+- Context: the Rowlatt satyagraha led to rallies and strikes. Alarmed, the British arrested local leaders in Amritsar and barred Gandhiji from Delhi. On 10 April police fired on a peaceful procession, martial law was imposed and General Dyer took command.
+- On 13 April 1919 a large crowd gathered in the enclosed ground of Jallianwala Bagh. Some came to protest repressive measures, others to attend the annual Baisakhi fair. Many villagers were unaware of martial law.
+- Dyer blocked the exit points and opened fire, killing hundreds. His stated aim was to ‘produce a moral effect’, creating terror and awe in the minds of satyagrahis.
+- Afterwards crowds took to the streets in north Indian towns, with strikes and attacks on government buildings.
+- The government responded brutally. Satyagrahis were made to rub their noses on the ground, crawl on streets and salaam all sahibs. People were flogged and villages around Gujranwala were bombed. Seeing violence spread, Gandhiji called off the movement.
+"""
+points = [
+  "Martial law in Amritsar; General Dyer in command",
+  "13 April 1919: crowd at Baisakhi fair and protest",
+  "Exits blocked; firing killed hundreds",
+  "Aim: ‘moral effect’ of terror and awe",
+  "Brutal repression: crawling orders, flogging, Gujranwala bombed",
+  "Gandhiji called off the movement",
+]
+
+[[card]]
+id = "hist-02-013"
+kind = "mcq"
+topic = "Jallianwala Bagh"
+origin = "novel"
+ref = "NCERT p.32"
+prompt = "General Dyer declared that his object in firing at Jallianwala Bagh was to:"
+options = [
+  "Disperse an armed rebellion",
+  "Produce a ‘moral effect’ of terror and awe in the minds of satyagrahis",
+  "Arrest the leaders of the Khilafat movement",
+  "Protect the Baisakhi fair from rioters",
+]
+correct = "b"
+
+# ── Khilafat & NCM ───────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-02-014"
+kind = "short"
+topic = "Khilafat Movement"
+origin = "novel"
+ref = "NCERT p.32"
+marks = 3
+prompt = "Why did Gandhiji take up the Khilafat issue?"
+answer = """
+- The Rowlatt satyagraha was limited mostly to cities and towns. Gandhiji wanted a more broad-based movement.
+- He believed no such movement was possible without bringing Hindus and Muslims closer together.
+- The First World War ended with Ottoman Turkey's defeat, and a harsh treaty was rumoured for the Khalifa, the spiritual head of the Islamic world. A Khilafat Committee formed in Bombay in March 1919. Leaders like Muhammad Ali and Shaukat Ali discussed united mass action with Gandhiji.
+- He saw it as an opportunity to bring Muslims under the umbrella of a unified national movement.
+"""
+points = [
+  "Wanted a broad-based movement beyond the cities",
+  "Hindu–Muslim unity needed",
+  "Defeat of Ottoman Turkey; harsh treaty rumoured on the Khalifa",
+  "Khilafat Committee, Bombay, March 1919; Ali brothers",
+  "Chance to bring Muslims into the national movement",
+]
+
+[[card]]
+id = "hist-02-015"
+kind = "mcq"
+topic = "Non-Cooperation Movement"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q9 · SQP 2024-25 Q37a · NCERT p.32"
+prompt = "At which Congress session in September 1920 did Gandhiji convince other leaders to start a non-cooperation movement in support of Khilafat and for swaraj?"
+options = ["Nagpur", "Calcutta", "Lahore", "Madras"]
+correct = "b"
+explain = "The Calcutta session (September 1920) accepted the idea. The programme was formally adopted at Nagpur in December 1920 after a compromise."
+
+[[card]]
+id = "hist-02-016"
+kind = "mcq"
+topic = "Non-Cooperation Movement"
+origin = "novel"
+ref = "NCERT p.33 · CBSE map list 2025-26"
+prompt = "At which Congress session, in December 1920, was a compromise worked out and the Non-Cooperation programme adopted?"
+options = ["Calcutta", "Nagpur", "Lahore", "Madras"]
+correct = "b"
+
+[[card]]
+id = "hist-02-017"
+kind = "short"
+topic = "Non-Cooperation Movement"
+origin = "novel"
+ref = "NCERT p.32–33"
+marks = 3
+prompt = "How did Gandhiji propose that the Non-Cooperation Movement should unfold, and why were some Congress leaders reluctant?"
+answer = """
+- It was to unfold in stages: first the surrender of government titles, then a boycott of civil services, army, police, courts, legislative councils, schools and foreign goods.
+- If the government used repression, a full civil disobedience campaign would follow.
+- Many Congress leaders were reluctant to boycott the council elections of November 1920 and feared the movement might lead to popular violence.
+"""
+points = [
+  "Surrender of titles first",
+  "Boycott of services, courts, councils, schools, foreign goods",
+  "Full civil disobedience if repressed",
+  "Leaders reluctant to boycott council elections",
+  "Fear of popular violence",
+]
+
+[[card]]
+id = "hist-02-018"
+kind = "flash"
+topic = "Hind Swaraj"
+origin = "novel"
+ref = "NCERT p.32–33"
+prompt = "What did Gandhiji argue in Hind Swaraj (1909) that justified non-cooperation?"
+answer = "British rule was established in India with the cooperation of Indians and survived only because of it. If Indians refused to cooperate, British rule would collapse within a year and swaraj would come."
+
+[[card]]
+id = "hist-02-019"
+kind = "flash"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.33 (New words)"
+prompt = "Define boycott."
+answer = "The refusal to deal and associate with people, or participate in activities, or buy and use things. Usually a form of protest."
+
+[[card]]
+id = "hist-02-020"
+kind = "flash"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.34 (New words)"
+prompt = "What is picketing?"
+answer = "A form of demonstration or protest by which people block the entrance to a shop, factory or office."
+
+[[card]]
+id = "hist-02-021"
+kind = "long"
+topic = "NCM in the towns"
+origin = "novel"
+ref = "NCERT p.34"
+marks = 5
+prompt = "Describe the Non-Cooperation Movement in the towns, and explain why it gradually slowed down there."
+answer = """
+- It began with middle-class participation. Thousands of students left government schools and colleges, headmasters and teachers resigned, and lawyers gave up practice.
+- Council elections were boycotted in most provinces except Madras, where the Justice Party (the non-Brahman party) saw entering the council as a way to gain power.
+- Economically, foreign goods were boycotted, liquor shops picketed and foreign cloth burnt in bonfires. Imports of foreign cloth halved between 1921 and 1922 (from Rs 102 crore to Rs 57 crore), and Indian mill and handloom production rose.
+- It slowed down because khadi was often more expensive than mass-produced mill cloth, so the poor could not afford to boycott mill cloth for long.
+- Alternative Indian institutions to replace British ones were slow to come up. Students and teachers drifted back to government schools and lawyers back to government courts.
+"""
+points = [
+  "Students, teachers, lawyers left institutions",
+  "Council elections boycotted (except Madras/Justice Party)",
+  "Foreign cloth burnt; imports halved (Rs 102 to 57 crore)",
+  "Indian textile production rose",
+  "Khadi too expensive for the poor",
+  "Alternative Indian institutions slow to come up",
+]
+
+[[card]]
+id = "hist-02-022"
+kind = "ar"
+topic = "NCM in the towns"
+origin = "novel"
+ref = "NCERT p.34"
+assertion = "In Madras, the Justice Party did not boycott the council elections of 1920–21."
+reason = "As the party of the non-Brahmans, it felt that entering the council was a way of gaining some power that usually only Brahmans had access to."
+correct = "a"
+
+[[card]]
+id = "hist-02-023"
+kind = "mcq"
+topic = "NCM in the towns"
+origin = "novel"
+ref = "NCERT p.34"
+prompt = "Between 1921 and 1922, the value of imported foreign cloth in India:"
+options = [
+  "Rose from Rs 57 crore to Rs 102 crore",
+  "Fell from Rs 102 crore to Rs 57 crore",
+  "Stayed roughly constant",
+  "Fell to zero after the bonfires",
+]
+correct = "b"
+
+# ── Countryside, tribals, plantations ───────────────────────────────────────
+
+[[card]]
+id = "hist-02-024"
+kind = "long"
+topic = "Awadh peasants"
+origin = "novel"
+ref = "NCERT p.35"
+marks = 5
+prompt = "Describe the peasant movement in Awadh. How did it differ from what the Congress leadership wanted?"
+answer = """
+- It was led by Baba Ramchandra, a sanyasi who had been an indentured labourer in Fiji. It was against talukdars and landlords who demanded exorbitant rents and cesses.
+- Peasants had to do begar (unpaid labour on landlords' farms) and had no security of tenure.
+- They demanded reduced revenue, abolition of begar and social boycott of oppressive landlords. Nai–dhobi bandhs denied landlords even barbers and washermen.
+- Nehru toured Awadh villages from June 1920. By October the Oudh Kisan Sabha was formed, led by Nehru and Baba Ramchandra, with over 300 branches within a month.
+- In 1921 the movement turned in ways the Congress disliked: houses of talukdars and merchants were attacked, bazaars looted and grain hoards seized. Local leaders claimed Gandhiji had said no taxes were to be paid and land was to be redistributed.
+"""
+points = [
+  "Led by Baba Ramchandra (ex-indentured labourer)",
+  "Against talukdars' high rents, cesses and begar",
+  "Demands: lower revenue, end begar, boycott landlords",
+  "Nai–dhobi bandhs",
+  "Oudh Kisan Sabha (Nehru, Baba Ramchandra), 300+ branches",
+  "Turned violent, unlike the Congress programme",
+]
+
+[[card]]
+id = "hist-02-025"
+kind = "flash"
+topic = "Key terms"
+origin = "ncert-exercise"
+ref = "NCERT p.35 (New words)"
+prompt = "What was begar?"
+answer = "Labour that villagers were forced to contribute without any payment."
+
+[[card]]
+id = "hist-02-026"
+kind = "short"
+topic = "Gudem rebels"
+origin = "novel"
+ref = "NCERT p.36"
+marks = 3
+prompt = "How did the tribal peasants of the Gudem Hills interpret Gandhiji's message and swaraj?"
+answer = """
+- The colonial government had closed large forest areas, stopping people from grazing cattle or collecting fuelwood and fruits. When it also forced them into begar for road building, the hill people revolted.
+- Their leader, Alluri Sitaram Raju, claimed special powers. He praised Gandhiji, urged people to wear khadi and give up drinking, but insisted India could be liberated only by force, not non-violence.
+- The rebels attacked police stations, tried to kill British officials and waged guerrilla war for swaraj. Raju was captured and executed in 1924 and became a folk hero.
+"""
+points = [
+  "Forest closures denied livelihood and traditional rights",
+  "Forced begar for road building",
+  "Alluri Sitaram Raju: inspired by NCM but believed in force",
+  "Guerrilla warfare; attacks on police stations",
+  "Raju executed 1924; folk hero",
+]
+
+[[card]]
+id = "hist-02-027"
+kind = "ar"
+topic = "Plantation workers"
+origin = "novel"
+ref = "NCERT p.36"
+assertion = "For plantation workers in Assam, swaraj meant the right to move freely in and out of the tea gardens."
+reason = "Under the Inland Emigration Act of 1859, plantation workers were not permitted to leave the tea gardens without permission."
+correct = "a"
+explain = "When they heard of Non-Cooperation, thousands left for home, believing Gandhi Raj was coming. Stranded by a railway and steamer strike, they were caught and beaten."
+
+[[card]]
+id = "hist-02-028"
+kind = "long"
+topic = "Social groups in NCM"
+origin = "ncert-exercise"
+ref = "NCERT p.50 Discuss Q1 · p.34–37"
+marks = 5
+prompt = "List the social groups that joined the Non-Cooperation Movement of 1921. Choose three and explain their hopes and struggles."
+answer = """
+Groups: middle class in towns (students, teachers, lawyers), merchants and traders, peasants (Awadh), tribals (Gudem Hills), plantation workers (Assam).
+
+- Middle class: boycotted schools, courts and councils, and burnt foreign cloth. Swaraj meant ending British institutions and goods, but they drifted back when khadi proved costly and alternative institutions were slow to come.
+- Awadh peasants: under Baba Ramchandra they fought talukdars for lower rents and the end of begar. Swaraj meant freedom from landlord oppression, including no taxes and redistribution of land.
+- Gudem tribals: under Alluri Sitaram Raju they fought forest closures and begar through guerrilla warfare. Swaraj meant restoring their traditional forest rights.
+- Assam plantation workers: swaraj meant the freedom to leave the gardens and return to their villages, defying the Inland Emigration Act.
+- Each group interpreted swaraj in its own way, yet by invoking Gandhiji they related to an all-India movement.
+"""
+points = [
+  "Lists the groups: middle class, peasants, tribals, plantation workers",
+  "Middle class: boycott of institutions and foreign goods",
+  "Peasants: against talukdars, begar, high rents",
+  "Tribals: forest rights, guerrilla struggle",
+  "Plantation workers: freedom of movement",
+  "Swaraj meant different things to each",
+]
+
+# ── Withdrawal; towards CDM ──────────────────────────────────────────────────
+
+[[card]]
+id = "hist-02-029"
+kind = "short"
+topic = "Withdrawal of NCM"
+origin = "ncert-exercise"
+ref = "NCERT p.50 Q1(d) · p.37–38"
+marks = 3
+prompt = "Why did Gandhiji decide to withdraw the Non-Cooperation Movement?"
+answer = """
+- In February 1922, at Chauri Chaura in Gorakhpur, a peaceful demonstration in a bazaar turned into a violent clash with the police.
+- Gandhiji felt the movement was turning violent in many places.
+- He believed satyagrahis needed proper training before they would be ready for mass struggles.
+"""
+points = [
+  "Chauri Chaura violence (February 1922)",
+  "Movement turning violent in many places",
+  "Satyagrahis needed training for mass struggle",
+]
+
+[[card]]
+id = "hist-02-030"
+kind = "mcq"
+topic = "Swaraj Party"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q2 (VI) · NCERT p.38"
+prompt = "Which one of the following was the reason for the formation of the Swaraj Party?"
+options = [
+  "To ask for Poorna Swaraj for Indians",
+  "To return to council politics",
+  "To ask for Dominion Status for India",
+  "To oppose the Simon Commission",
+]
+correct = "b"
+explain = "C. R. Das and Motilal Nehru formed it within the Congress to contest elections to the provincial councils set up under the Government of India Act 1919."
+
+[[card]]
+id = "hist-02-031"
+kind = "flash"
+topic = "Swaraj Party"
+origin = "novel"
+ref = "NCERT p.38"
+prompt = "Who formed the Swaraj Party, and who opposed this line within the Congress?"
+answer = "C. R. Das and Motilal Nehru formed it to argue for a return to council politics. Younger leaders like Jawaharlal Nehru and Subhas Chandra Bose pressed for more radical mass agitation and full independence."
+
+[[card]]
+id = "hist-02-032"
+kind = "short"
+topic = "Late 1920s"
+origin = "novel"
+ref = "NCERT p.38"
+marks = 3
+prompt = "Which two factors shaped Indian politics in the late 1920s?"
+answer = """
+- The worldwide economic depression: agricultural prices fell from 1926 and collapsed after 1930. Peasants could not sell their harvests or pay revenue, and by 1930 the countryside was in turmoil.
+- The Simon Commission, set up by the new Tory government to review India's constitutional system. It had no Indian member and was greeted with ‘Go back Simon’ by all parties, including the Congress and the Muslim League.
+"""
+points = [
+  "Economic depression: agricultural prices collapsed",
+  "Peasants unable to pay revenue",
+  "Simon Commission with no Indian member",
+  "‘Go back Simon’ protests by all parties",
+]
+
+[[card]]
+id = "hist-02-033"
+kind = "short"
+topic = "Simon Commission"
+origin = "ncert-exercise"
+ref = "NCERT p.50 Q3(b) · p.38–39"
+marks = 3
+prompt = "Write a short account of the Simon Commission and the Indian response to it."
+answer = """
+- The Tory government in Britain set up a Statutory Commission under Sir John Simon to look into the working of India's constitutional system and suggest changes.
+- It had no Indian member; all were British.
+- When it arrived in 1928 it was greeted with ‘Go back Simon’. All parties, including the Congress and the Muslim League, joined the demonstrations. Lala Lajpat Rai was assaulted by police during a protest and died of his injuries.
+- To win Indians over, Lord Irwin announced in October 1929 a vague offer of ‘dominion status’ at an unspecified future date and a Round Table Conference. This did not satisfy the Congress.
+"""
+points = [
+  "Statutory Commission under Sir John Simon",
+  "No Indian member",
+  "‘Go back Simon’ (1928); all parties protested",
+  "Lala Lajpat Rai fatally assaulted",
+  "Irwin's vague offer of dominion status (Oct 1929)",
+]
+
+[[card]]
+id = "hist-02-034"
+kind = "mcq"
+topic = "Purna Swaraj"
+origin = "novel"
+ref = "NCERT p.39"
+prompt = "The Lahore Congress of December 1929, which formalised the demand for Purna Swaraj, was presided over by:"
+options = ["Mahatma Gandhi", "Jawaharlal Nehru", "Subhas Chandra Bose", "Motilal Nehru"]
+correct = "b"
+explain = "It declared that 26 January 1930 would be celebrated as Independence Day."
+
+[[card]]
+id = "hist-02-035"
+kind = "chrono"
+topic = "Road to Civil Disobedience"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q13 · NCERT p.38–39"
+prompt = "Arrange the following events leading up to the Civil Disobedience Movement in chronological order."
+items = [
+  "Boycott of the Simon Commission",
+  "Poorna Swaraj resolution passed at Lahore",
+  "Letter with 11 demands sent to Viceroy Irwin",
+  "Salt March reaches Dandi",
+]
+explain = "1928 → December 1929 → 31 January 1930 → 6 April 1930."
+
+# ── Salt March & CDM ─────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-02-036"
+kind = "long"
+topic = "Salt March"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q6B · NCERT p.50 Discuss Q2 · p.39–40"
+marks = 5
+prompt = "Discuss the Salt March to make clear why it was an effective symbol of resistance against colonialism."
+answer = """
+- Purna Swaraj (Lahore, 1929) was an abstract idea that attracted little attention. Gandhiji needed to link freedom to concrete issues of everyday life.
+- Salt was consumed by rich and poor alike and was one of the most essential items of food. The salt tax and the government monopoly over salt revealed the most oppressive face of British rule.
+- On 31 January 1930 Gandhiji wrote to Viceroy Irwin with eleven demands covering all classes, the most stirring being abolition of the salt tax. The letter was an ultimatum: if the demands were not met by 11 March, civil disobedience would begin.
+- When Irwin refused, Gandhiji marched with 78 volunteers over 240 miles from Sabarmati to Dandi in 24 days. Thousands came to hear him explain swaraj.
+- On 6 April 1930 he broke the salt law by making salt from sea water. Thousands across the country then broke the salt law, boycotted foreign cloth, picketed liquor shops, refused revenue and violated forest laws.
+"""
+points = [
+  "Linked abstract swaraj to everyday life",
+  "Salt consumed by rich and poor alike",
+  "Salt tax and monopoly: oppressive face of British rule",
+  "Eleven demands to Irwin as an ultimatum",
+  "78 volunteers, Sabarmati to Dandi, 240 miles in 24 days",
+  "6 April 1930: salt law broken; nationwide defiance",
+]
+
+[[card]]
+id = "hist-02-037"
+kind = "mcq"
+topic = "Salt March"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q9 · NCERT p.39"
+prompt = "From which place was the Civil Disobedience Movement launched by breaking the salt law?"
+options = ["Sabarmati", "Dandi", "Bardoli", "Champaran"]
+correct = "b"
+explain = "The march began at Sabarmati ashram, but the law was broken, and the movement launched, at Dandi on 6 April 1930."
+
+[[card]]
+id = "hist-02-038"
+kind = "short"
+topic = "CDM vs NCM"
+origin = "novel"
+ref = "NCERT p.39–40"
+marks = 3
+prompt = "How was the Civil Disobedience Movement different from the Non-Cooperation Movement?"
+answer = """
+- In the NCM (1921–22) people were asked only to refuse cooperation with the British: surrender titles and boycott institutions and goods.
+- In the CDM (1930) people were asked not only to refuse cooperation but also to break colonial laws.
+- Thousands broke the salt law, peasants refused revenue and chaukidari taxes, village officials resigned, and forest people violated forest laws by entering Reserved Forests.
+"""
+points = [
+  "NCM: refuse cooperation (boycott)",
+  "CDM: also break colonial laws",
+  "Salt law, revenue and chaukidari tax, forest laws defied",
+]
+
+[[card]]
+id = "hist-02-039"
+kind = "short"
+topic = "Gandhi-Irwin Pact"
+origin = "novel"
+ref = "NCERT p.40–41"
+marks = 3
+prompt = "Why did Gandhiji call off the Civil Disobedience Movement in 1931, and what were the terms of the Gandhi-Irwin Pact?"
+answer = """
+- The government arrested Congress leaders one by one, which led to violent clashes. Crowds in Peshawar faced armoured cars after Abdul Ghaffar Khan's arrest, and Sholapur workers attacked police posts and courts after Gandhiji's arrest.
+- The government responded with brutal repression: women and children were beaten and about 100,000 people arrested.
+- Under the Gandhi-Irwin Pact (5 March 1931), Gandhiji agreed to attend a Round Table Conference in London (the Congress had boycotted the first), and the government agreed to release political prisoners.
+"""
+points = [
+  "Arrests caused violent clashes (Peshawar, Sholapur)",
+  "Brutal repression; about 100,000 arrested",
+  "Pact of 5 March 1931",
+  "Gandhiji to attend Round Table Conference",
+  "Political prisoners released",
+]
+
+[[card]]
+id = "hist-02-040"
+kind = "flash"
+topic = "Gandhi-Irwin Pact"
+origin = "novel"
+ref = "NCERT p.41"
+prompt = "What happened after the Second Round Table Conference (December 1931)?"
+answer = "Negotiations broke down and Gandhiji returned disappointed. The government had begun a new cycle of repression: Ghaffar Khan and Nehru were in jail and the Congress was declared illegal. Gandhiji relaunched Civil Disobedience in 1932, but by 1934 it had lost momentum."
+
+# ── How participants saw CDM ─────────────────────────────────────────────────
+
+[[card]]
+id = "hist-02-041"
+kind = "long"
+topic = "Participants in CDM"
+origin = "ncert-exercise"
+ref = "NCERT p.43 Discuss · p.41–43"
+marks = 5
+prompt = "Why did various classes and groups of Indians participate in the Civil Disobedience Movement?"
+answer = """
+- Rich peasants (Patidars of Gujarat, Jats of UP) grew commercial crops and were hit hard by the depression and falling prices. Swaraj meant a struggle against high revenue. They were disappointed when the movement was called off in 1931 without revenue revision.
+- Poor peasants (small tenants) wanted unpaid rent remitted and joined radical movements led by Socialists and Communists. The Congress would not support ‘no rent’ campaigns.
+- Business classes, having profited in the First World War, wanted protection against imports and a favourable rupee–sterling ratio. They formed the Indian Industrial and Commercial Congress (1920) and FICCI (1927), and under Purshottamdas Thakurdas and G. D. Birla gave financial support at first.
+- Industrial workers joined only selectively (Nagpur region, railway strikes 1930, dockworkers 1932, Chotanagpur tin miners in Gandhi caps), using boycott against low wages.
+- Women participated on a large scale. They marched, made salt and picketed shops, seeing service to the nation as a sacred duty.
+"""
+points = [
+  "Rich peasants: against high revenue during depression",
+  "Poor peasants: remission of rent",
+  "Business: protection from imports; FICCI support",
+  "Workers: selective participation (Nagpur, railway, dock strikes)",
+  "Women: large-scale participation",
+]
+
+[[card]]
+id = "hist-02-042"
+kind = "ar"
+topic = "Participants in CDM"
+origin = "novel"
+ref = "NCERT p.41"
+assertion = "Many rich peasants refused to participate when the Civil Disobedience Movement was restarted in 1932."
+reason = "The movement had been called off in 1931 without the revenue rates being revised."
+correct = "a"
+
+[[card]]
+id = "hist-02-043"
+kind = "ar"
+topic = "Participants in CDM"
+origin = "novel"
+ref = "NCERT p.42"
+assertion = "The Congress was reluctant to include workers' demands in its programme of struggle."
+reason = "Industrial workers did not participate in the Civil Disobedience Movement in large numbers, except in the Nagpur region."
+correct = "b"
+explain = "Both are true, but the Congress's reluctance came from fear of alienating industrialists and dividing anti-imperial forces, not from low worker participation."
+
+[[card]]
+id = "hist-02-044"
+kind = "short"
+topic = "Business classes"
+origin = "novel"
+ref = "NCERT p.42"
+marks = 3
+prompt = "Why did the attitude of business groups towards the Civil Disobedience Movement change after the failure of the Round Table Conference?"
+answer = """
+- At first they supported it, giving financial help and refusing to trade in imported goods, because they wanted freedom from colonial restrictions on business.
+- After the failure of the Round Table Conference they were no longer uniformly enthusiastic.
+- They feared the spread of militant activities and prolonged disruption of business, and worried about the growing influence of socialism among younger Congress members.
+"""
+points = [
+  "Initially supportive: funds and boycott",
+  "Feared militant activities",
+  "Feared prolonged disruption of business",
+  "Worried about socialism among young Congress members",
+]
+
+[[card]]
+id = "hist-02-045"
+kind = "match"
+topic = "Business classes"
+origin = "novel"
+ref = "NCERT p.42"
+prompt = "Match the organisation or person with the correct detail."
+pairs = [
+  ["Indian Industrial and Commercial Congress", "Formed in 1920"],
+  ["FICCI", "Formed in 1927"],
+  ["Purshottamdas Thakurdas and G. D. Birla", "Industrialists who attacked colonial economic control"],
+]
+
+[[card]]
+id = "hist-02-046"
+kind = "short"
+topic = "Women in CDM"
+origin = "ncert-exercise"
+ref = "NCERT p.50 Discuss Q3 · p.42–43"
+marks = 3
+prompt = "Describe the participation of women in the Civil Disobedience Movement. Did it change how their position was seen?"
+answer = """
+- Thousands of women came out to hear Gandhiji during the salt march. They joined protest marches, made salt, picketed foreign cloth and liquor shops, and many went to jail.
+- In urban areas they came from high-caste families, in rural areas from rich peasant households. They saw service to the nation as a sacred duty.
+- This did not mean a radical change in how women's position was visualised. Gandhiji believed women's duty was to look after home and hearth, and the Congress was long reluctant to give women positions of authority, valuing only their symbolic presence.
+"""
+points = [
+  "Marched, made salt, picketed, went to jail",
+  "High-caste urban and rich-peasant rural women",
+  "Service to the nation as a sacred duty",
+  "No radical change: home and hearth seen as women's duty",
+  "Congress reluctant to give women authority",
+]
+
+# ── Limits: dalits, Muslims ──────────────────────────────────────────────────
+
+[[card]]
+id = "hist-02-047"
+kind = "long"
+topic = "Separate electorates"
+origin = "ncert-exercise"
+ref = "NCERT p.50 Discuss Q4 · p.43–45"
+marks = 5
+prompt = "Why did political leaders differ sharply over the question of separate electorates?"
+answer = """
+- Dalit leaders such as Dr B. R. Ambedkar believed political empowerment would solve their social disabilities. They demanded reserved seats and a separate electorate to choose dalit members for legislative councils.
+- Gandhiji opposed separate electorates for dalits, believing they would slow down dalits' integration into society. When the British conceded Ambedkar's demand, Gandhiji began a fast unto death. The result was the Poona Pact (September 1932): reserved seats, but elected by the general electorate.
+- Muslim leaders feared minority culture and identity would be submerged under a Hindu majority. Muhammad Iqbal (1930) defended separate electorates as an important safeguard for minority interests.
+- Jinnah was willing to give up separate electorates if Muslims got reserved seats in the Central Assembly and proportional representation in Bengal and Punjab. M. R. Jayakar of the Hindu Mahasabha opposed the compromise at the All Parties Conference of 1928.
+- So for some leaders separate electorates were a safeguard; for others they divided the nation.
+"""
+points = [
+  "Ambedkar: separate electorates for political empowerment of dalits",
+  "Gandhiji: would slow integration; fast unto death",
+  "Poona Pact 1932: reserved seats, general electorate",
+  "Muslim fear of Hindu-majority domination; Iqbal 1930",
+  "Jinnah's proposal blocked by Jayakar (1928)",
+]
+
+[[card]]
+id = "hist-02-048"
+kind = "mcq"
+topic = "Poona Pact"
+origin = "novel"
+ref = "NCERT p.44"
+prompt = "The Poona Pact of September 1932 gave the Depressed Classes:"
+options = [
+  "A separate electorate to choose their own representatives",
+  "Reserved seats in provincial and central legislative councils, voted in by the general electorate",
+  "Exclusive control over temple entry legislation",
+  "Proportional representation in Bengal and Punjab",
+]
+correct = "b"
+
+[[card]]
+id = "hist-02-049"
+kind = "flash"
+topic = "Dalits"
+origin = "novel"
+ref = "NCERT p.43–44"
+prompt = "How did Gandhiji try to improve the condition of the ‘untouchables’?"
+answer = "He called them harijan (children of God) and declared that swaraj would not come for a hundred years without ending untouchability. He organised satyagraha for their entry into temples and access to public wells, tanks, roads and schools. He himself cleaned toilets to dignify the work of the bhangi, and urged upper castes to give up ‘the sin of untouchability’."
+
+[[card]]
+id = "hist-02-050"
+kind = "ar"
+topic = "Dalits"
+origin = "novel"
+ref = "NCERT p.44"
+assertion = "Dalit participation in the Civil Disobedience Movement was limited, especially in Maharashtra and Nagpur."
+reason = "Many dalit leaders sought a political solution, such as reserved seats and separate electorates, rather than relying on the Congress's programme."
+correct = "a"
+
+[[card]]
+id = "hist-02-051"
+kind = "short"
+topic = "Muslims and CDM"
+origin = "novel"
+ref = "NCERT p.44–45"
+marks = 3
+prompt = "Why were large sections of Muslims lukewarm towards the Civil Disobedience Movement?"
+answer = """
+- After the decline of the Non-Cooperation–Khilafat Movement, many Muslims felt alienated from the Congress.
+- From the mid-1920s the Congress came to be more visibly associated with Hindu religious nationalist groups like the Hindu Mahasabha.
+- Communal processions and riots deepened the distance between communities.
+- Efforts to renegotiate an alliance over representation failed in 1928. Muslim leaders feared minority culture and identity would be submerged under a Hindu majority.
+"""
+points = [
+  "Alienation after the Khilafat movement declined",
+  "Congress associated with Hindu Mahasabha",
+  "Communal riots widened the gap",
+  "Failed negotiations on representation (1928)",
+  "Fear of Hindu-majority domination",
+]
+
+[[card]]
+id = "hist-02-052"
+kind = "mcq"
+topic = "Muslims and CDM"
+origin = "novel"
+ref = "NCERT p.45 (Source D)"
+prompt = "In 1930, as president of the Muslim League, who reiterated that separate electorates were an important safeguard for Muslim minority interests?"
+options = [
+  "Muhammad Ali Jinnah",
+  "Sir Muhammad Iqbal",
+  "Maulana Azad",
+  "Shaukat Ali",
+]
+correct = "b"
+
+# ── Revolutionaries; Quit India ──────────────────────────────────────────────
+
+[[card]]
+id = "hist-02-053"
+kind = "flash"
+topic = "HSRA"
+origin = "novel"
+ref = "NCERT p.41 (Box 1)"
+prompt = "What was the HSRA? Name its leaders and one of its actions."
+answer = "The Hindustan Socialist Republican Army, founded in 1928 at Ferozeshah Kotla ground, Delhi, by nationalists who felt non-violence could not win freedom. Its leaders included Bhagat Singh, Jatin Das and Ajoy Ghosh. In April 1929 Bhagat Singh and Batukeswar Dutta threw a bomb in the Legislative Assembly."
+
+[[card]]
+id = "hist-02-054"
+kind = "short"
+topic = "Quit India"
+origin = "novel"
+ref = "NCERT p.49 (Quit India box)"
+marks = 3
+prompt = "Describe the Quit India Movement."
+answer = """
+- The failure of the Cripps Mission and the effects of World War II caused widespread discontent.
+- The Congress Working Committee passed the Quit India resolution at Wardha on 14 July 1942. The AICC endorsed it in Bombay on 8 August 1942, when Gandhiji gave his ‘Do or Die’ speech.
+- It became a true mass movement of students, workers and peasants, with hartals, demonstrations and processions. Leaders included Jayprakash Narayan, Aruna Asaf Ali, Ram Manohar Lohia, and women like Matangini Hazra, Kanaklata Barua and Rama Devi. The British needed more than a year to suppress it.
+"""
+points = [
+  "Failure of Cripps Mission and WWII discontent",
+  "Wardha resolution 14 July; AICC Bombay 8 August 1942",
+  "‘Do or Die’ speech",
+  "Mass participation of students, workers, peasants",
+  "Leaders including women; took over a year to suppress",
+]
+
+[[card]]
+id = "hist-02-055"
+kind = "match"
+topic = "Quit India"
+origin = "novel"
+ref = "NCERT p.49"
+prompt = "Match the woman participant in the Quit India Movement with her region."
+pairs = [
+  ["Matangini Hazra", "Bengal"],
+  ["Kanaklata Barua", "Assam"],
+  ["Rama Devi", "Odisha"],
+]
+
+# ── Collective belonging ─────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-02-056"
+kind = "long"
+topic = "Collective belonging"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q6A · NCERT p.46–48"
+marks = 5
+prompt = "‘A variety of cultural processes played an important role in developing a sense of nationalism in India.’ Support the statement with examples."
+answer = """
+- Figure or image: India's identity came to be associated with Bharat Mata. The image was first created by Bankim Chandra Chattopadhyay, and Abanindranath Tagore painted her as calm, composed, divine and spiritual. Devotion to the mother figure became a sign of nationalism.
+- Songs: Bankim wrote ‘Vande Mataram’ as a hymn to the motherland in the 1870s. It was included in Anandamath and widely sung during the Swadeshi movement.
+- Folklore: nationalists recorded folk tales and songs to restore pride in the past. Rabindranath Tagore led the folk revival in Bengal, and Natesa Sastri published The Folklore of Southern India.
+- Flags: the Swadeshi tricolour (red, green, yellow) had eight lotuses and a crescent moon. Gandhiji's Swaraj flag (1921; red, green, white) had a spinning wheel. Holding the flag aloft became a symbol of defiance.
+- Reinterpretation of history: Indians wrote of ancient achievements in art, science, law and philosophy to counter British claims that Indians were backward, urging pride in the past and struggle against colonial rule.
+"""
+points = [
+  "Bharat Mata image (Bankim; Abanindranath Tagore)",
+  "Vande Mataram song",
+  "Folklore revival (Tagore; Natesa Sastri)",
+  "Flags: Swadeshi tricolour; Swaraj flag with spinning wheel",
+  "Reinterpretation of history",
+]
+
+[[card]]
+id = "hist-02-057"
+kind = "mcq"
+topic = "Collective belonging"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q1 · NCERT p.47"
+prompt = "Why did nationalists in late-nineteenth-century India focus on recording and preserving folklore?"
+options = [
+  "To create new forms of artistic expression that reflected modern India",
+  "To restore a sense of pride in traditional culture and national identity",
+  "To use folklore as a tool for economic development and modernisation",
+  "To promote a uniform culture that could be adopted across all Indian regions",
+]
+correct = "b"
+
+[[card]]
+id = "hist-02-058"
+kind = "mcq"
+topic = "Collective belonging"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q2 · NCERT p.46 Fig. 11"
+prompt = "An early-twentieth-century print shows a leader framed by the sacred institutions of different faiths (temple, church, masjid) as symbols of unity. Who is the leader?"
+options = ["Lala Lajpat Rai", "Bal Gangadhar Tilak", "Gopal Krishna Gokhale", "Raja Rammohan Roy"]
+correct = "b"
+
+[[card]]
+id = "hist-02-059"
+kind = "match"
+topic = "Collective belonging"
+origin = "novel"
+ref = "NCERT p.47–48"
+prompt = "Match the nationalist symbol with its feature."
+pairs = [
+  ["Swadeshi flag (Bengal)", "Eight lotuses and a crescent moon"],
+  ["Swaraj flag (1921)", "Spinning wheel at the centre"],
+  ["Abanindranath Tagore's Bharat Mata", "Ascetic figure dispensing learning, food and clothing"],
+  ["Later popular Bharat Mata (Fig. 14a)", "Trishul, lion and elephant: power and authority"],
+]
+
+[[card]]
+id = "hist-02-060"
+kind = "ar"
+topic = "Collective belonging"
+origin = "novel"
+ref = "NCERT p.48"
+assertion = "Efforts to unify people through a glorified past were not without problems."
+reason = "When the past glorified was Hindu and the images were drawn from Hindu iconography, people of other communities felt left out."
+correct = "a"
+
+[[card]]
+id = "hist-02-061"
+kind = "short"
+topic = "Collective belonging"
+origin = "ncert-exercise"
+ref = "NCERT p.50 Q4 · p.47 · ch.1 p.23"
+marks = 3
+prompt = "Compare the images of Bharat Mata with the image of Germania."
+answer = """
+- Both are female allegories that give the abstract idea of a nation a concrete form, so people could identify with it.
+- Germania (Philip Veit, 1848) wears a crown of oak leaves (heroism) and carries a sword and broken chains, symbolising a nation ready to fight for freedom.
+- Abanindranath Tagore's Bharat Mata is an ascetic figure, calm, composed, divine and spiritual, dispensing learning, food and clothing, with a mala. Later versions show her with a trishul, lion and elephant, symbols of power.
+- Bharat Mata drew on religious imagery and devotion to a mother figure, which risked alienating non-Hindu communities.
+"""
+points = [
+  "Both female allegories of the nation",
+  "Germania: oak crown, sword, militant heroism",
+  "Bharat Mata: ascetic, spiritual, nurturing",
+  "Later Bharat Mata: trishul, lion, elephant",
+  "Religious imagery could exclude other communities",
+]
+
+[[card]]
+id = "hist-02-062"
+kind = "flash"
+topic = "Collective belonging"
+origin = "novel"
+ref = "NCERT p.48"
+prompt = "Why did Indians begin reinterpreting history at the end of the 19th century?"
+answer = "The British portrayed Indians as backward, primitive and incapable of self-government. Nationalists wrote about India's glorious ancient achievements in art, architecture, science, mathematics, law, philosophy, crafts and trade, followed by decline under colonisation, to instil pride and urge struggle against British rule."
+
+# ── Timeline & map ───────────────────────────────────────────────────────────
+
+[[card]]
+id = "hist-02-063"
+kind = "chrono"
+topic = "Timeline"
+origin = "novel"
+ref = "NCERT p.43 (Some important dates)"
+prompt = "Arrange these events in chronological order."
+items = [
+  "Hartal against Rowlatt Act; Jallianwala Bagh massacre",
+  "Non-Cooperation and Khilafat movement launched",
+  "Chauri Chaura; Non-Cooperation withdrawn",
+  "Alluri Sitarama Raju arrested",
+  "Lahore Congress adopts Purna Swaraj",
+  "Salt law broken at Dandi",
+  "Gandhi-Irwin Pact",
+  "Poona Pact",
+]
+explain = "Apr 1919 → Jan 1921 → Feb 1922 → May 1924 → Dec 1929 → Apr 1930 → Mar 1931 → Sep 1932."
+
+[[card]]
+id = "hist-02-064"
+kind = "chrono"
+topic = "Timeline"
+origin = "novel"
+ref = "NCERT p.31–32"
+prompt = "Arrange these events of 1919 in order."
+items = [
+  "Khilafat Committee formed in Bombay",
+  "Hartal against the Rowlatt Act begins",
+  "Police fire on a peaceful procession in Amritsar",
+  "Jallianwala Bagh massacre",
+]
+explain = "March 1919 → 6 April → 10 April → 13 April."
+
+[[card]]
+id = "hist-02-065"
+kind = "match"
+topic = "Map work"
+origin = "novel"
+ref = "CBSE map list 2025-26 · NCERT p.31–39"
+prompt = "Match the place on the map syllabus with the event."
+pairs = [
+  ["Calcutta (Sept 1920)", "Congress session accepting non-cooperation"],
+  ["Nagpur (Dec 1920)", "Congress session adopting the NCM programme"],
+  ["Madras (1927)", "Congress session"],
+  ["Dandi", "Salt law broken, 6 April 1930"],
+  ["Jallianwala Bagh", "Amritsar massacre, 13 April 1919"],
+]
+
+[[card]]
+id = "hist-02-066"
+kind = "flash"
+topic = "Bardoli"
+origin = "novel"
+ref = "NCERT p.35"
+prompt = "What was the Bardoli Satyagraha?"
+answer = "A peasant movement in 1928 in Bardoli taluka, Gujarat, led by Vallabhbhai Patel against an increase in land revenue. It succeeded, was widely publicised and won sympathy across India."
+
+[[card]]
+id = "hist-02-067"
+kind = "case"
+topic = "Independence Day Pledge"
+origin = "novel"
+ref = "NCERT p.39 (Source C)"
+title = "The Independence Day Pledge, 26 January 1930"
+passage = """
+‘We believe that it is the inalienable right of the Indian people, as of any other people, to have freedom and to enjoy the fruits of their toil … We believe also that if any government deprives a people of these rights and oppresses them, the people have a further right to alter it or to abolish it. The British Government in India has not only deprived the Indian people of their freedom but has based itself on the exploitation of the masses, and has ruined India economically, politically, culturally, and spiritually. We believe, therefore, that India must sever the British connection and attain Purna Swaraj or Complete Independence.’
+"""
+[[card.sub]]
+prompt = "Which Congress session decided that 26 January 1930 would be celebrated as Independence Day?"
+answer = "The Lahore Congress of December 1929, presided over by Jawaharlal Nehru."
+marks = 1
+[[card.sub]]
+prompt = "On what grounds does the pledge claim the right to ‘alter or abolish’ British rule?"
+answer = "Freedom and the fruits of one's toil are inalienable rights. A government that deprives people of them and oppresses them can be altered or abolished. British rule had exploited the masses and ruined India economically, politically, culturally and spiritually."
+points = ["Inalienable right to freedom", "British exploitation ruined India in four ways"]
+marks = 2
+[[card.sub]]
+prompt = "Why did Gandhiji soon need a concrete issue like salt after this pledge?"
+answer = "The Independence Day celebrations attracted little attention. Purna Swaraj was abstract, so it had to be linked to everyday issues to mobilise people."
+marks = 1
+
+[[card]]
+id = "hist-02-068"
+kind = "mcq"
+topic = "Civil Disobedience"
+origin = "novel"
+ref = "NCERT p.40"
+prompt = "Who was the devout disciple of Gandhiji whose arrest in April 1930 led to angry demonstrations in Peshawar?"
+options = ["Maulana Azad", "Abdul Ghaffar Khan", "Muhammad Ali", "Hakim Ajmal Khan"]
+correct = "b"
+
+[[card]]
+id = "hist-02-069"
+kind = "ar"
+topic = "Satyagraha"
+origin = "novel"
+ref = "NCERT p.31"
+assertion = "Gandhiji believed that the dharma of non-violence could unite all Indians."
+reason = "In 1917 Gandhiji travelled to Champaran to inspire peasants against the oppressive plantation system."
+correct = "b"
+explain = "Both statements are true, but the Champaran satyagraha is an example of Gandhiji's early work, not the reason for his belief in non-violence as a unifying force."

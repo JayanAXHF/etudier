@@ -1,0 +1,317 @@
+[chapter]
+subject = "economics"
+number = 4
+title = "Globalisation and the Indian Economy"
+source = "NCERT Understanding Economic Development, ch. 4 (jess204; written from the NCERT chapter, PDF not available locally)"
+syllabus = "Board exam: ‘What is Globalisation?’ and ‘Factors that have enabled Globalisation’ only. Production across countries, Chinese toys, WTO and fair globalisation are assessed internally (interdisciplinary project). Those cards are marked internal."
+
+# ═══ BOARD ═══════════════════════════════════════════════════════════════════
+
+[[card]]
+id = "eco-04-001"
+kind = "flash"
+topic = "What is globalisation?"
+origin = "novel"
+ref = "NCERT Econ ch.4 · What is globalisation?"
+prompt = "What is globalisation?"
+answer = "The process of rapid integration or interconnection between countries, through the movement of goods, services, investments, technology and people. MNCs play a major role in it."
+
+[[card]]
+id = "eco-04-002"
+kind = "mcq"
+topic = "What is globalisation?"
+origin = "sample-paper"
+ref = "CBSE SQP 2023-24 Q18 · NCERT Econ ch.4"
+prompt = "The process of integration between different countries is called:"
+options = ["Privatisation", "Globalisation", "Liberalisation", "Competition"]
+correct = "b"
+
+[[card]]
+id = "eco-04-003"
+kind = "short"
+topic = "What is globalisation?"
+origin = "novel"
+ref = "NCERT Econ ch.4"
+marks = 3
+prompt = "How has globalisation connected countries? Name the flows involved."
+answer = """
+- More goods and services, investments and technology move between countries. Most regions are in closer contact than a few decades ago.
+- MNCs are the main drivers: they spread production and interlink markets across countries through investment and trade.
+- People also move between countries for better income, jobs or education, though this movement is more restricted than that of goods and capital.
+"""
+points = [
+  "Goods, services, investment, technology move across borders",
+  "MNCs drive integration",
+  "Movement of people (more restricted)",
+]
+
+[[card]]
+id = "eco-04-004"
+kind = "long"
+topic = "Factors enabling globalisation"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q37 · NCERT Econ ch.4"
+marks = 3
+prompt = "Highlight three significant factors that have contributed to the growth of globalisation."
+answer = """
+- Technology in transport: faster delivery of goods over long distances at lower cost, for example containers that carry goods in sealed boxes loaded onto ships, trains, planes and trucks. Air transport is cheaper too.
+- Information and communication technology: telecommunications, computers, the internet, mobile phones and satellite links allow instant contact worldwide. Services like designing, data entry and accounting can be done from anywhere. For example, a magazine published in London can be designed and edited in Delhi.
+- Liberalisation of foreign trade and investment policy: governments removed barriers or restrictions on trade and investment. India did so from 1991, letting goods be imported and exported easily and foreign companies set up factories.
+"""
+points = [
+  "Transport technology: containers, cheaper air travel",
+  "IT and communication: internet, telecom",
+  "Liberalisation of trade and investment policy (1991)",
+]
+
+[[card]]
+id = "eco-04-005"
+kind = "mcq"
+topic = "Factors enabling globalisation"
+origin = "sample-paper"
+ref = "CBSE SQP 2024-25 Q11 · NCERT Econ ch.4"
+prompt = "Which factors significantly contribute to globalisation? (1) Expansion of MNCs (2) Advances in information and communication technology (3) Nationalisation and trade barriers (4) Cross-border movement of people for jobs and education"
+options = ["1 and 2", "1, 2 and 3", "2, 3 and 4", "Only 3"]
+correct = "a"
+explain = "The marking scheme keys 1 and 2. Trade barriers hinder globalisation."
+
+[[card]]
+id = "eco-04-006"
+kind = "flash"
+topic = "Factors enabling globalisation"
+origin = "novel"
+ref = "NCERT Econ ch.4 · Liberalisation"
+prompt = "What is a trade barrier? Give an example."
+answer = "A restriction set by the government on foreign trade. A tax on imports is an example. The government uses trade barriers to increase or decrease foreign trade and decide what kinds of goods, and how much of each, should come into the country."
+
+[[card]]
+id = "eco-04-007"
+kind = "short"
+topic = "Factors enabling globalisation"
+origin = "novel"
+ref = "NCERT Econ ch.4 · Liberalisation"
+marks = 3
+prompt = "Why did India put barriers on foreign trade and investment after Independence, and why were they removed?"
+answer = """
+- After Independence, the government restricted imports and foreign investment to protect domestic producers from foreign competition. Industries were just coming up, and competition from imports would have hurt them. Only essential items like machinery, fertilisers and petroleum were allowed.
+- Around 1991, the government felt Indian producers were ready to compete globally and that competition would improve their quality.
+- Barriers were removed to a large extent: liberalisation. Removing restrictions set by the government is called liberalisation. This was also supported by powerful international organisations.
+"""
+points = [
+  "Barriers protected infant domestic industries",
+  "Only essential imports allowed",
+  "1991: producers ready to compete",
+  "Liberalisation: removal of government restrictions",
+]
+
+[[card]]
+id = "eco-04-008"
+kind = "match"
+topic = "Factors enabling globalisation"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q34 · NCERT Econ ch.4"
+prompt = "Match the effect of globalisation with its outcome."
+pairs = [
+  ["Increased foreign investment", "Expansion of global markets and access to technology"],
+  ["Cultural exchange and awareness", "Spread of cultural practices, ideas and values across borders"],
+  ["Technological exchange", "Loss of traditional jobs due to automation and cheaper labour elsewhere"],
+  ["Growth of multinational corporations", "Large companies becoming dominant players in global markets"],
+]
+
+[[card]]
+id = "eco-04-009"
+kind = "mcq"
+topic = "Factors enabling globalisation"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q20 · NCERT Econ ch.4"
+prompt = "Which statements about globalisation are correct? (I) Removal of barriers by the government (II) Foreign companies allowed to set up factories (III) It has enabled all companies to increase investment (IV) It has reduced foreign investment and trade"
+options = ["I and II", "II and III", "I and III", "III and IV"]
+correct = "a"
+
+[[card]]
+id = "eco-04-010"
+kind = "ar"
+topic = "Factors enabling globalisation"
+origin = "novel"
+ref = "NCERT Econ ch.4"
+assertion = "Information and communication technology has played a major role in spreading production of services across countries."
+reason = "Services like designing, data entry and accounting can be done in one country and delivered to another over the internet."
+correct = "a"
+
+[[card]]
+id = "eco-04-011"
+kind = "flash"
+topic = "What is globalisation?"
+origin = "novel"
+ref = "NCERT Econ ch.4"
+prompt = "What is liberalisation?"
+answer = "Removing barriers or restrictions set by the government on foreign trade and investment."
+
+# ═══ INTERNAL ════════════════════════════════════════════════════════════════
+
+[[card]]
+id = "eco-04-012"
+kind = "short"
+topic = "MNCs"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q27 · NCERT Econ ch.4"
+assessment = "internal"
+marks = 3
+prompt = "How is a Multinational Corporation (MNC) different from other companies? Explain with an example."
+answer = """
+- An MNC owns or controls production in more than one nation, while other companies produce within one country.
+- MNCs set up offices and factories where they can get cheap skilled and unskilled labour, raw materials, nearness to markets, and favourable government policies.
+- For example, an MNC may design products in the US, make components in China, assemble them in Mexico and sell worldwide. Ford Motors set up a plant near Chennai with Mahindra and Mahindra.
+"""
+points = [
+  "Controls production in more than one country",
+  "Locates where costs are low and markets near",
+  "Example: global production chain / Ford in Chennai",
+]
+
+[[card]]
+id = "eco-04-013"
+kind = "match"
+topic = "Interlinking production"
+origin = "novel"
+ref = "NCERT Econ ch.4 · Interlinking production"
+assessment = "internal"
+prompt = "Match the way MNCs spread production with an example."
+pairs = [
+  ["Joint production with a local company", "Ford Motors with Mahindra and Mahindra, Chennai"],
+  ["Buying up local companies", "Cargill Foods buying Parakh Foods"],
+  ["Placing orders with small producers", "Nike and Reebok sourcing garments and footwear"],
+]
+
+[[card]]
+id = "eco-04-014"
+kind = "flash"
+topic = "MNCs"
+origin = "novel"
+ref = "NCERT Econ ch.4"
+assessment = "internal"
+prompt = "What is investment, and what is foreign investment?"
+answer = "Investment is money spent to buy assets such as land, buildings, machines and equipment. Investment made by MNCs is called foreign investment."
+
+[[card]]
+id = "eco-04-015"
+kind = "short"
+topic = "Foreign trade"
+origin = "novel"
+ref = "NCERT Econ ch.4 · Chinese toys in India"
+assessment = "internal"
+marks = 3
+prompt = "How does foreign trade integrate markets? Use the example of Chinese toys in India."
+answer = """
+- Foreign trade lets producers reach beyond domestic markets and lets buyers choose beyond domestically produced goods.
+- Chinese manufacturers exported cheap, new-design plastic toys to India. Indian buyers got more choice at lower prices, and Chinese makers expanded their business.
+- Indian toy makers faced losses as their toys sold less. Prices of similar goods in the two markets tend to become equal: markets are integrated, and producers compete closely despite being thousands of miles apart.
+"""
+points = [
+  "Wider markets for producers, more choice for buyers",
+  "Cheap Chinese toys gained Indian market",
+  "Indian toy makers lost out",
+  "Prices equalise; markets integrated",
+]
+
+[[card]]
+id = "eco-04-016"
+kind = "short"
+topic = "WTO"
+origin = "sample-paper"
+ref = "CBSE SQP 2022-23 Q19 · NCERT Econ ch.4"
+assessment = "internal"
+marks = 3
+prompt = "What is the World Trade Organisation, and why is it criticised?"
+answer = """
+- The WTO aims to liberalise international trade. It was started at the initiative of developed countries and sets rules on trade that member countries must obey.
+- It is supposed to allow free trade for all, but developed countries have unfairly kept trade barriers while forcing developing countries to remove theirs.
+- For example, the US government gives massive subsidies to its farmers, so they sell farm products abroad at low prices, hurting farmers in developing countries.
+"""
+points = [
+  "Aims to liberalise trade; rules for members",
+  "Started by developed countries",
+  "Developed countries retain barriers unfairly",
+  "US farm subsidies hurt poor farmers",
+]
+
+[[card]]
+id = "eco-04-017"
+kind = "long"
+topic = "Impact of globalisation"
+origin = "novel"
+ref = "NCERT Econ ch.4 · Impact of globalisation in India"
+assessment = "internal"
+marks = 5
+prompt = "Describe the impact of globalisation on India."
+answer = """
+- Consumers, especially well-off urban ones, have greater choice and better-quality goods at lower prices.
+- MNCs increased investment in India, especially in cell phones, automobiles, electronics, soft drinks, fast food and banking, creating new jobs and benefiting local suppliers.
+- Some large Indian companies became MNCs themselves: Tata Motors, Infosys, Ranbaxy, Asian Paints, Sundaram Fasteners.
+- New opportunities arose in services, especially IT.
+- But small producers, such as makers of batteries, capacitors, plastics, toys, tyres, dairy products and vegetable oil, were hit by competition and many units shut down. Workers face insecurity: flexible labour laws mean temporary jobs, long hours and low wages.
+"""
+points = [
+  "More choice and lower prices for consumers",
+  "MNC investment and jobs",
+  "Indian companies became MNCs",
+  "IT and service opportunities",
+  "Small producers hurt; job insecurity",
+]
+
+[[card]]
+id = "eco-04-018"
+kind = "flash"
+topic = "Impact of globalisation"
+origin = "novel"
+ref = "NCERT Econ ch.4 · SEZ"
+assessment = "internal"
+prompt = "What are Special Economic Zones (SEZs)?"
+answer = "Industrial zones set up by the government to attract foreign investment. They have world-class facilities: electricity, water, roads, transport, storage, recreation and education. Companies in SEZs do not pay taxes for an initial period of five years."
+
+[[card]]
+id = "eco-04-019"
+kind = "short"
+topic = "Fair globalisation"
+origin = "novel"
+ref = "NCERT Econ ch.4 · The struggle for a fair globalisation"
+assessment = "internal"
+marks = 3
+prompt = "What can the government do to make globalisation fair?"
+answer = """
+- Ensure labour laws are properly implemented so workers get their rights.
+- Support small producers to improve their performance until they can compete, and use trade and investment barriers where needed to protect them.
+- Negotiate at the WTO for fairer rules, and align with other developing countries against the dominance of developed countries. People's organisations and campaigns also influence these decisions.
+"""
+points = [
+  "Implement labour laws",
+  "Support and protect small producers",
+  "Negotiate fairer WTO rules with other developing countries",
+]
+
+[[card]]
+id = "eco-04-020"
+kind = "long"
+topic = "Fair globalisation"
+origin = "sample-paper"
+ref = "CBSE SQP 2025-26 Q38B · NCERT Econ ch.4"
+assessment = "internal"
+marks = 5
+prompt = "‘Privatisation can have both positive and negative effects on the economy.’ Support the statement with arguments."
+answer = """
+Positive:
+- Private firms driven by profit often improve efficiency, productivity and quality of goods and services.
+- Competition widens consumer choice and lowers prices, as in telecom and airlines.
+- It brings in investment and technology, reducing the government's financial burden.
+
+Negative:
+- Profit motive may neglect the poor and remote areas, and services may become costly (health, education, power).
+- Job security may fall: temporary contracts, longer hours and weaker labour protection. It can also concentrate wealth and increase inequality.
+"""
+points = [
+  "Efficiency and quality",
+  "Competition, choice, lower prices",
+  "Investment and technology",
+  "Neglect of poor; costlier services",
+  "Job insecurity; inequality",
+]
